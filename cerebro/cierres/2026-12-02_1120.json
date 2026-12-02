@@ -1,0 +1,45 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-02T11:20:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "9aa3fe0",
+  "Agente": "Claude (Opus 5.5), sesión con Emi",
+  "scope": {
+    "families_reviewed": 1,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false,
+    "nota": "Cierre extraordinario: se agregan fuentes SISE; la tabla vigente no cambia."
+  },
+  "coverage": {
+    "github_matriz": "main",
+    "github_indep": "02c9c9a",
+    "drive": "sin cambios",
+    "no_accesibles": [
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "tfca": "tfca-383013436b7b"
+  },
+  "versions_after": {
+    "tfca": "tfca-383013436b7b"
+  },
+  "hash_checks": {
+    "tfca": "tabla sin cambios; fuentes SISE con SHA256.txt idéntico al de lianfixx/INDEP tfca/fuentes/sise"
+  },
+  "changes": [
+    {
+      "familia": "tfca",
+      "operacion": "fuentes/tfca/sise: fichas SISE, sentencias y auditoría del 02/12/2026",
+      "motivo": "Emi pidió auditar en SISE y leer completos acuerdos y sentencias, y registrar todo en el Cerebro"
+    }
+  ],
+  "results": "validar_matriz.py y auditar_hashes.py antes del commit",
+  "dudas": [
+    "DT del 1026/15 sin localizar",
+    "liquidación vigente del 4801/04"
+  ],
+  "validacion": "ver CHANGELOG",
+  "proximo_paso": "Escritorio e iCloud."
+}

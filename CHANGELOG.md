@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-02 · TFCA: fuentes de la auditoría SISE
+
+- Agente: Claude (Opus 5.5), sesión con Emi.
+- Solicitud: auditoría SISE completa de los amparos de los asuntos TFCA del INDEP y registro de todo en el Cerebro (instrucción de Emi del 01/12 y 02/12/2026).
+- Cambios: `cerebro/fuentes/tfca/sise/` (fichas SISE, versiones públicas de sentencias, informes y `AUDITORIA_SISE_2026-12-02.md`); cierre `cerebro/cierres/2026-12-02_1120.json`. La tabla vigente tfca-383013436b7b no cambia.
+- Verificación: validar_matriz.py, auditar_hashes.py e ia/test_guard.py.
+- Pendiente: DT del 1026/15; liquidación vigente del 4801/04.
+
 ## 2026-12-02 · Corrección: fecha de auditoría del 02/12 en ESTADO.json
 
 - Agente: Claude (Opus 5.5), sesión con Emi
