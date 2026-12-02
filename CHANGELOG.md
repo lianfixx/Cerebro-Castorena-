@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-02 · TFCA: tabla bf90cf2ccc6d vigente y documento maestro v3
+
+- Agente: Claude (Opus 5.5), sesión con Emi.
+- Solicitud: tablas actualizadas y documento maestro para el licenciado (Emi, 02/12/2026 15:40).
+- Cambios: `cerebro/fuentes/tfca/bf90cf2ccc6d_Expedientes_TFCA_y_San_Lazaro.xlsx` y `ff1686394441_TFCA_documento_maestro.docx`; HISTORIAL, MATRIZ, SINCRONIZACION y ESTADO apuntan a tfca-bf90cf2ccc6d; cierre `cerebro/cierres/2026-12-02_1550.json`.
+- Verificación: validar_matriz.py, auditar_hashes.py e ia/test_guard.py.
+- Pendiente: bitácora de la visita de hoy a Salas; Escritorio e iCloud.
+
 ## 2026-12-02 · TFCA: fuentes de la auditoría SISE
 
 - Agente: Claude (Opus 5.5), sesión con Emi.

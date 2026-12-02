@@ -2199,8 +2199,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         {
           "title": "Expedientes",
@@ -2255,6 +2255,142 @@
       "scope_note": "Versión del 02/12/2026: agrega a la 4cbae1e5e265 lo consultado en el SISE (1023/15, 927/17, 929/17, 4903/14) y tres filas de bitácora (27/11, 01/12 y 02/12). Hojas Expedientes y San Lázaro intactas. Publicada aquí por instrucción expresa de Emi («sí o sí, pon en el cerebro todo»).",
       "legal_validation_implied": false,
       "derived_from": "tfca-4cbae1e5e265",
+      "Agente": "Claude (Opus 5.5), sesión con Emi del 02/12/2026"
+    },
+    {
+      "id": "tfca-bf90cf2ccc6d",
+      "family_id": "tfca",
+      "sha256": "bf90cf2ccc6d50d11b8c9f31562c471851c33a99bfc8a6f44e43aae9e59bd6c4",
+      "size_bytes": 58447,
+      "snapshot_path": "fuentes/tfca/bf90cf2ccc6d_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "github",
+            "path": "tfca/tabla/bf90cf2ccc6d_Expedientes_TFCA_y_San_Lazaro_2026-12-02_v4.xlsx",
+            "sha256": "bf90cf2ccc6d50d11b8c9f31562c471851c33a99bfc8a6f44e43aae9e59bd6c4",
+            "bytes": 58447,
+            "url": "https://github.com/lianfixx/INDEP/blob/main/tfca/tabla/bf90cf2ccc6d_Expedientes_TFCA_y_San_Lazaro_2026-12-02_v4.xlsx",
+            "commit": "5b9e23a",
+            "local_path": "fuentes/tfca/bf90cf2ccc6d_Expedientes_TFCA_y_San_Lazaro.xlsx",
+            "sheets": [
+              {
+                "title": "Expedientes",
+                "rows": 45,
+                "cols": 5,
+                "nonempty_cells": 54
+              },
+              {
+                "title": "San Lázaro",
+                "rows": 11,
+                "cols": 10,
+                "nonempty_cells": 34
+              },
+              {
+                "title": "Estado al 02-12-2026",
+                "rows": 25,
+                "cols": 14,
+                "nonempty_cells": 219
+              },
+              {
+                "title": "Bitácora de visitas",
+                "rows": 43,
+                "cols": 7,
+                "nonempty_cells": 252
+              },
+              {
+                "title": "Amparos",
+                "rows": 27,
+                "cols": 13,
+                "nonempty_cells": 278
+              },
+              {
+                "title": "Boletín TFCA",
+                "rows": 16,
+                "cols": 8,
+                "nonempty_cells": 106
+              },
+              {
+                "title": "Cobertura del Boletín",
+                "rows": 64,
+                "cols": 7,
+                "nonempty_cells": 370
+              },
+              {
+                "title": "Fuera de la tabla",
+                "rows": 179,
+                "cols": 8,
+                "nonempty_cells": 1223
+              }
+            ]
+          },
+          {
+            "provider": "drive",
+            "name": "Expedientes TFCA y San Lázaro (versión del 02-12-2026, v4).xlsx",
+            "drive_file_id": "11sO-haMTOPMilwgQlGbogylT-VGVFSI6",
+            "sha256": "bf90cf2ccc6d50d11b8c9f31562c471851c33a99bfc8a6f44e43aae9e59bd6c4",
+            "bytes": 58447,
+            "local_path": "fuentes/tfca/bf90cf2ccc6d_Expedientes_TFCA_y_San_Lazaro.xlsx"
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        {
+          "title": "Expedientes",
+          "rows": 45,
+          "cols": 5,
+          "nonempty_cells": 54
+        },
+        {
+          "title": "San Lázaro",
+          "rows": 11,
+          "cols": 10,
+          "nonempty_cells": 34
+        },
+        {
+          "title": "Estado al 02-12-2026",
+          "rows": 25,
+          "cols": 14,
+          "nonempty_cells": 219
+        },
+        {
+          "title": "Bitácora de visitas",
+          "rows": 43,
+          "cols": 7,
+          "nonempty_cells": 252
+        },
+        {
+          "title": "Amparos",
+          "rows": 27,
+          "cols": 13,
+          "nonempty_cells": 278
+        },
+        {
+          "title": "Boletín TFCA",
+          "rows": 16,
+          "cols": 8,
+          "nonempty_cells": 106
+        },
+        {
+          "title": "Cobertura del Boletín",
+          "rows": 64,
+          "cols": 7,
+          "nonempty_cells": 370
+        },
+        {
+          "title": "Fuera de la tabla",
+          "rows": 179,
+          "cols": 8,
+          "nonempty_cells": 1223
+        }
+      ],
+      "historical_only": false,
+      "scope_note": "Versión del 02/12/2026 (tarde): hojas Estado, Bitácora y Amparos regeneradas con la auditoría completa del SISE y la lectura íntegra del cuaderno de amparo 60982/2026 (1023/15); demás hojas intactas. Documento maestro v3 (ff1686394441) en fuentes/tfca. Publicada por instrucción expresa de Emi.",
+      "legal_validation_implied": false,
+      "derived_from": "tfca-383013436b7b",
       "Agente": "Claude (Opus 5.5), sesión con Emi del 02/12/2026"
     }
   ],
