@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-01 · Tabla TFCA: versión de trabajo del 01/12 registrada como pendiente (sin copia en este repositorio)
+
+- Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
+- Solicitud: Emi pidió actualizar su tabla de asuntos TFCA y registrarla en el Cerebro.
+- Cambios: `cerebro/MATRIZ.json` → `updates_pending` recibe el registro de «Expedientes TFCA y San Lázaro (versión del 01-12-2026, v2).xlsx» (SHA-256 4cbae1e5e265…cc96, 54,879 bytes), derivada de la guía vigente tfca-d9e1dcc79a77 con sus dos hojas intactas y seis hojas nuevas de seguimiento. La vigente de la familia no cambia. El archivo completo quedó en el repositorio privado lianfixx/INDEP (`tfca/tabla/`, commit 43eddc2) y en Drive «Castorena · Tablas vigentes». No se copió a `cerebro/fuentes/` porque trae notas de estrategia y este repositorio es público: lo decide Emi.
+- Archivos: `cerebro/MATRIZ.json`, este registro.
+- Verificación: validar_matriz.py 0 errores; hojas originales comparadas celda por celda contra d9e1dcc79a77 (idénticas).
+- Pendiente: decisión de Emi (publicar aquí la copia y hacerla vigente, o dejarla solo en privado); Escritorio e iCloud. Nota para quien haga el siguiente cierre: el cierre de hoy quedó rotulado 2026-12-02_1845 aunque corrió el 01/12 a las 18:45 (hora de Ciudad de México).
+
 ## 2026-12-02 · Cierre diario programado (18:45): maestro INDEP v26 copiado a la matriz
 
 - Agente: Claude Code (ejecución programada)

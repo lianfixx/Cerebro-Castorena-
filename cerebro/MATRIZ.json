@@ -258,6 +258,31 @@
       "state": "pendiente",
       "detail": "Confirmar si los folios 82701 y 82702 siguen vigentes y quién los lleva: la fuente es un corte del 05/10/2026 y el control INDEP operativo ya no los incluye.",
       "caution": "No inferir estado procesal ni actualizar desde boletines laborales."
+    },
+    {
+      "family_id": "tfca",
+      "state": "pendiente_decision_de_emi",
+      "registered_at": "2026-12-01T21:30:00-06:00",
+      "Agente": "Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026",
+      "title": "Expedientes TFCA y San Lázaro (versión del 01-12-2026, v2).xlsx",
+      "sha256": "4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96",
+      "size_bytes": 54879,
+      "base_version_id": "tfca-d9e1dcc79a77",
+      "base_unchanged": true,
+      "summary": "Versión de trabajo pedida por Emi el 01/12/2026. Conserva intactas las dos hojas de la guía vigente (Expedientes y San Lázaro) y agrega seis hojas de seguimiento: estado por expediente con apersonamiento, bitácora de visitas, amparos, publicaciones del Boletín del TFCA, cobertura de boletines y asuntos fuera de la tabla. No suma casos: son los 13 folios de Salas TFCA y uno de la hoja Poder Judicial del maestro INDEP.",
+      "private_locations": [
+        "lianfixx/INDEP (privado): tfca/tabla/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro_2026-12-01_v2.xlsx, commit 43eddc2",
+        "Drive «Castorena · Tablas vigentes»: archivo 19kZmJZ89jaxR4yDbOKK2zVm_QArLwkgO"
+      ],
+      "snapshot_in_this_repo": false,
+      "why_no_snapshot": "Las hojas nuevas traen notas de estrategia, riesgos de plazo e indicaciones del licenciado. Este repositorio es público; no se copió el archivo aquí sin una decisión expresa de Emi sobre ese contenido.",
+      "decision_needed": "Emi decide si (a) la guía vigente del Cerebro sigue siendo tfca-d9e1dcc79a77 y esta versión vive solo en privado, o (b) se publica aquí una copia y pasa a ser la vigente. Hasta entonces la vigente no cambia.",
+      "sync": {
+        "github_cerebro": "solo este registro",
+        "github_indep": "copia completa",
+        "drive": "copia nueva junto a la vigente; la vigente (1teGm2ioKCZ7WQxzNpfp5H_Y6CRrF6tio) no se movió",
+        "escritorio_icloud": "pendiente (no enlazados en la sesión)"
+      }
     }
   ],
   "identity_rules": {
