@@ -1,0 +1,45 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-01T22:00:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "5e47b2c",
+  "Agente": "Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026",
+  "scope": {
+    "families_reviewed": 1,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false,
+    "nota": "Cierre extraordinario por cambio de tabla pedido por Emi; no sustituye al cierre diario de las 18:45."
+  },
+  "coverage": {
+    "github_matriz": "leído y escrito en main",
+    "github_indep": "leído (origin/main 43eddc2): tfca/tabla/ con la copia privada",
+    "drive": "copia nueva subida con el conector a «Castorena · Tablas vigentes» (19kZmJZ89jaxR4yDbOKK2zVm_QArLwkgO)",
+    "no_accesibles": [
+      "Escritorio e iCloud (no enlazados)"
+    ]
+  },
+  "versions_before": {
+    "tfca": "tfca-d9e1dcc79a77"
+  },
+  "versions_after": {
+    "tfca": "tfca-4cbae1e5e265"
+  },
+  "hash_checks": {
+    "tfca": "SHA-256 4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96 (54879 B), idéntico en la entrega a Emi, en lianfixx/INDEP y en Drive; hojas Expedientes y San Lázaro comparadas celda por celda contra d9e1dcc79a77: idénticas",
+    "documento_maestro": "SHA-256 6d0505d9a2ce347facfc39b0f73b105a551874bd4f0f90ec8c739fa924408b55"
+  },
+  "changes": [
+    {
+      "familia": "tfca",
+      "operacion": "copia byte a byte a fuentes/tfca/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro.xlsx; d9e1dcc79a77 conservada como anterior; documento maestro copiado a fuentes/tfca/6d0505d9a2ce_TFCA_documento_maestro_2026-12-01.docx",
+      "motivo": "instrucción expresa de Emi del 01/12/2026"
+    }
+  ],
+  "results": "validar_matriz.py y auditar_hashes.py ejecutados antes del commit",
+  "dudas": [
+    "El repositorio es público y la versión trae notas de estrategia; Emi lo decidió así y puede cambiar la visibilidad del repositorio cuando quiera."
+  ],
+  "validacion": "ver CHANGELOG",
+  "proximo_paso": "Mover la anterior a Anteriores en Drive, Escritorio e iCloud y dejar la nueva con el nombre fijo."
+}

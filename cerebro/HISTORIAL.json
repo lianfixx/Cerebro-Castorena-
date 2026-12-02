@@ -1294,14 +1294,14 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Expedientes",
         "San Lázaro"
       ],
       "historical_only": false,
-      "scope_note": "Fuente vigente seleccionada para el índice; la actualización de asuntos continúa en su tabla maestra.",
+      "scope_note": "Guía vigente hasta el 01/12/2026. Sus dos hojas siguen intactas dentro de tfca-4cbae1e5e265.",
       "legal_validation_implied": false
     },
     {
@@ -1955,6 +1955,171 @@
       "historical_only": false,
       "scope_note": "Maestro lógico v26 validado por el procedimiento INDEP (entrega 60, cotejo del boletín 209 del 01/12/2026). Copia idéntica por bytes publicada el 02/12/2026 por la autorización de Emi del 04/11/2026. Respecto de v25 cambian 3 celdas de Junta Especial 2 (E11, F11, G11: Detalles, Fuente y Fecha del folio 80196, expediente 1196/2016), todas permitidas según comparar_excel.py con AUTORIZACIONES.json de la entrega.",
       "legal_validation_implied": false
+    },
+    {
+      "id": "tfca-4cbae1e5e265",
+      "family_id": "tfca",
+      "sha256": "4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96",
+      "size_bytes": 54879,
+      "snapshot_path": "fuentes/tfca/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "github",
+            "path": "tfca/tabla/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro_2026-12-01_v2.xlsx",
+            "sha256": "4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96",
+            "bytes": 54879,
+            "url": "https://github.com/lianfixx/INDEP/blob/main/tfca/tabla/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro_2026-12-01_v2.xlsx",
+            "commit": "43eddc2",
+            "local_path": "fuentes/tfca/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro.xlsx",
+            "sheets": [
+              {
+                "title": "Expedientes",
+                "rows": 45,
+                "cols": 5,
+                "nonempty_cells": 54
+              },
+              {
+                "title": "San Lázaro",
+                "rows": 11,
+                "cols": 10,
+                "nonempty_cells": 34
+              },
+              {
+                "title": "Estado al 01-12-2026",
+                "rows": 25,
+                "cols": 14,
+                "nonempty_cells": 219
+              },
+              {
+                "title": "Bitácora de visitas",
+                "rows": 38,
+                "cols": 7,
+                "nonempty_cells": 217
+              },
+              {
+                "title": "Amparos",
+                "rows": 23,
+                "cols": 13,
+                "nonempty_cells": 226
+              },
+              {
+                "title": "Boletín TFCA",
+                "rows": 16,
+                "cols": 8,
+                "nonempty_cells": 106
+              },
+              {
+                "title": "Cobertura del Boletín",
+                "rows": 64,
+                "cols": 7,
+                "nonempty_cells": 370
+              },
+              {
+                "title": "Fuera de la tabla",
+                "rows": 179,
+                "cols": 8,
+                "nonempty_cells": 1223
+              }
+            ]
+          },
+          {
+            "provider": "drive",
+            "name": "Expedientes TFCA y San Lázaro (versión del 01-12-2026, v2).xlsx",
+            "drive_file_id": "19kZmJZ89jaxR4yDbOKK2zVm_QArLwkgO",
+            "sha256": "4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96",
+            "bytes": 54879,
+            "local_path": "fuentes/tfca/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro.xlsx"
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        {
+          "title": "Expedientes",
+          "rows": 45,
+          "cols": 5,
+          "nonempty_cells": 54
+        },
+        {
+          "title": "San Lázaro",
+          "rows": 11,
+          "cols": 10,
+          "nonempty_cells": 34
+        },
+        {
+          "title": "Estado al 01-12-2026",
+          "rows": 25,
+          "cols": 14,
+          "nonempty_cells": 219
+        },
+        {
+          "title": "Bitácora de visitas",
+          "rows": 38,
+          "cols": 7,
+          "nonempty_cells": 217
+        },
+        {
+          "title": "Amparos",
+          "rows": 23,
+          "cols": 13,
+          "nonempty_cells": 226
+        },
+        {
+          "title": "Boletín TFCA",
+          "rows": 16,
+          "cols": 8,
+          "nonempty_cells": 106
+        },
+        {
+          "title": "Cobertura del Boletín",
+          "rows": 64,
+          "cols": 7,
+          "nonempty_cells": 370
+        },
+        {
+          "title": "Fuera de la tabla",
+          "rows": 179,
+          "cols": 8,
+          "nonempty_cells": 1223
+        }
+      ],
+      "historical_only": false,
+      "scope_note": "Versión de trabajo del 01/12/2026 pedida por Emi. Conserva intactas las hojas Expedientes y San Lázaro de tfca-d9e1dcc79a77 y agrega seis hojas de seguimiento (estado y apersonamiento, bitácora de visitas, amparos, Boletín TFCA, cobertura y asuntos fuera de la tabla). No suma casos: 13 folios de Salas TFCA y uno de la hoja Poder Judicial del maestro INDEP. Publicado en este repositorio por instrucción expresa y reiterada de Emi del 01/12/2026 («sí o sí, pon en el cerebro todo»), después del aviso de que el repositorio es público y de que las hojas nuevas traen notas de estrategia y riesgos de plazo.",
+      "legal_validation_implied": false,
+      "derived_from": "tfca-d9e1dcc79a77",
+      "Agente": "Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026"
+    },
+    {
+      "id": "tfca-6d0505d9a2ce",
+      "family_id": "tfca",
+      "sha256": "6d0505d9a2ce347facfc39b0f73b105a551874bd4f0f90ec8c739fa924408b55",
+      "size_bytes": 39203,
+      "snapshot_path": "fuentes/tfca/6d0505d9a2ce_TFCA_documento_maestro_2026-12-01.docx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "github",
+            "path": "tfca/tabla/6d0505d9a2ce_TFCA_documento_maestro_2026-12-01_v2.docx",
+            "sha256": "6d0505d9a2ce347facfc39b0f73b105a551874bd4f0f90ec8c739fa924408b55",
+            "bytes": 39203,
+            "url": "https://github.com/lianfixx/INDEP/blob/main/tfca/tabla/6d0505d9a2ce_TFCA_documento_maestro_2026-12-01_v2.docx",
+            "commit": "43eddc2",
+            "local_path": "fuentes/tfca/6d0505d9a2ce_TFCA_documento_maestro_2026-12-01.docx"
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "historical_source",
+      "current_for_family": false,
+      "sheets": [],
+      "historical_only": true,
+      "scope_note": "Documento maestro en Word (Sala por Sala y expediente por expediente) generado de los mismos datos que tfca-4cbae1e5e265. Es una vista de lectura, no una tabla; no suma casos. Publicado en este repositorio por instrucción expresa y reiterada de Emi del 01/12/2026 («sí o sí, pon en el cerebro todo»), después del aviso de que el repositorio es público y de que las hojas nuevas traen notas de estrategia y riesgos de plazo.",
+      "legal_validation_implied": false,
+      "derived_from": "tfca-4cbae1e5e265",
+      "Agente": "Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026"
     }
   ],
   "ALIASES": [

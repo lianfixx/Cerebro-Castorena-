@@ -121,11 +121,11 @@
       "id": "tfca",
       "title": "Expedientes TFCA",
       "role": "Guía auxiliar vinculada al maestro INDEP; no suma casos nuevos",
-      "current_version_id": "tfca-d9e1dcc79a77",
-      "current_library_url": "https://chatgpt.com/library?file_id=libfile_0e446a45543c81918c6b62c6a7214257&account_id=personal",
-      "sha256": "d9e1dcc79a77c450baed07e9c99b49a0010751bed9af7456230e47684227b7af",
-      "current_sha256": "d9e1dcc79a77c450baed07e9c99b49a0010751bed9af7456230e47684227b7af",
-      "current_snapshot_path": "fuentes/tfca/d9e1dcc79a77_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "current_version_id": "tfca-4cbae1e5e265",
+      "current_library_url": "https://drive.google.com/file/d/19kZmJZ89jaxR4yDbOKK2zVm_QArLwkgO/view",
+      "sha256": "4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96",
+      "current_sha256": "4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96",
+      "current_snapshot_path": "fuentes/tfca/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro.xlsx",
       "universo": {
         "unit": "folio ya incluido en INDEP",
         "count": 13,
@@ -137,11 +137,13 @@
           74734,
           76995,
           76996
-        ]
+        ],
+        "nota_2026_12_01": "La hoja de estado lista 14 expedientes: los 13 folios de Salas TFCA y el 81652 (4801/04), que el maestro INDEP lleva en la hoja Poder Judicial. No hay casos nuevos."
       },
       "current_selection_basis": {
-        "auxiliary_guide": "Library v2 y snapshot de entrega 36, con hash cotejado contra el estado actual.",
-        "no_new_cases": true
+        "auxiliary_guide": "Versión de trabajo del 01/12/2026 (Claude, sesión con Emi), derivada de la guía d9e1dcc79a77 con sus dos hojas intactas; hash cotejado contra la copia privada de lianfixx/INDEP y la de Drive.",
+        "no_new_cases": true,
+        "previous_version_id": "tfca-d9e1dcc79a77"
       },
       "audit_path": "evidencia/indep_tfca.json"
     },
@@ -261,7 +263,7 @@
     },
     {
       "family_id": "tfca",
-      "state": "pendiente_decision_de_emi",
+      "state": "resuelto_publicado",
       "registered_at": "2026-12-01T21:30:00-06:00",
       "Agente": "Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026",
       "title": "Expedientes TFCA y San Lázaro (versión del 01-12-2026, v2).xlsx",
@@ -274,15 +276,16 @@
         "lianfixx/INDEP (privado): tfca/tabla/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro_2026-12-01_v2.xlsx, commit 43eddc2",
         "Drive «Castorena · Tablas vigentes»: archivo 19kZmJZ89jaxR4yDbOKK2zVm_QArLwkgO"
       ],
-      "snapshot_in_this_repo": false,
+      "snapshot_in_this_repo": true,
       "why_no_snapshot": "Las hojas nuevas traen notas de estrategia, riesgos de plazo e indicaciones del licenciado. Este repositorio es público; no se copió el archivo aquí sin una decisión expresa de Emi sobre ese contenido.",
-      "decision_needed": "Emi decide si (a) la guía vigente del Cerebro sigue siendo tfca-d9e1dcc79a77 y esta versión vive solo en privado, o (b) se publica aquí una copia y pasa a ser la vigente. Hasta entonces la vigente no cambia.",
       "sync": {
         "github_cerebro": "solo este registro",
         "github_indep": "copia completa",
         "drive": "copia nueva junto a la vigente; la vigente (1teGm2ioKCZ7WQxzNpfp5H_Y6CRrF6tio) no se movió",
         "escritorio_icloud": "pendiente (no enlazados en la sesión)"
-      }
+      },
+      "resolved_at": "2026-12-01T22:00:00-06:00",
+      "decision": "Emi decidió el 01/12/2026 que se publique todo en el Cerebro («sí o sí, hazme caso»). La copia quedó en fuentes/tfca/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro.xlsx y es la vigente de la familia."
     }
   ],
   "identity_rules": {

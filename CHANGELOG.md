@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-01 · Tabla TFCA 4cbae1e5e265 publicada y vigente, con su documento maestro (instrucción expresa de Emi)
+
+- Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
+- Solicitud: Emi, 01/12/2026 21:50: «Sí o sí (hazme caso) pon en el cerebro todo», después de que se le avisó que el repositorio es público y que la versión nueva trae notas de estrategia.
+- Cambios: `cerebro/fuentes/tfca/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro.xlsx` (54,879 B) pasa a ser la vigente de la familia tfca; la guía d9e1dcc79a77 queda como anterior y se conserva. Se agrega `cerebro/fuentes/tfca/6d0505d9a2ce_TFCA_documento_maestro_2026-12-01.docx` como vista de lectura. `HISTORIAL.json` (dos versiones nuevas), `MATRIZ.json` (familia tfca y el pendiente marcado como resuelto), `SINCRONIZACION.json`, `ESTADO.json` y cierre extraordinario `cierres/2026-12-01_2200.json`.
+- Archivos: los citados y este registro.
+- Verificación: validar_matriz.py 0 errores; auditar_hashes.py CORRECTO; hojas originales idénticas a d9e1dcc79a77.
+- Pendiente: en Drive, Escritorio e iCloud mover la anterior a Anteriores y dejar la nueva con el nombre fijo.
+
 ## 2026-12-01 · Tabla TFCA: versión de trabajo del 01/12 registrada como pendiente (sin copia en este repositorio)
 
 - Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026

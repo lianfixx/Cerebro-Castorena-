@@ -116,9 +116,13 @@
     {
       "family_id": "tfca",
       "nombre_fijo": "Expedientes TFCA y San Lázaro.xlsx",
-      "sha256": "d9e1dcc79a77c450baed07e9c99b49a0010751bed9af7456230e47684227b7af",
-      "size_bytes": 11978,
-      "drive_file_id": "1teGm2ioKCZ7WQxzNpfp5H_Y6CRrF6tio"
+      "sha256": "4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96",
+      "size_bytes": 54879,
+      "drive_file_id": "19kZmJZ89jaxR4yDbOKK2zVm_QArLwkgO",
+      "drive_nombre_actual": "Expedientes TFCA y San Lázaro (versión del 01-12-2026, v2).xlsx",
+      "drive_anterior_file_id": "1teGm2ioKCZ7WQxzNpfp5H_Y6CRrF6tio",
+      "pendiente": "En Drive la nueva quedó junto a la anterior: falta mover la anterior (d9e1dcc79a77) a Anteriores y dejar la nueva con el nombre fijo. Escritorio e iCloud siguen con d9e1dcc79a77.",
+      "last_verified": "2026-12-01T22:00:00-06:00"
     },
     {
       "family_id": "archivo_muerto",
