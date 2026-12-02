@@ -9,14 +9,14 @@ Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada e
 - Cambios: `cerebro/MATRIZ.json` → `updates_pending` recibe el registro de «Expedientes TFCA y San Lázaro (versión del 01-12-2026, v2).xlsx» (SHA-256 4cbae1e5e265…cc96, 54,879 bytes), derivada de la guía vigente tfca-d9e1dcc79a77 con sus dos hojas intactas y seis hojas nuevas de seguimiento. La vigente de la familia no cambia. El archivo completo quedó en el repositorio privado lianfixx/INDEP (`tfca/tabla/`, commit 43eddc2) y en Drive «Castorena · Tablas vigentes». No se copió a `cerebro/fuentes/` porque trae notas de estrategia y este repositorio es público: lo decide Emi.
 - Archivos: `cerebro/MATRIZ.json`, este registro.
 - Verificación: validar_matriz.py 0 errores; hojas originales comparadas celda por celda contra d9e1dcc79a77 (idénticas).
-- Pendiente: decisión de Emi (publicar aquí la copia y hacerla vigente, o dejarla solo en privado); Escritorio e iCloud. Nota para quien haga el siguiente cierre: el cierre de hoy quedó rotulado 2026-12-02_1845 aunque corrió el 01/12 a las 18:45 (hora de Ciudad de México).
+- Pendiente: decisión de Emi (publicar aquí la copia y hacerla vigente, o dejarla solo en privado); Escritorio e iCloud. Corrección del mismo día: el cierre de las 18:45 del 01/12 había quedado rotulado con la fecha del 02/12 (fecha UTC); se renombró a `cierres/2026-12-01_1845.json` y se corrigieron su fecha, `ESTADO.json`, `SINCRONIZACION.json` y el título de su entrada, sin tocar su contenido. Con eso la auditoría de hashes vuelve a pasar y el cierre de mañana no choca de nombre. Falta que la tarea del cierre tome la fecha de Ciudad de México.
 
-## 2026-12-02 · Cierre diario programado (18:45): maestro INDEP v26 copiado a la matriz
+## 2026-12-01 · Cierre diario programado (18:45): maestro INDEP v26 copiado a la matriz
 
 - Agente: Claude Code (ejecución programada)
 - Solicitud: tarea programada diaria (TAREA_PROGRAMADA.txt).
 - Cambios: INDEP publicó la entrega 60 (boletín 209, coincidencia 1196/2016, maestro v26); manifiesto y contrato verificados (3 celdas permitidas, folio 80196). v26 33aa7459da00 copiado a `cerebro/fuentes/indep/`; la v25 se conserva. Concentrado 19013131d8dd y Drive sin cambio.
-- Archivos: `cerebro/fuentes/indep/33aa7459da00_Control_de_expedientes_Junta_Especial_2-4.xlsx`, `cerebro/MATRIZ.json`, `cerebro/HISTORIAL.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-02_1845.json`, este registro.
+- Archivos: `cerebro/fuentes/indep/33aa7459da00_Control_de_expedientes_Junta_Especial_2-4.xlsx`, `cerebro/MATRIZ.json`, `cerebro/HISTORIAL.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-01_1845.json`, este registro.
 - Verificación: validar_matriz.py 0 errores.
 - Pendiente: Emi sube INDEP v26 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud.
 
