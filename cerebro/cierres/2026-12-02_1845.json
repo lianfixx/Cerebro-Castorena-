@@ -1,0 +1,52 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-02T18:45:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "8762862",
+  "Agente": "Claude Code (ejecución programada)",
+  "scope": {
+    "families_reviewed": 5,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false
+  },
+  "coverage": {
+    "github_matriz": "leído (origin/main 8762862); escritura en rama claude/amazing-allen-ni33es",
+    "github_indep": "leído (origin/main 9f4408b): entrega 60 (boletín 209 del 01/12, una coincidencia: 1196/2016) con maestro v26; ACTUAL.json sigue señalando la entrega 18",
+    "drive": "búsqueda con el conector; \"Concentrado de Expedientes.xlsx\" (1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt) 82271 B, modificado 2026-11-17T23:52:18Z, sin cambio",
+    "no_accesibles": [
+      "Escritorio e iCloud (no enlazados)",
+      "Library de ChatGPT"
+    ]
+  },
+  "versions_before": {
+    "indep": "indep-2c7702bbc957 (v25)",
+    "concentrado": "concentrado-19013131d8dd"
+  },
+  "versions_after": {
+    "indep": "indep-33aa7459da00 (v26)",
+    "concentrado": "concentrado-19013131d8dd"
+  },
+  "hash_checks": {
+    "indep": "manifiesto.py verificar de la entrega 60: MANIFIESTO_VERIFICADO, 11 archivos, 0 errores; SHA-256 del maestro 33aa7459da00acdd49df07d4f2e5d580a68e1936e47bde81912a14e19f0879f9 (19442 B)",
+    "comparar_excel": "--base: ESTRUCTURA_BASE_VALIDADA (45 folios, 44 turnos, 3 hojas); contra v25 con AUTORIZACIONES.json: PRESERVACION_VALIDADA, 3 celdas cambiadas (Junta Especial 2 E11, F11, G11; folio 80196), todas permitidas",
+    "drive_concentrado": "sin cambio"
+  },
+  "changes": [
+    {
+      "familia": "indep",
+      "operacion": "copia byte a byte de la entrega 60 a fuentes/indep/33aa7459da00_Control_de_expedientes_Junta_Especial_2-4.xlsx; v25 conservada",
+      "fuente": "lianfixx/INDEP versiones/60_2026-12-01 (commit 18190386b0eb)",
+      "evidencia": "documento leído por el procedimiento INDEP (acta del boletín 209); la matriz no revalida jurídicamente",
+      "autorizacion": "Emi, 04/11/2026: copiar todas las versiones nuevas"
+    }
+  ],
+  "results": "INDEP publicó la entrega 60 (boletín 209, coincidencia 1196/2016) con maestro lógico v26. Se copió v26 a fuentes/indep/, se registró en HISTORIAL.json y MATRIZ.json apunta a ella. Concentrado 19013131d8dd sin cambio; Drive sin cambio. No se reescribió ningún otro Excel.",
+  "dudas": [
+    "Drive, Escritorio e iCloud siguen con versiones anteriores (INDEP v21; Concentrado 19013131d8dd solo en GitHub). INDEP reporta cuota de Drive excedida.",
+    "ACTUAL.json de INDEP sigue señalando la entrega 18; se anota sin modificar INDEP.",
+    "Identidad Martens/Mertens del folio 80196 sigue pendiente según el propio acta de INDEP; el boletín 209 no menciona a INDEP."
+  ],
+  "validacion": "validar_matriz.py: 0 errores",
+  "proximo_paso": "Emi: subir INDEP v26 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud. Siguiente cierre: revisar entregas INDEP posteriores a la 60."
+}

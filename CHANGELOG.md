@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-02 · Cierre diario programado (18:45): maestro INDEP v26 copiado a la matriz
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: tarea programada diaria (TAREA_PROGRAMADA.txt).
+- Cambios: INDEP publicó la entrega 60 (boletín 209, coincidencia 1196/2016, maestro v26); manifiesto y contrato verificados (3 celdas permitidas, folio 80196). v26 33aa7459da00 copiado a `cerebro/fuentes/indep/`; la v25 se conserva. Concentrado 19013131d8dd y Drive sin cambio.
+- Archivos: `cerebro/fuentes/indep/33aa7459da00_Control_de_expedientes_Junta_Especial_2-4.xlsx`, `cerebro/MATRIZ.json`, `cerebro/HISTORIAL.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-02_1845.json`, este registro.
+- Verificación: validar_matriz.py 0 errores.
+- Pendiente: Emi sube INDEP v26 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud.
+
 ## 2026-11-30 · Cierre diario programado (18:45): sin cambios de tabla
 
 - Agente: Claude Code (ejecución programada)

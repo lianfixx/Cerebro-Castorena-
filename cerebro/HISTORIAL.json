@@ -1912,6 +1912,39 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Junta Especial 2",
+        "Salas TFCA",
+        "Poder Judicial"
+      ],
+      "historical_only": false,
+      "scope_note": "Maestro lógico v25 validado por el procedimiento INDEP (entrega 55, cotejo del boletín 205 del 25/11/2026). Copia idéntica por bytes publicada el 25/11/2026 por la autorización de Emi del 04/11/2026. Respecto de v24 cambian 3 celdas de Junta Especial 2 (E19, F19, G19: Detalles, Fuente y Fecha del expediente 1240/2019), todas permitidas según comparar_excel.py con AUTORIZACIONES.json de la entrega.",
+      "legal_validation_implied": false
+    },
+    {
+      "id": "indep-33aa7459da00",
+      "family_id": "indep",
+      "sha256": "33aa7459da00acdd49df07d4f2e5d580a68e1936e47bde81912a14e19f0879f9",
+      "size_bytes": 19442,
+      "snapshot_path": "fuentes/indep/33aa7459da00_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "path": "versiones/60_2026-12-01/Control_de_expedientes_Junta_Especial_2-4.xlsx",
+            "sha256": "33aa7459da00acdd49df07d4f2e5d580a68e1936e47bde81912a14e19f0879f9",
+            "bytes": 19442,
+            "version_logica": 26,
+            "provider": "github",
+            "repository": "lianfixx/INDEP",
+            "visibility": "privado",
+            "commit": "18190386b0eb21ff682f4bbaaadf6d2a39dc29ba",
+            "url": "https://github.com/lianfixx/INDEP/blob/main/versiones/60_2026-12-01/Control_de_expedientes_Junta_Especial_2-4.xlsx"
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
       "role": "current_snapshot",
       "current_for_family": true,
       "sheets": [
@@ -1920,7 +1953,7 @@
         "Poder Judicial"
       ],
       "historical_only": false,
-      "scope_note": "Maestro lógico v25 validado por el procedimiento INDEP (entrega 55, cotejo del boletín 205 del 25/11/2026). Copia idéntica por bytes publicada el 25/11/2026 por la autorización de Emi del 04/11/2026. Respecto de v24 cambian 3 celdas de Junta Especial 2 (E19, F19, G19: Detalles, Fuente y Fecha del expediente 1240/2019), todas permitidas según comparar_excel.py con AUTORIZACIONES.json de la entrega.",
+      "scope_note": "Maestro lógico v26 validado por el procedimiento INDEP (entrega 60, cotejo del boletín 209 del 01/12/2026). Copia idéntica por bytes publicada el 02/12/2026 por la autorización de Emi del 04/11/2026. Respecto de v25 cambian 3 celdas de Junta Especial 2 (E11, F11, G11: Detalles, Fuente y Fecha del folio 80196, expediente 1196/2016), todas permitidas según comparar_excel.py con AUTORIZACIONES.json de la entrega.",
       "legal_validation_implied": false
     }
   ],
@@ -5651,6 +5684,47 @@
       "manifiesto_verificado": "MANIFIESTO_VERIFICADO (manifiesto.py verificar, 11 archivos, 26/11/2026)",
       "repository": "lianfixx/INDEP",
       "commit": "a58e7e43f3f124833c5c600fbabb6e56673a6464",
+      "family_id": "indep",
+      "validation_status": "estado_declarado_en_registros_y_manifiesto_verificado; sin revalidación jurídica"
+    },
+    {
+      "entrega": 60,
+      "carpeta": "60_2026-12-01",
+      "url": "https://github.com/lianfixx/INDEP/tree/18190386b0eb21ff682f4bbaaadf6d2a39dc29ba/versiones/60_2026-12-01",
+      "archivos_en_arbol": 12,
+      "registros_leidos": [
+        {
+          "nombre": "CONTINUIDAD.json",
+          "bytes": 88489,
+          "sha256": "6b6e669d82bd2e91b0fa73a796047f8e815cf0d1bca2b993ffc078a51022037c"
+        },
+        {
+          "nombre": "DOCUMENTOS.json",
+          "bytes": 3018,
+          "sha256": "5dd1316c242d212f3d98f008348c5dd5665a0caa8483b98de4088f30dc4fe60d"
+        },
+        {
+          "nombre": "MANIFIESTO_SHA256.json",
+          "bytes": 1807,
+          "sha256": "87ffc2bbabc1c68b27ca29d00d8dd21368ddeeab366a23dd7a9bd634f29de089"
+        }
+      ],
+      "motivo": "Cotejo íntegro del boletín 209 (una coincidencia: 1196/2016) y maestro lógico v26.",
+      "estado_declarado": {
+        "github_ruta": "versiones/60_2026-12-01",
+        "commit": "18190386b0eb21ff682f4bbaaadf6d2a39dc29ba",
+        "drive": "pendiente (cuota de Drive; ACTUAL.json sigue en la entrega 18)"
+      },
+      "ultimo_boletin_declarado": {
+        "numero": 209,
+        "fecha": "2026-12-01",
+        "sha256": "437ad919d33300ae2eb8edc7bad798dd03007dacaa8f87d38b2cb5d006e361aa",
+        "archivo": "209-Martes-Diciembre-2026-JFCA.pdf",
+        "acta": "versiones/60_2026-12-01/ACTA_COTEJO_209.json"
+      },
+      "manifiesto_verificado": "MANIFIESTO_VERIFICADO (manifiesto.py verificar, 11 archivos, 02/12/2026)",
+      "repository": "lianfixx/INDEP",
+      "commit": "18190386b0eb21ff682f4bbaaadf6d2a39dc29ba",
       "family_id": "indep",
       "validation_status": "estado_declarado_en_registros_y_manifiesto_verificado; sin revalidación jurídica"
     }
