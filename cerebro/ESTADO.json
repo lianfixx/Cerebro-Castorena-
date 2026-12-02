@@ -41,7 +41,7 @@
     "method": "commit_atomico_y_update_ref_expected_sha",
     "on_conflict": "releer_conciliar_sin_force"
   },
-  "last_source_changes": "01/12/2026 22:00: Expedientes TFCA 4cbae1e5e265 vigente (versión de trabajo de Emi con seis hojas de seguimiento; la guía d9e1dcc79a77 pasa a anterior); en GitHub (este repositorio e INDEP privado) y en Drive junto a la anterior; Escritorio e iCloud pendientes. 17/11/2026 19:05: Concentrado 19013131d8dd vigente (ID 12 conciliado con la sesión del 13/11/2026); solo en GitHub. Drive sigue con fe4026421a68; Escritorio e iCloud con 7cbaad8795b9. No laborales (TFJA): copia idéntica en fuentes/no_laborales_tfja/ (mismo hash). INDEP v26 (33aa7459da00, entrega 60) es el vigente desde el 02/12/2026; Drive, Escritorio e iCloud con v21.",
+  "last_source_changes": "02/12/2026 10:30: Expedientes TFCA 383013436b7b vigente (datos del SISE y bitácora); 4cbae1e5e265 pasa a anterior; sentencia DT 1131/2025 (927/17) en fuentes/tfca. 01/12/2026 22:00: Expedientes TFCA 4cbae1e5e265 vigente (versión de trabajo de Emi con seis hojas de seguimiento; la guía d9e1dcc79a77 pasa a anterior); en GitHub (este repositorio e INDEP privado) y en Drive junto a la anterior; Escritorio e iCloud pendientes. 17/11/2026 19:05: Concentrado 19013131d8dd vigente (ID 12 conciliado con la sesión del 13/11/2026); solo en GitHub. Drive sigue con fe4026421a68; Escritorio e iCloud con 7cbaad8795b9. No laborales (TFJA): copia idéntica en fuentes/no_laborales_tfja/ (mismo hash). INDEP v26 (33aa7459da00, entrega 60) es el vigente desde el 02/12/2026; Drive, Escritorio e iCloud con v21.",
   "publication": {
     "initial_commit": "aaa04b75e9645f2691f0e33fdaec1e1e33053020",
     "files_verified_after_read": 52,
@@ -49,8 +49,8 @@
     "source_tables_modified": false,
     "personal_procedure_saved": true
   },
-  "last_audit_at": "2026-12-01T22:00:00-06:00",
-  "last_closure_path": "cierres/2026-12-01_2200.json",
+  "last_audit_at": "2026-12-02T10:30:00-06:00",
+  "last_closure_path": "cierres/2026-12-02_1030.json",
   "latest_run": {
     "base_commit": "1ecf1a9bc2f3a5bbad922fee2c62290691a7c0b6",
     "agent": "ChatGPT Work /root (Codex)",

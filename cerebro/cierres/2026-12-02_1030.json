@@ -1,0 +1,42 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-02T10:30:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "e4d320a",
+  "Agente": "Claude (Opus 5.5), sesión con Emi",
+  "scope": {
+    "families_reviewed": 1,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false,
+    "nota": "Cierre extraordinario por cambio de tabla; no sustituye al cierre diario."
+  },
+  "coverage": {
+    "github_matriz": "main",
+    "github_indep": "88f63e8",
+    "drive": "v3 subida a «Castorena · Tablas vigentes» (1REhrNqIUnbUZCq2D8w-VblQPqAavfQ8N)",
+    "no_accesibles": [
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "tfca": "tfca-4cbae1e5e265"
+  },
+  "versions_after": {
+    "tfca": "tfca-383013436b7b"
+  },
+  "hash_checks": {
+    "tfca": "SHA-256 383013436b7b682dca5596db7671a2282ec5a5768fe5ff373a26f2e67dcae3eb idéntico en entrega, INDEP y Drive; hojas originales intactas"
+  },
+  "changes": [
+    {
+      "familia": "tfca",
+      "operacion": "nueva vigente 383013436b7b; anterior conservada; sentencia DT 1131/2025 agregada como fuente",
+      "motivo": "consulta del SISE pedida por Emi"
+    }
+  ],
+  "results": "validar_matriz.py y auditar_hashes.py antes del commit",
+  "dudas": [],
+  "validacion": "ver CHANGELOG",
+  "proximo_paso": "Escritorio e iCloud."
+}

@@ -121,11 +121,11 @@
       "id": "tfca",
       "title": "Expedientes TFCA",
       "role": "Guía auxiliar vinculada al maestro INDEP; no suma casos nuevos",
-      "current_version_id": "tfca-4cbae1e5e265",
-      "current_library_url": "https://drive.google.com/file/d/19kZmJZ89jaxR4yDbOKK2zVm_QArLwkgO/view",
-      "sha256": "4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96",
-      "current_sha256": "4cbae1e5e265c287645f3fdd723b6520f21687fd625fcce753efc20d6e54cc96",
-      "current_snapshot_path": "fuentes/tfca/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "current_version_id": "tfca-383013436b7b",
+      "current_library_url": "https://drive.google.com/file/d/1REhrNqIUnbUZCq2D8w-VblQPqAavfQ8N/view",
+      "sha256": "383013436b7b682dca5596db7671a2282ec5a5768fe5ff373a26f2e67dcae3eb",
+      "current_sha256": "383013436b7b682dca5596db7671a2282ec5a5768fe5ff373a26f2e67dcae3eb",
+      "current_snapshot_path": "fuentes/tfca/383013436b7b_Expedientes_TFCA_y_San_Lazaro.xlsx",
       "universo": {
         "unit": "folio ya incluido en INDEP",
         "count": 13,
@@ -141,9 +141,9 @@
         "nota_2026_12_01": "La hoja de estado lista 14 expedientes: los 13 folios de Salas TFCA y el 81652 (4801/04), que el maestro INDEP lleva en la hoja Poder Judicial. No hay casos nuevos."
       },
       "current_selection_basis": {
-        "auxiliary_guide": "Versión de trabajo del 01/12/2026 (Claude, sesión con Emi), derivada de la guía d9e1dcc79a77 con sus dos hojas intactas; hash cotejado contra la copia privada de lianfixx/INDEP y la de Drive.",
+        "auxiliary_guide": "Versión del 02/12/2026 (Claude, sesión con Emi) con datos del SISE; deriva de 4cbae1e5e265 y conserva intactas las dos hojas de d9e1dcc79a77.",
         "no_new_cases": true,
-        "previous_version_id": "tfca-d9e1dcc79a77"
+        "previous_version_id": "tfca-4cbae1e5e265"
       },
       "audit_path": "evidencia/indep_tfca.json"
     },

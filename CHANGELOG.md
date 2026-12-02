@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-02 · Tabla TFCA 383013436b7b vigente (SISE) y sentencia del 927/17
+
+- Agente: Claude (Opus 5.5), sesión con Emi
+- Solicitud: Emi pidió apoyarse en el SISE, auditar y continuar (02/12/2026); regla del 01/12: todo al Cerebro.
+- Cambios: `cerebro/fuentes/tfca/383013436b7b_Expedientes_TFCA_y_San_Lazaro.xlsx` vigente; `cerebro/fuentes/tfca/Sentencia_DT_1131-2025_8TCC_exp_927-17_version_publica.pdf` (versión pública del SISE); HISTORIAL, MATRIZ, SINCRONIZACION, ESTADO y cierre `cierres/2026-12-02_1030.json`.
+- Verificación: validar_matriz.py y auditar_hashes.py sin errores.
+- Pendiente: Escritorio e iCloud.
+
 ## 2026-12-02 · Transcripción del cuaderno de amparo 60982/2026 (1023/15) en fuentes/tfca
 
 - Agente: Claude (Opus 5.5), sesión con Emi
