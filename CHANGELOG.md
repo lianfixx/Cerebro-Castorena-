@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-02 · Transcripción del cuaderno de amparo 60982/2026 (1023/15) en fuentes/tfca
+
+- Agente: Claude (Opus 5.5), sesión con Emi
+- Solicitud: «sí o sí pon en el cerebro todo» (Emi, 01/12/2026).
+- Cambios: `cerebro/fuentes/tfca/TRANSCRIPCION_cuaderno_amparo_60982-2026_exp_1023-15.md`, transcripción de las 9 fotos del 27/11/2026. Es fuente de apoyo, no una versión de tabla. La copia de origen está en lianfixx/INDEP, `tfca/fuentes/`.
+- Verificación: validar_matriz.py y auditar_hashes.py sin errores.
+- Pendiente: ninguno nuevo.
+
 ## 2026-12-01 · Tabla TFCA 4cbae1e5e265 publicada y vigente, con su documento maestro (instrucción expresa de Emi)
 
 - Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
