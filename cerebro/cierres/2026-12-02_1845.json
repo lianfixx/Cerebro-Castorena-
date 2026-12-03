@@ -1,0 +1,53 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-02T18:45:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "dd3e30b",
+  "Agente": "Claude Code (ejecución programada)",
+  "scope": {
+    "families_reviewed": 5,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false
+  },
+  "coverage": {
+    "github_matriz": "leído (origin/main dd3e30b); escritura en rama claude/amazing-allen-f62rh6",
+    "github_indep": "leído (origin/main 5b9e23a): entrega 61 (boletín 210 del 02/12, una coincidencia: 505/2020, folio 81858) con maestro v27; ACTUAL.json sigue señalando la entrega 18",
+    "drive": "Concentrado de Expedientes.xlsx (1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt) 82271 B, modificado 2026-11-17T23:52:18Z, sin cambio; tabla TFCA v4 (11sO-haMTOPMilwgQlGbogylT-VGVFSI6) presente",
+    "no_accesibles": [
+      "Escritorio e iCloud (no enlazados)",
+      "Library de ChatGPT"
+    ]
+  },
+  "versions_before": {
+    "indep": "indep-33aa7459da00 (v26)",
+    "concentrado": "concentrado-19013131d8dd",
+    "tfca": "tfca-bf90cf2ccc6d"
+  },
+  "versions_after": {
+    "indep": "indep-ea33442315f8 (v27)",
+    "concentrado": "concentrado-19013131d8dd",
+    "tfca": "tfca-bf90cf2ccc6d"
+  },
+  "hash_checks": {
+    "indep": "manifiesto.py verificar de la entrega 61: MANIFIESTO_VERIFICADO, 11 archivos, 0 errores; SHA-256 del maestro ea33442315f8a05ca3af78ae3a314ce0f7d13dd00b20a6bd01919a923b08b349 (19445 B)",
+    "comparar_excel": "--base: ESTRUCTURA_BASE_VALIDADA; contra v26 con AUTORIZACIONES.json: PRESERVACION_VALIDADA, 3 celdas cambiadas (Junta Especial 2 E22, F22, G22; folio 81858), todas permitidas"
+  },
+  "changes": [
+    {
+      "familia": "indep",
+      "operacion": "copia byte a byte de la entrega 61 a fuentes/indep/ea33442315f8_Control_de_expedientes_Junta_Especial_2-4.xlsx; v26 conservada",
+      "fuente": "lianfixx/INDEP versiones/61_2026-12-02 (commit 92c073e45c55)",
+      "evidencia": "documento leído por el procedimiento INDEP (acta del boletín 210); la matriz no revalida jurídicamente",
+      "autorizacion": "Emi, 04/11/2026: copiar todas las versiones nuevas"
+    }
+  ],
+  "results": "INDEP publicó la entrega 61 (boletín 210, coincidencia 505/2020) con maestro lógico v27. Se copió v27 a fuentes/indep/, se registró en HISTORIAL.json y MATRIZ.json apunta a ella. Concentrado y TFCA sin cambio.",
+  "dudas": [
+    "Drive, Escritorio e iCloud siguen con INDEP v21 y Concentrado anterior.",
+    "ACTUAL.json de INDEP sigue en la entrega 18; se anota sin modificar INDEP.",
+    "La entrega 61 deja el correo diario del 02/12 en envio_incierto según su propia continuidad; no es de la matriz."
+  ],
+  "validacion": "validar_matriz.py: ver CHANGELOG",
+  "proximo_paso": "Emi: subir INDEP v27 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud. Siguiente cierre: revisar entregas INDEP posteriores a la 61."
+}
