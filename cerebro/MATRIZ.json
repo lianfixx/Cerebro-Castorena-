@@ -90,11 +90,11 @@
       "id": "indep",
       "title": "INDEP (Juntas/Salas)",
       "role": "Maestro operativo único; consultas por folio, sin duplicar seguimiento",
-      "current_version_id": "indep-ea33442315f8",
+      "current_version_id": "indep-59f41f5729e8",
       "current_library_url": null,
-      "sha256": "ea33442315f8a05ca3af78ae3a314ce0f7d13dd00b20a6bd01919a923b08b349",
-      "current_sha256": "ea33442315f8a05ca3af78ae3a314ce0f7d13dd00b20a6bd01919a923b08b349",
-      "current_snapshot_path": "fuentes/indep/ea33442315f8_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "sha256": "59f41f5729e89a03fadd4d8f3970be999f0f7a65f0f1afb255553af68e078318",
+      "current_sha256": "59f41f5729e89a03fadd4d8f3970be999f0f7a65f0f1afb255553af68e078318",
+      "current_snapshot_path": "fuentes/indep/59f41f5729e8_Control_de_expedientes_Junta_Especial_2-4.xlsx",
       "universo": {
         "unit": "folio maestro",
         "count": 45,
@@ -108,12 +108,12 @@
         "source": "evidencia/indep_tfca.json#contrato_maestro"
       },
       "current_selection_basis": {
-        "logical_master": 27,
-        "delivery_with_master": 61,
-        "last_documented_delivery": 61,
-        "source_commit": "92c073e45c55e0f6270d22569c803414c79ae1be",
-        "previous_public_snapshot": "fuentes/indep/33aa7459da00_Control_de_expedientes_Junta_Especial_2-4.xlsx (v26)",
-        "note": "Copia pública de v27 hecha el 02/12/2026 por el cierre diario programado, conforme a la autorización de Emi del 04/11/2026. Manifiesto de la entrega 61 verificado (11 archivos); comparar_excel.py --base (ESTRUCTURA_BASE_VALIDADA) y contra v26 con AUTORIZACIONES.json (PRESERVACION_VALIDADA)."
+        "logical_master": 29,
+        "delivery_with_master": 63,
+        "last_documented_delivery": 63,
+        "source_commit": "52320877888a3e27db5b1149e8599509e28a1a39",
+        "previous_public_snapshot": "fuentes/indep/ca73eb0a4ddf_Control_de_expedientes_Junta_Especial_2-4.xlsx (v28)",
+        "note": "Copia pública de v29 hecha el 03/12/2026 por el cierre diario programado, conforme a la autorización de Emi del 04/11/2026. Manifiestos de las entregas 62 y 63 verificados (11 archivos cada uno); comparar_excel.py --base (ESTRUCTURA_BASE_VALIDADA) y cada versión contra la anterior con AUTORIZACIONES.json (PRESERVACION_VALIDADA). La v28 (entrega 62, folio 80140) y la v27 se conservan."
       },
       "audit_path": "evidencia/indep_tfca.json"
     },
