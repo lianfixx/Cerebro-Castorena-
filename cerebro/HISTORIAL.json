@@ -3203,7 +3203,8 @@
             "drive_file_id": "1NogRHNUx_YrdK1YzT9dhnY7voG32kKt4",
             "sha256": "859450fb5895d2adb23991fc8b550576205b92d7fba0df3b3482eff2cfd58345",
             "bytes": 74755,
-            "nota": "Subida el 08/12/2026 11:54 a «Castorena · Tablas vigentes» con el nombre fijo y descargada de vuelta con SHA-256 igual."
+            "nota": "Subida el 08/12/2026 11:54 a «Castorena · Tablas vigentes» con el nombre fijo y descargada de vuelta con SHA-256 igual.",
+            "estado": "en Anteriores desde el 08/12/2026 12:02"
           },
           {
             "provider": "drive",
@@ -3211,13 +3212,14 @@
             "drive_file_id": "1Rf2x7uqURuDZU1eh6-RNRX1mzDHV_61X",
             "sha256": "859450fb5895d2adb23991fc8b550576205b92d7fba0df3b3482eff2cfd58345",
             "bytes": 74755,
-            "nota": "Copia en «INDEP · Expedientes Castorena / 00 · Reporte maestro y tablas», descargada de vuelta con SHA-256 igual."
+            "nota": "Copia en «INDEP · Expedientes Castorena / 00 · Reporte maestro y tablas», descargada de vuelta con SHA-256 igual.",
+            "estado": "copia de la carpeta maestra en la papelera desde el 08/12/2026 12:03"
           }
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         {
           "title": "Hoy · pendientes",
@@ -3305,7 +3307,8 @@
             "drive_file_id": "1_ZUq8Q380VGLtHFqCirqicRtjcAuMKts",
             "sha256": "39774866412bf7c5a935cf0ef7ff18cfe8146689e89610ed2b0cab90779284a8",
             "bytes": 28674,
-            "nota": "Subida el 08/12/2026 11:54 a «Castorena · Tablas vigentes» con el nombre fijo y descargada de vuelta con SHA-256 igual."
+            "nota": "Subida el 08/12/2026 11:54 a «Castorena · Tablas vigentes» con el nombre fijo y descargada de vuelta con SHA-256 igual.",
+            "estado": "en Anteriores desde el 08/12/2026 12:02"
           },
           {
             "provider": "drive",
@@ -3313,13 +3316,232 @@
             "drive_file_id": "1gTNTSa9rig5IHpzmAF3odUHIjCKZDrea",
             "sha256": "39774866412bf7c5a935cf0ef7ff18cfe8146689e89610ed2b0cab90779284a8",
             "bytes": 28674,
-            "nota": "Copia en «INDEP · Expedientes Castorena / 02 · JFCA», descargada de vuelta con SHA-256 igual."
+            "nota": "Copia en «INDEP · Expedientes Castorena / 02 · JFCA», descargada de vuelta con SHA-256 igual.",
+            "estado": "copia de la carpeta maestra en la papelera desde el 08/12/2026 12:03"
           },
           {
             "provider": "drive",
             "name": "maestro de la entrega 71 (procedimiento INDEP)",
             "drive_file_id": "14AgbqmeuuF48oh6gCjn7XsYQnKmSG--c",
             "nota": "Id informado por el agente principal como publicado y verificado; no lo releyó este agente."
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Junta Especial 2",
+        "Salas TFCA",
+        "Poder Judicial"
+      ],
+      "historical_only": false,
+      "scope_note": "Maestro lógico v33 validado por el procedimiento INDEP (entrega 71, 08/12/2026). Copia idéntica por bytes publicada el 08/12/2026 por la autorización de Emi del 04/11/2026. Respecto de v32 cambian 87 celdas en 44 folios, todas permitidas según comparar_excel.py con AUTORIZACIONES.json de la entrega: Junta Especial 2 E y F de las 29 filas (línea inicial con el apersonamiento según la definición de Emi, desde el cotejo de acuses del 14/10/2026 y el control del licenciado), Salas TFCA F, G y H según la tabla TFCA v8, y Poder Judicial H e I (557/2024 y 483/2024-III). Las fuentes de la entrega (control del licenciado, árbol del Drive del trabajo y dichos de Emi) no se copian a este repositorio público; la tabla v8 y el cotejo de acuses ya están en fuentes/. La matriz no modificó el maestro.",
+      "legal_validation_implied": false
+    },
+    {
+      "id": "tfca-8e68f71c52ad",
+      "family_id": "tfca",
+      "sha256": "8e68f71c52ad2ae58089e8533bcc65228a65334a40bba9fda57c08e004d644cc",
+      "size_bytes": 74862,
+      "snapshot_path": "fuentes/tfca/8e68f71c52ad_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "sesion",
+            "path": "trabajo/tfca_v9/Expedientes TFCA y San Lázaro.xlsx",
+            "sha256": "8e68f71c52ad2ae58089e8533bcc65228a65334a40bba9fda57c08e004d644cc",
+            "bytes": 74862,
+            "local_path": "fuentes/tfca/8e68f71c52ad_Expedientes_TFCA_y_San_Lazaro.xlsx",
+            "sheets": [
+              {
+                "title": "Hoy · pendientes",
+                "rows": 21,
+                "cols": 7,
+                "nonempty_cells": 128
+              },
+              {
+                "title": "Estado por expediente",
+                "rows": 18,
+                "cols": 17,
+                "nonempty_cells": 257
+              },
+              {
+                "title": "Bitácora de visitas",
+                "rows": 46,
+                "cols": 8,
+                "nonempty_cells": 346
+              },
+              {
+                "title": "Amparos",
+                "rows": 28,
+                "cols": 16,
+                "nonempty_cells": 402
+              },
+              {
+                "title": "Boletín TFCA",
+                "rows": 16,
+                "cols": 8,
+                "nonempty_cells": 106
+              },
+              {
+                "title": "Cobertura del Boletín",
+                "rows": 68,
+                "cols": 7,
+                "nonempty_cells": 395
+              },
+              {
+                "title": "Fuera de la tabla",
+                "rows": 179,
+                "cols": 8,
+                "nonempty_cells": 1223
+              },
+              {
+                "title": "Expedientes",
+                "rows": 45,
+                "cols": 5,
+                "nonempty_cells": 54
+              },
+              {
+                "title": "San Lázaro",
+                "rows": 11,
+                "cols": 10,
+                "nonempty_cells": 34
+              }
+            ]
+          },
+          {
+            "provider": "github",
+            "repository": "lianfixx/INDEP",
+            "visibility": "privado",
+            "path": "versiones/72_2026-12-08/FUENTE_Expedientes_TFCA_y_San_Lazaro_v9_2026-12-08.xlsx",
+            "sha256": "8e68f71c52ad2ae58089e8533bcc65228a65334a40bba9fda57c08e004d644cc",
+            "commit": "b317f0fbccdc8d792b9eee65ecc4d6f5236f5333",
+            "nota": "Fuente de la entrega 72 (mismos bytes)."
+          },
+          {
+            "provider": "drive",
+            "name": "Expedientes TFCA y San Lázaro.xlsx",
+            "drive_file_id": "1hRHzb2-lgu7ATqXzjMGJG9fg0JQil-_S",
+            "sha256": "8e68f71c52ad2ae58089e8533bcc65228a65334a40bba9fda57c08e004d644cc",
+            "bytes": 74862,
+            "nota": "Subida el 08/12/2026 12:02 a «Castorena · Tablas vigentes» con el nombre fijo y descargada de vuelta con SHA-256 igual."
+          },
+          {
+            "provider": "drive",
+            "name": "Expedientes TFCA y San Lázaro (v9, 08-12-2026).xlsx",
+            "drive_file_id": "1skRwoyupSaFE7iK4r3wI9IkcSB4Radxn",
+            "sha256": "8e68f71c52ad2ae58089e8533bcc65228a65334a40bba9fda57c08e004d644cc",
+            "bytes": 74862,
+            "nota": "Copia en «INDEP · Expedientes Castorena / 00 · Reporte maestro y tablas», descargada de vuelta con SHA-256 igual."
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        {
+          "title": "Hoy · pendientes",
+          "rows": 21,
+          "cols": 7,
+          "nonempty_cells": 128
+        },
+        {
+          "title": "Estado por expediente",
+          "rows": 18,
+          "cols": 17,
+          "nonempty_cells": 257
+        },
+        {
+          "title": "Bitácora de visitas",
+          "rows": 46,
+          "cols": 8,
+          "nonempty_cells": 346
+        },
+        {
+          "title": "Amparos",
+          "rows": 28,
+          "cols": 16,
+          "nonempty_cells": 402
+        },
+        {
+          "title": "Boletín TFCA",
+          "rows": 16,
+          "cols": 8,
+          "nonempty_cells": 106
+        },
+        {
+          "title": "Cobertura del Boletín",
+          "rows": 68,
+          "cols": 7,
+          "nonempty_cells": 395
+        },
+        {
+          "title": "Fuera de la tabla",
+          "rows": 179,
+          "cols": 8,
+          "nonempty_cells": 1223
+        },
+        {
+          "title": "Expedientes",
+          "rows": 45,
+          "cols": 5,
+          "nonempty_cells": 54
+        },
+        {
+          "title": "San Lázaro",
+          "rows": 11,
+          "cols": 10,
+          "nonempty_cells": 34
+        }
+      ],
+      "historical_only": false,
+      "scope_note": "Versión 9, del 08/12/2026: v8 con las respuestas de Emi de las 11:54. 1023/15: el apersonamiento electrónico acordado cuenta como apersonado («Sí, cuéntalo por favor»), en verde; la leyenda lo incluye. 927/17: cita literal de Emi sobre el lugar («El poder se recogió en las Salas y es en la quinta sala»), con la salvedad de que el 927/17 es de la Tercera Sala y la pregunta abierta de si esa copia era del 929/17; sigue «Poder devuelto, acuerdo por confirmar». Comparación v8 contra v9 celda por celda: 11 celdas, todas registradas con fuente; único cambio de estilo, J14 a verde. Encabezado y pie «v9, 08/12/2026».",
+      "legal_validation_implied": false,
+      "derived_from": "tfca-859450fb5895",
+      "Agente": "Claude (Opus 5.5, subagente de la sesión con Emi)"
+    },
+    {
+      "id": "indep-dfa47016e499",
+      "family_id": "indep",
+      "sha256": "dfa47016e49957edf140a6dc5a0ce789bee62f602ee5bfb532aac12d18f4ffd3",
+      "size_bytes": 28762,
+      "snapshot_path": "fuentes/indep/dfa47016e499_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "path": "versiones/72_2026-12-08/Control_de_expedientes_Junta_Especial_2-4.xlsx",
+            "sha256": "dfa47016e49957edf140a6dc5a0ce789bee62f602ee5bfb532aac12d18f4ffd3",
+            "bytes": 28762,
+            "version_logica": 34,
+            "provider": "github",
+            "repository": "lianfixx/INDEP",
+            "visibility": "privado",
+            "commit": "b317f0fbccdc8d792b9eee65ecc4d6f5236f5333",
+            "url": "https://github.com/lianfixx/INDEP/blob/main/versiones/72_2026-12-08/Control_de_expedientes_Junta_Especial_2-4.xlsx"
+          },
+          {
+            "provider": "drive",
+            "name": "INDEP - Control de expedientes (Juntas y Salas).xlsx",
+            "drive_file_id": "1wmOWlujVetz00pQCHxEyF0pzg4WHNdHB",
+            "sha256": "dfa47016e49957edf140a6dc5a0ce789bee62f602ee5bfb532aac12d18f4ffd3",
+            "bytes": 28762,
+            "nota": "Subida el 08/12/2026 12:02 a «Castorena · Tablas vigentes» con el nombre fijo y descargada de vuelta con SHA-256 igual."
+          },
+          {
+            "provider": "drive",
+            "name": "Control de expedientes Junta Especial 2-4 (vigente, v34 del 08-12-2026).xlsx",
+            "drive_file_id": "12rh5Eoj_wet_LaOdvLC15rJ99yP4NG-a",
+            "sha256": "dfa47016e49957edf140a6dc5a0ce789bee62f602ee5bfb532aac12d18f4ffd3",
+            "bytes": 28762,
+            "nota": "Copia en «INDEP · Expedientes Castorena / 02 · JFCA», descargada de vuelta con SHA-256 igual."
+          },
+          {
+            "provider": "drive",
+            "name": "maestro de la entrega 72 (procedimiento INDEP)",
+            "drive_file_id": "1oTYmrwZhJT9KSrw2vwhQu8Hbrw94gko5",
+            "nota": "Id informado por el agente principal como publicado; no lo releyó este agente."
           }
         ]
       },
@@ -3332,7 +3554,7 @@
         "Poder Judicial"
       ],
       "historical_only": false,
-      "scope_note": "Maestro lógico v33 validado por el procedimiento INDEP (entrega 71, 08/12/2026). Copia idéntica por bytes publicada el 08/12/2026 por la autorización de Emi del 04/11/2026. Respecto de v32 cambian 87 celdas en 44 folios, todas permitidas según comparar_excel.py con AUTORIZACIONES.json de la entrega: Junta Especial 2 E y F de las 29 filas (línea inicial con el apersonamiento según la definición de Emi, desde el cotejo de acuses del 14/10/2026 y el control del licenciado), Salas TFCA F, G y H según la tabla TFCA v8, y Poder Judicial H e I (557/2024 y 483/2024-III). Las fuentes de la entrega (control del licenciado, árbol del Drive del trabajo y dichos de Emi) no se copian a este repositorio público; la tabla v8 y el cotejo de acuses ya están en fuentes/. La matriz no modificó el maestro.",
+      "scope_note": "Maestro lógico v34 validado por el procedimiento INDEP (entrega 72, 08/12/2026). Copia idéntica por bytes publicada el 08/12/2026 por la autorización de Emi del 04/11/2026. Respecto de v33 cambian 4 celdas de Salas TFCA (F9 y G9, F15 y G15: 1023/15 apersonado en el Colegiado por apersonamiento electrónico acordado, y 927/17 con lo que dijo Emi a las 11:54), permitidas según comparar_excel.py con AUTORIZACIONES.json de la entrega. La matriz no modificó el maestro; los dichos de Emi de la entrega no se copian aquí.",
       "legal_validation_implied": false
     }
   ],
@@ -7364,6 +7586,40 @@
       "manifiesto_verificado": "MANIFIESTO_VERIFICADO (manifiesto.py verificar, 12 archivos, 08/12/2026)",
       "repository": "lianfixx/INDEP",
       "commit": "86c791d433c3c890be288007ebb3cd92c9571c73",
+      "family_id": "indep",
+      "validation_status": "estado_declarado_en_registros_y_manifiesto_verificado; sin revalidación jurídica"
+    },
+    {
+      "entrega": 72,
+      "carpeta": "72_2026-12-08",
+      "url": "https://github.com/lianfixx/INDEP/tree/b317f0fbccdc8d792b9eee65ecc4d6f5236f5333/versiones/72_2026-12-08",
+      "archivos_en_arbol": 9,
+      "registros_leidos": [
+        {
+          "nombre": "CONTINUIDAD.json",
+          "bytes": 117309,
+          "sha256": "87770e053a86b3a5e86d4769f5cb43482a95f2ebaf2a0d45b8576b96b6a5d513"
+        },
+        {
+          "nombre": "DOCUMENTOS.json",
+          "bytes": 2365,
+          "sha256": "d16ea788c8d910e013bfacea3ed2819d7d45c2d3fb69d9a04fcb38775faf8d81"
+        },
+        {
+          "nombre": "MANIFIESTO_SHA256.json",
+          "bytes": 1375,
+          "sha256": "d789b0349085307ab79bd3f320557944e082eb3a6e833c414907da3dfa410d73"
+        }
+      ],
+      "motivo": "Maestro lógico v34: respuestas de Emi de las 11:54 (1023/15 y 927/17).",
+      "estado_declarado": {
+        "github_ruta": "versiones/72_2026-12-08",
+        "commit": "b317f0fbccdc8d792b9eee65ecc4d6f5236f5333",
+        "drive": "publicado según el agente principal (id del maestro 1oTYmrwZhJT9KSrw2vwhQu8Hbrw94gko5)"
+      },
+      "manifiesto_verificado": "MANIFIESTO_VERIFICADO (manifiesto.py verificar, 8 archivos, 08/12/2026)",
+      "repository": "lianfixx/INDEP",
+      "commit": "b317f0fbccdc8d792b9eee65ecc4d6f5236f5333",
       "family_id": "indep",
       "validation_status": "estado_declarado_en_registros_y_manifiesto_verificado; sin revalidación jurídica"
     }
