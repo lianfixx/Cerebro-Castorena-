@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-08 · Regla: las siete tablas siempre vigentes en Drive
+
+- Agente: Claude (Opus 5.5, sesión con Emi)
+- Solicitud: Emi, 08/12/2026: «recuerda el mismo proceso para las demás tablas, de tenerlas vigentes y así».
+- Cambios: `cerebro/skill/SKILL.md`, punto 5 de «Sincronizar GitHub, Drive e iCloud». En cada cierre se compara la huella de la vigente de cada familia con la de Drive y, si difiere, se sube con nombre fijo, la anterior pasa a «Anteriores», se verifica por descarga y se actualiza el LÉEME. Antes de escribir se confirma que el conector de Drive está en la cuenta personal; el 08/12 quedó en la del trabajo y Emi decidió regresarlo a la personal.
+- Archivos: `cerebro/skill/SKILL.md`, este registro.
+- Verificación: validar_matriz.py y auditar_hashes.py (resultado en el commit).
+- Pendiente: Emi regresa el conector Google Drive a su cuenta personal; Escritorio e iCloud siguen sin enlazar.
+
 ## 2026-12-08 · Drive sincronizado y carpeta maestra de expedientes
 
 - Agente: Claude (Opus 5.5, sesión con Emi)
