@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-08 · TFCA v8 e INDEP v33 vigentes, en GitHub y en Drive
+
+- Agente: Claude (Opus 5.5, subagente de la sesión con Emi)
+- Solicitud: Emi, 08/12/2026 («hazlo bajo las reglas y parámetros exactas, audita una vez más»), por conducto del agente principal: integrar la tabla TFCA v8, corregida tras una auditoría independiente, y el maestro INDEP v33 de la entrega 71.
+- Cambios: `cerebro/fuentes/tfca/859450fb5895_Expedientes_TFCA_y_San_Lazaro.xlsx` (v8: 927/17 sin lugar ni fecha de la recogida de la copia; lo del 08/12 como informe por chat, no visita; 1023/15 con apersonamiento electrónico del 01/12/2026; contradicción de la bitácora anotada; 4801/04 pide agregar la copia, no devolverla; «apersonado» solo con acuerdo y poder devuelto) y `cerebro/fuentes/indep/39774866412b_Control_de_expedientes_Junta_Especial_2-4.xlsx` (maestro v33, copia idéntica; sin el control del licenciado ni otras fuentes de la entrega). Drive «Castorena · Tablas vigentes»: v8 (1NogRHNUx_YrdK1YzT9dhnY7voG32kKt4) y v33 (1_ZUq8Q380VGLtHFqCirqicRtjcAuMKts) con nombre fijo; v7 y v32 a Anteriores con fecha y huella; LÉEME nuevo (1WQza0mMamAdlWv-6LCXO2dKfUlITOTP0). Carpeta maestra: TFCA v8 en «00» (1Rf2x7uqURuDZU1eh6-RNRX1mzDHV_61X) y control v33 en «02 · JFCA» (1gTNTSa9rig5IHpzmAF3odUHIjCKZDrea); las copias anteriores, a la papelera.
+- Archivos: `cerebro/fuentes/tfca/` y `cerebro/fuentes/indep/` (uno nuevo en cada una), `cerebro/evidencia/tfca_v8_2026-12-08/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-08_1155.json` y este registro.
+- Verificación: v7 contra v8 celda por celda (24 celdas, todas registradas); INDEP v33: manifiesto verificado y `comparar_excel.py` (ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA, 87 celdas); los cinco archivos subidos a Drive, descargados de vuelta con SHA-256 igual; `validar_matriz.py` → aprobado; `auditar_hashes.py` → CORRECTO; `ia/test_guard.py` → aprobado.
+- Pendiente: respuestas de Emi (lugar de la recogida del 927/17 y cómo contar el apersonamiento electrónico del 1023/15); Escritorio e iCloud, al final.
+
 ## 2026-12-08 · TFCA v7 e INDEP v32 vigentes, en GitHub y en Drive
 
 - Agente: Claude (Opus 5.5, subagente de la sesión con Emi)

@@ -1,0 +1,128 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-08T11:55:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "4d8069b",
+  "Agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
+  "motivo": "Encargo del 08/12/2026 (agente principal de la sesión con Emi): integrar la tabla TFCA v8, corregida tras una auditoría independiente, y el maestro INDEP v33 de la entrega 71, en GitHub y en Drive.",
+  "scope": {
+    "families_reviewed": 2,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false,
+    "drive_modified_by_this_agent": true
+  },
+  "coverage": {
+    "github_matriz": "origin/main 4d8069b",
+    "github_indep": "copia local main 93a0d99 (entrega 71, commit 86c791d); solo lectura",
+    "drive": "conector de Google Drive con la cuenta personal (emilianogarciamilla@gmail.com)",
+    "no_accesibles": [
+      "Escritorio e iCloud: quedan para el final por indicación de Emi («al final va lo de iCloud»)",
+      "Library de ChatGPT"
+    ]
+  },
+  "versions_before": {
+    "tfca": "tfca-0f0ec0009541",
+    "indep": "indep-d1a9f298ac09 (v32)"
+  },
+  "versions_after": {
+    "tfca": "tfca-859450fb5895",
+    "indep": "indep-39774866412b (v33)",
+    "concentrado": "concentrado-19013131d8dd"
+  },
+  "hash_checks": {
+    "tfca": "859450fb5895d2adb23991fc8b550576205b92d7fba0df3b3482eff2cfd58345, 74755 B: igual en fuentes/tfca, en la fuente de la entrega 71, en Drive vigentes (1NogRHNUx_YrdK1YzT9dhnY7voG32kKt4) y en la carpeta maestra (1Rf2x7uqURuDZU1eh6-RNRX1mzDHV_61X), descargados de vuelta",
+    "indep": "39774866412bf7c5a935cf0ef7ff18cfe8146689e89610ed2b0cab90779284a8, 28674 B: igual a versiones/71_2026-12-08 de lianfixx/INDEP, en Drive vigentes (1_ZUq8Q380VGLtHFqCirqicRtjcAuMKts) y en 02 · JFCA (1gTNTSa9rig5IHpzmAF3odUHIjCKZDrea), descargados de vuelta; manifiesto.py: MANIFIESTO_VERIFICADO (12 archivos); comparar_excel.py: ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA (87 celdas)",
+    "leeme": "1WQza0mMamAdlWv-6LCXO2dKfUlITOTP0, 0dfea9576ca5193edf601a02176acdb2c3b26b4f37bc0ae5632bbb3c8c320c33, descargado de vuelta"
+  },
+  "changes": [
+    {
+      "familia": "tfca",
+      "operacion": "versión 8 vigente",
+      "antes": "0f0ec0009541",
+      "despues": "859450fb5895",
+      "detalle": "evidencia/tfca_v8_2026-12-08/CAMBIOS_v8.md: 24 celdas, con antes, después y fuente."
+    },
+    {
+      "familia": "indep",
+      "operacion": "copia e índice del maestro v33",
+      "antes": "d1a9f298ac09 (v32)",
+      "despues": "39774866412b (v33)",
+      "detalle": "Copia idéntica por bytes de la entrega 71. Sin el control del licenciado ni otras fuentes de la entrega."
+    }
+  ],
+  "sincronizacion": [
+    {
+      "destino": "github",
+      "archivo": "fuentes/tfca/859450fb5895_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "github",
+      "archivo": "fuentes/indep/39774866412b_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "drive",
+      "familia": "tfca",
+      "id": "1NogRHNUx_YrdK1YzT9dhnY7voG32kKt4",
+      "antes": "0f0ec0009541 (1KvohxFpsXhI0-SwMeTVhCARRJLDQXvjR, ahora en Anteriores)",
+      "despues": "859450fb5895",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "drive",
+      "familia": "indep",
+      "id": "1_ZUq8Q380VGLtHFqCirqicRtjcAuMKts",
+      "antes": "d1a9f298ac09 (111GVA6u-zkz8sX8Q82mX-W7Q3IHFSz4r, ahora en Anteriores)",
+      "despues": "39774866412b",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "drive",
+      "archivo": "LÉEME - versiones vigentes.txt",
+      "id": "1WQza0mMamAdlWv-6LCXO2dKfUlITOTP0",
+      "antes": "11nnP7zVRoGNqh_5YT7dN33bTZNeHG8xp (ahora en Anteriores)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "archivo": "00 · TFCA v8",
+      "id": "1Rf2x7uqURuDZU1eh6-RNRX1mzDHV_61X",
+      "antes": "1hgbOJ5UxaWae1pKrj3KD5LrvuqL5rFd7 (v7, a la papelera)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "archivo": "02 · JFCA control v33",
+      "id": "1gTNTSa9rig5IHpzmAF3odUHIjCKZDrea",
+      "antes": "1QK3t0kthUKeKb8ZYdIqzXf-PWY_-CFoq (v32, a la papelera)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "mac_escritorio",
+      "resultado": "pendiente",
+      "motivo": "Emi, 08/12/2026: «al final va lo de iCloud»; además la Mac no está enlazada"
+    },
+    {
+      "destino": "icloud",
+      "resultado": "pendiente",
+      "motivo": "Emi, 08/12/2026: «al final va lo de iCloud»; además la Mac no está enlazada"
+    }
+  ],
+  "dudas": [
+    "927/17: dónde y cuándo recogió Emi la copia certificada (Tercera Sala o Colegiado): pregunta abierta.",
+    "1023/15: cómo contar el apersonamiento electrónico, sin poder físico: pregunta abierta a Emi.",
+    "Copias de la Octava Sala: que sean del 1033/15 y del 256/17 es inferencia.",
+    "El id 14AgbqmeuuF48oh6gCjn7XsYQnKmSG--c lo informó el agente principal; este agente no lo releyó."
+  ],
+  "validacion": "validar_matriz.py, auditar_hashes.py e ia/test_guard.py antes del commit; resultado en CHANGELOG",
+  "proximo_paso": "Respuestas de Emi a las preguntas abiertas; Escritorio e iCloud al final."
+}

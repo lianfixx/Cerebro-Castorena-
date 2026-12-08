@@ -39,19 +39,19 @@
         "anteriores": "2 · Anteriores",
         "otras": "3 · Otras tablas"
       },
-      "estado": "pendiente para el final (Emi, 08/12/2026 11:23: «al final va lo de iCloud»): INDEP v32, Concentrado 19013131d8dd y TFCA v7",
+      "estado": "pendiente para el final (Emi, 08/12/2026: «al final va lo de iCloud»): INDEP v33, Concentrado 19013131d8dd y TFCA v8",
       "last_verified": "2026-11-09T16:30:00-06:00",
       "nota": "«1 · Vigentes» está en la barra lateral de Finder.",
-      "pendiente": "Reemplazar «INDEP - Control de expedientes (Juntas y Salas).xlsx» por d1a9f298ac09 (27015 B, v32), el Concentrado por 19013131d8dd y la TFCA por 0f0ec0009541 (74213 B, v7); mover las anteriores a Anteriores; actualizar el LÉEME."
+      "pendiente": "Reemplazar «INDEP - Control de expedientes (Juntas y Salas).xlsx» por 39774866412b (28674 B, v33), el Concentrado por 19013131d8dd y la TFCA por 859450fb5895 (74755 B, v8); mover las anteriores a Anteriores; actualizar el LÉEME."
     },
     {
       "id": "icloud",
       "ubicacion": "iCloud Drive/Castorena · Tablas vigentes/",
       "ruta_mac": "~/Library/Mobile Documents/com~apple~CloudDocs/Castorena · Tablas vigentes/",
-      "estado": "pendiente para el final (Emi, 08/12/2026 11:23: «al final va lo de iCloud»): INDEP v32, Concentrado 19013131d8dd y TFCA v7",
+      "estado": "pendiente para el final (Emi, 08/12/2026: «al final va lo de iCloud»): INDEP v33, Concentrado 19013131d8dd y TFCA v8",
       "last_verified": "2026-11-09T16:30:00-06:00",
       "anteriores": "iCloud Drive/Castorena · Tablas vigentes/Anteriores/ (creada el 09/11/2026 con la versión 55e9e955536e de Liverpool).",
-      "pendiente": "Reemplazar «INDEP - Control de expedientes (Juntas y Salas).xlsx» por d1a9f298ac09 (27015 B, v32), el Concentrado por 19013131d8dd y la TFCA por 0f0ec0009541 (74213 B, v7); mover las anteriores a Anteriores; actualizar el LÉEME."
+      "pendiente": "Reemplazar «INDEP - Control de expedientes (Juntas y Salas).xlsx» por 39774866412b (28674 B, v33), el Concentrado por 19013131d8dd y la TFCA por 859450fb5895 (74755 B, v8); mover las anteriores a Anteriores; actualizar el LÉEME."
     },
     {
       "id": "drive",
@@ -59,11 +59,11 @@
       "folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
       "parent_folder_id": "1ukWtDdOzdtMOaR9cGXkkuh2Ks-Ev-nrq",
       "cuenta": "emilianogarciamilla@gmail.com",
-      "estado": "sincronizado el 08/12/2026 11:35 (INDEP v32 y TFCA v7 subidas con nombre fijo y comprobadas por SHA-256 al descargarlas; las demás, sin cambio)",
-      "last_verified": "2026-12-08T11:35:00-06:00",
+      "estado": "sincronizado el 08/12/2026 11:55 (INDEP v33 y TFCA v8 subidas con nombre fijo y comprobadas por SHA-256 al descargarlas; las demás, sin cambio)",
+      "last_verified": "2026-12-08T11:55:00-06:00",
       "subida": "Subidos los 6 archivos el 09/11/2026 por Muse con el conector de Google Drive; SHA-256 verificado descargando de vuelta de Drive. Falta el LÉEME (no está en GitHub, solo en el Escritorio).",
       "anteriores_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
-      "leeme_file_id": "11nnP7zVRoGNqh_5YT7dN33bTZNeHG8xp",
+      "leeme_file_id": "1WQza0mMamAdlWv-6LCXO2dKfUlITOTP0",
       "nota": "Segunda verificación independiente de Claude Code (15:38): descargó cada archivo de Drive y comprobó SHA-256 y tamaño. El LÉEME y la subcarpeta Anteriores los creó Claude con el conector. La carpeta hereda acceso «cualquier persona con el enlace puede ver» de «CASTORENA ABOGADOS »; Emi decidió conservarlo (09/11/2026 16:04).",
       "permisos_observados": {
         "anyoneWithLink": "reader",
@@ -76,14 +76,16 @@
         "1Fu7oo5c591kEt8yZCv8LGu_IjxvD6gVs (09/11/2026, en Anteriores)",
         "1jl2RNaRepCMMoA14YisHI5rdBKAPXyqT (08/12/2026 05:42, en Anteriores)",
         "1KB8M-km1EqdokgqKmB2lrUQeGJfJDtpD (08/12/2026 10:35, en Anteriores)",
-        "1G-Nbf6QJ2DYhnr7R-rOZAuLoVzm_GZLW (08/12/2026 11:06, en Anteriores)"
+        "1G-Nbf6QJ2DYhnr7R-rOZAuLoVzm_GZLW (08/12/2026 11:06, en Anteriores)",
+        "11nnP7zVRoGNqh_5YT7dN33bTZNeHG8xp (08/12/2026 11:35, en Anteriores)"
       ],
       "concentrado_2026_11_17": "Vigente 1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt (fe4026421a68), comprobado por SHA-256 al descargarlo. En Anteriores: 1CEqqyTQOa79F9L74tpKDsrKRfU4ZC0tX «versión del 03-11-2026» (7cbaad8795b9) y 1GdOYU1hsWzcFw7HQ-jd7GIBIkWRRX2ra «versión del 17-11-2026 17.40» (eca13064f3b1). El LÉEME de Drive no se modificó.",
       "concentrado_2026_11_17_id12": "No escrito en Drive por instrucción de Emi de hacer solo la parte de GitHub. Metadatos leídos con el conector el 17/11/2026 18:50: 1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt sigue con 82271 B (fe4026421a68). Pendiente: mover ese archivo a Anteriores como «Concentrado de Expedientes (versión del 17-11-2026 17.55).xlsx» y subir 19013131d8dd con el nombre fijo.",
       "nota_2026_12_08": "La cuota de Google One estuvo excedida en noviembre y principios de diciembre; regularizada el 07/12/2026 (5 TB). Por eso se acumularon los pendientes de Drive.",
       "nota_2026_12_08_1036": "INDEP v30 c833d39bdaff (1tYtx0u4_8pgz4vPi1PLod5EcKFGWRzYy) y TFCA v5 f1c446a7ccf2 (14Cto9EiYSwOK57z6mfJGfxQuBjiaByZE) subidas con nombre fijo y releídas por descarga con SHA-256 igual; v29 y v4 en Anteriores con fecha y huella; LÉEME nuevo. A las 09:58 se habían descargado y comparado las siete vigentes de entonces (7/7).",
       "nota_2026_12_08_1106": "INDEP v31 66ffe36fd906 (1QFnN_uOfq62XJUqpY5xENgoJXUpuBuFx) y TFCA v6 b994f964ed46 (1qaqf4HAqz54xP43LJWHHVt9K8tHxX8Yr) con nombre fijo, verificadas por descarga; v30 y v5 en Anteriores con fecha y huella; LÉEME nuevo (1G-Nbf6QJ2DYhnr7R-rOZAuLoVzm_GZLW, SHA-256 40172af56a2e…, verificado por descarga). El conector permitió mover los archivos (canMoveItemWithinDrive true).",
-      "nota_2026_12_08_1135": "INDEP v32 d1a9f298ac09 (111GVA6u-zkz8sX8Q82mX-W7Q3IHFSz4r) y TFCA v7 0f0ec0009541 (1KvohxFpsXhI0-SwMeTVhCARRJLDQXvjR) con nombre fijo, verificadas por descarga; v31 y v6 en Anteriores con fecha y huella; LÉEME nuevo (11nnP7zVRoGNqh_5YT7dN33bTZNeHG8xp, SHA-256 3ed3be1b81ab…, verificado por descarga)."
+      "nota_2026_12_08_1135": "INDEP v32 d1a9f298ac09 (111GVA6u-zkz8sX8Q82mX-W7Q3IHFSz4r) y TFCA v7 0f0ec0009541 (1KvohxFpsXhI0-SwMeTVhCARRJLDQXvjR) con nombre fijo, verificadas por descarga; v31 y v6 en Anteriores con fecha y huella; LÉEME nuevo (11nnP7zVRoGNqh_5YT7dN33bTZNeHG8xp, SHA-256 3ed3be1b81ab…, verificado por descarga).",
+      "nota_2026_12_08_1155": "INDEP v33 39774866412b (1_ZUq8Q380VGLtHFqCirqicRtjcAuMKts) y TFCA v8 859450fb5895 (1NogRHNUx_YrdK1YzT9dhnY7voG32kKt4) con nombre fijo, verificadas por descarga; v32 y v7 en Anteriores con fecha y huella; LÉEME nuevo (1WQza0mMamAdlWv-6LCXO2dKfUlITOTP0, SHA-256 0dfea9576ca5…, verificado por descarga)."
     },
     {
       "id": "carpeta_maestra_indep",
@@ -102,7 +104,8 @@
       "nota": "No es carpeta de versiones vigentes: guarda expedientes digitales y carátulas. Las fotos originales siguen en las carpetas de Emi, enlazadas desde cada carátula.",
       "nota_2026_12_08_1036": "00: «Reporte maestro INDEP» (Doc 18mvd_xDhKUoGE9uusDOzLyI-YLEsQEPaVZw1hsjj8B4) y TFCA v5 (1g8DZRTOshY-Q2Gx7Jxik34WInVocYfvs). 02 · JFCA: control v30 (1I5kVALfgynNIg6GFSgOyDuMtM1ndZ5GF) y «INDEP - Reasignados TU330-334.xlsx» (1d-Wn2JSpKjLFqhgUQq5MDe6vxGSoWfm1). Las copias anteriores, a la papelera.",
       "nota_2026_12_08_1106": "00: TFCA v6 (1mmr744-OvddCVcnvCQ16JQw206gUvR8w), la v5 a la papelera. 02 · JFCA: control v31 (1KZefdtleuzIZCMp4xAqvy7LX-oM-sxl6), la v30 a la papelera. Ambas verificadas por SHA-256 al descargarlas.",
-      "nota_2026_12_08_1135": "00: TFCA v7 (1hgbOJ5UxaWae1pKrj3KD5LrvuqL5rFd7), la v6 a la papelera. 02 · JFCA: control v32 (1QK3t0kthUKeKb8ZYdIqzXf-PWY_-CFoq), la v31 a la papelera. Ambas verificadas por SHA-256 al descargarlas."
+      "nota_2026_12_08_1135": "00: TFCA v7 (1hgbOJ5UxaWae1pKrj3KD5LrvuqL5rFd7), la v6 a la papelera. 02 · JFCA: control v32 (1QK3t0kthUKeKb8ZYdIqzXf-PWY_-CFoq), la v31 a la papelera. Ambas verificadas por SHA-256 al descargarlas.",
+      "nota_2026_12_08_1155": "00: TFCA v8 (1Rf2x7uqURuDZU1eh6-RNRX1mzDHV_61X), la v7 a la papelera. 02 · JFCA: control v33 (1gTNTSa9rig5IHpzmAF3odUHIjCKZDrea), la v32 a la papelera. Ambas verificadas por SHA-256 al descargarlas."
     }
   ],
   "vigentes": [
@@ -130,40 +133,40 @@
     {
       "family_id": "indep",
       "nombre_fijo": "INDEP - Control de expedientes (Juntas y Salas).xlsx",
-      "sha256": "d1a9f298ac09f021cb8fddb4b4b1717e1f04df8df226bfc9cd7a136720608321",
-      "size_bytes": 27015,
-      "drive_file_id": "111GVA6u-zkz8sX8Q82mX-W7Q3IHFSz4r",
+      "sha256": "39774866412bf7c5a935cf0ef7ff18cfe8146689e89610ed2b0cab90779284a8",
+      "size_bytes": 28674,
+      "drive_file_id": "1_ZUq8Q380VGLtHFqCirqicRtjcAuMKts",
       "pendiente_destinos": {
         "desde": "2026-11-10T18:58:00-06:00",
         "sha256_que_aun_tienen": "6504026c7fa968c2877e8c689aad7d9daafe84e2d96eca90a00fb7d274eef865",
         "mac_escritorio": "pendiente para el final (Emi, 08/12/2026: «al final va lo de iCloud»)",
         "icloud": "pendiente para el final (Emi, 08/12/2026: «al final va lo de iCloud»)"
       },
-      "drive_file_id_anterior": "1QFnN_uOfq62XJUqpY5xENgoJXUpuBuFx (v31 66ffe36fd906, en Anteriores desde el 08/12/2026 11:35); 1tYtx0u4_8pgz4vPi1PLod5EcKFGWRzYy (v30); 14OwJ82pcMiTsvZXtEGmhktsXrw5BVP0k (v29); 1GAfWKd6Hlg18HCPP3vIHdKGh72mqAm6S (v21)",
+      "drive_file_id_anterior": "111GVA6u-zkz8sX8Q82mX-W7Q3IHFSz4r (v32 d1a9f298ac09, en Anteriores desde el 08/12/2026 11:54); 1QFnN_uOfq62XJUqpY5xENgoJXUpuBuFx (v31); 1tYtx0u4_8pgz4vPi1PLod5EcKFGWRzYy (v30); 14OwJ82pcMiTsvZXtEGmhktsXrw5BVP0k (v29); 1GAfWKd6Hlg18HCPP3vIHdKGh72mqAm6S (v21)",
       "drive_sincronizado": {
-        "fecha": "2026-12-08T11:35:00-06:00",
-        "sha256_verificado": "d1a9f298ac09f021cb8fddb4b4b1717e1f04df8df226bfc9cd7a136720608321",
-        "nota": "v32 subida con el nombre fijo y descargada de vuelta con SHA-256 igual; la v31 pasó a Anteriores."
+        "fecha": "2026-12-08T11:54:00-06:00",
+        "sha256_verificado": "39774866412bf7c5a935cf0ef7ff18cfe8146689e89610ed2b0cab90779284a8",
+        "nota": "v33 subida con el nombre fijo y descargada de vuelta con SHA-256 igual; la v32 pasó a Anteriores."
       },
-      "carpeta_maestra_file_id": "1QK3t0kthUKeKb8ZYdIqzXf-PWY_-CFoq (02 · JFCA; verificada por SHA-256; la copia v31 1KZefdtleuzIZCMp4xAqvy7LX-oM-sxl6, a la papelera)",
-      "entrega_drive_file_id": "10QacOTnwWFaYAFrhUEVFU7H832usdWDO (maestro de la entrega 70 en el Drive de INDEP; informado por el agente principal)"
+      "carpeta_maestra_file_id": "1gTNTSa9rig5IHpzmAF3odUHIjCKZDrea (02 · JFCA; verificada por SHA-256; la copia v32 1QK3t0kthUKeKb8ZYdIqzXf-PWY_-CFoq, a la papelera)",
+      "entrega_drive_file_id": "14AgbqmeuuF48oh6gCjn7XsYQnKmSG--c (maestro de la entrega 71 en el Drive de INDEP; informado por el agente principal)"
     },
     {
       "family_id": "tfca",
       "nombre_fijo": "Expedientes TFCA y San Lázaro.xlsx",
-      "sha256": "0f0ec0009541290d958f43a6c9f197f42c14b3c1968f3fda48705ed14d78a9fb",
-      "size_bytes": 74213,
-      "drive_file_id": "1KvohxFpsXhI0-SwMeTVhCARRJLDQXvjR",
+      "sha256": "859450fb5895d2adb23991fc8b550576205b92d7fba0df3b3482eff2cfd58345",
+      "size_bytes": 74755,
+      "drive_file_id": "1NogRHNUx_YrdK1YzT9dhnY7voG32kKt4",
       "drive_anterior_file_id": "1REhrNqIUnbUZCq2D8w-VblQPqAavfQ8N (v3, en la papelera de Drive; su copia íntegra sigue en fuentes/tfca/383013436b7b…)",
-      "last_verified": "2026-12-08T11:35:00-06:00 (v7 descargada de Drive, SHA-256 igual)",
-      "drive_anterior_vigente": "v6 b994f964ed46 en Anteriores: 1qaqf4HAqz54xP43LJWHHVt9K8tHxX8Yr «Expedientes TFCA y San Lázaro (v6, 08-12-2026, b994f964ed46).xlsx»; v5 f1c446a7ccf2: 14Cto9EiYSwOK57z6mfJGfxQuBjiaByZE; v4 bf90cf2ccc6d: 11sO-haMTOPMilwgQlGbogylT-VGVFSI6",
+      "last_verified": "2026-12-08T11:54:00-06:00 (v8 descargada de Drive, SHA-256 igual)",
+      "drive_anterior_vigente": "v7 0f0ec0009541 en Anteriores: 1KvohxFpsXhI0-SwMeTVhCARRJLDQXvjR «Expedientes TFCA y San Lázaro (v7, 08-12-2026, 0f0ec0009541).xlsx»; v6 b994f964ed46: 1qaqf4HAqz54xP43LJWHHVt9K8tHxX8Yr; v5 f1c446a7ccf2: 14Cto9EiYSwOK57z6mfJGfxQuBjiaByZE; v4 bf90cf2ccc6d: 11sO-haMTOPMilwgQlGbogylT-VGVFSI6",
       "pendiente_destinos": {
-        "desde": "2026-12-08T11:35:00-06:00",
-        "drive": "sincronizado 08/12/2026 11:35 (v7)",
+        "desde": "2026-12-08T11:54:00-06:00",
+        "drive": "sincronizado 08/12/2026 11:54 (v8)",
         "mac_escritorio": "pendiente para el final (Emi, 08/12/2026: «al final va lo de iCloud»); tiene d9e1dcc79a77",
         "icloud": "pendiente para el final (Emi, 08/12/2026: «al final va lo de iCloud»); tiene d9e1dcc79a77"
       },
-      "carpeta_maestra_file_id": "1hgbOJ5UxaWae1pKrj3KD5LrvuqL5rFd7 (00 · Reporte maestro y tablas; verificada por SHA-256; la copia v6 1mmr744-OvddCVcnvCQ16JQw206gUvR8w, a la papelera)"
+      "carpeta_maestra_file_id": "1Rf2x7uqURuDZU1eh6-RNRX1mzDHV_61X (00 · Reporte maestro y tablas; verificada por SHA-256; la copia v7 1hgbOJ5UxaWae1pKrj3KD5LrvuqL5rFd7, a la papelera)"
     },
     {
       "family_id": "archivo_muerto",
