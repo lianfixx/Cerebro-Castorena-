@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-08 · Drive al día: INDEP v30 y TFCA v5 con nombre fijo y comprobadas
+
+- Agente: Claude (Fable 5.2, sesión con Emi)
+- Solicitud: Emi, 08/12/2026: «Que todo esté siempre actualizado con los cerebros».
+- Cambios: `cerebro/SINCRONIZACION.json`. En «Castorena · Tablas vigentes» quedaron la INDEP v30 y la TFCA v5 con su nombre fijo; la v29 y la v4 pasaron a «Anteriores» con fecha y huella; LÉEME nuevo. En la carpeta maestra, control v30, tabla de reasignados y TFCA v5.
+- Archivos: `cerebro/SINCRONIZACION.json`, este registro.
+- Verificación: ambas descargadas de Drive con SHA-256 igual al de `cerebro/fuentes`; validar_matriz y auditar_hashes (resultado en el commit).
+- Pendiente: Escritorio e iCloud, cuando Emi enlace la Mac.
+
 ## 2026-12-08 · TFCA v5 vigente (revisión a fondo) e INDEP v30 indexado
 
 - Agente: Claude (Fable 5.2, subagente de la sesión con Emi)

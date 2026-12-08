@@ -59,11 +59,11 @@
       "folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
       "parent_folder_id": "1ukWtDdOzdtMOaR9cGXkkuh2Ks-Ev-nrq",
       "cuenta": "emilianogarciamilla@gmail.com",
-      "estado": "parcial: INDEP v30 subida según el agente principal (sin releer); TFCA v5 f1c446a7ccf2 pendiente de subir (sigue la v4); las demás, sincronizadas el 08/12/2026 05:43",
-      "last_verified": "2026-12-08T05:43:00-06:00",
+      "estado": "sincronizado el 08/12/2026 (las siete tablas, comprobadas por SHA-256 al descargarlas)",
+      "last_verified": "2026-12-08T10:36:00-06:00",
       "subida": "Subidos los 6 archivos el 09/11/2026 por Muse con el conector de Google Drive; SHA-256 verificado descargando de vuelta de Drive. Falta el LÉEME (no está en GitHub, solo en el Escritorio).",
       "anteriores_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
-      "leeme_file_id": "1jl2RNaRepCMMoA14YisHI5rdBKAPXyqT",
+      "leeme_file_id": "1KB8M-km1EqdokgqKmB2lrUQeGJfJDtpD",
       "nota": "Segunda verificación independiente de Claude Code (15:38): descargó cada archivo de Drive y comprobó SHA-256 y tamaño. El LÉEME y la subcarpeta Anteriores los creó Claude con el conector. La carpeta hereda acceso «cualquier persona con el enlace puede ver» de «CASTORENA ABOGADOS »; Emi decidió conservarlo (09/11/2026 16:04).",
       "permisos_observados": {
         "anyoneWithLink": "reader",
@@ -73,12 +73,13 @@
       "leemes_anteriores": [
         "1DYAmKR_P-rYdHXuHd9Xh-GC3gY4qQQiy",
         "1Kkrv_Atyd8FjJ1PflK4zXDcQYBlYSgFR",
-        "1Fu7oo5c591kEt8yZCv8LGu_IjxvD6gVs (09/11/2026, en Anteriores)"
+        "1Fu7oo5c591kEt8yZCv8LGu_IjxvD6gVs (09/11/2026, en Anteriores)",
+        "1jl2RNaRepCMMoA14YisHI5rdBKAPXyqT (08/12/2026 05:42, en Anteriores)"
       ],
-      "pendiente": "Subir TFCA v5 f1c446a7ccf2 con el nombre fijo y pasar la v4 a Anteriores; releer INDEP v30 y comparar SHA-256; actualizar el LÉEME.",
       "concentrado_2026_11_17": "Vigente 1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt (fe4026421a68), comprobado por SHA-256 al descargarlo. En Anteriores: 1CEqqyTQOa79F9L74tpKDsrKRfU4ZC0tX «versión del 03-11-2026» (7cbaad8795b9) y 1GdOYU1hsWzcFw7HQ-jd7GIBIkWRRX2ra «versión del 17-11-2026 17.40» (eca13064f3b1). El LÉEME de Drive no se modificó.",
       "concentrado_2026_11_17_id12": "No escrito en Drive por instrucción de Emi de hacer solo la parte de GitHub. Metadatos leídos con el conector el 17/11/2026 18:50: 1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt sigue con 82271 B (fe4026421a68). Pendiente: mover ese archivo a Anteriores como «Concentrado de Expedientes (versión del 17-11-2026 17.55).xlsx» y subir 19013131d8dd con el nombre fijo.",
-      "nota_2026_12_08": "La cuota de Google One estuvo excedida en noviembre y principios de diciembre; regularizada el 07/12/2026 (5 TB). Por eso se acumularon los pendientes de Drive."
+      "nota_2026_12_08": "La cuota de Google One estuvo excedida en noviembre y principios de diciembre; regularizada el 07/12/2026 (5 TB). Por eso se acumularon los pendientes de Drive.",
+      "nota_2026_12_08_1036": "INDEP v30 c833d39bdaff (1tYtx0u4_8pgz4vPi1PLod5EcKFGWRzYy) y TFCA v5 f1c446a7ccf2 (14Cto9EiYSwOK57z6mfJGfxQuBjiaByZE) subidas con nombre fijo y releídas por descarga con SHA-256 igual; v29 y v4 en Anteriores con fecha y huella; LÉEME nuevo. A las 09:58 se habían descargado y comparado las siete vigentes de entonces (7/7)."
     },
     {
       "id": "carpeta_maestra_indep",
@@ -94,7 +95,8 @@
         "03 · Boletines revisados": "1Wmjj8GD3956X6S3KF-wZ6tHzetHfFupb"
       },
       "registro": "lianfixx/INDEP tfca/fuentes/revision_2026-12-07/CARPETA_MAESTRA.md",
-      "nota": "No es carpeta de versiones vigentes: guarda expedientes digitales y carátulas. Las fotos originales siguen en las carpetas de Emi, enlazadas desde cada carátula."
+      "nota": "No es carpeta de versiones vigentes: guarda expedientes digitales y carátulas. Las fotos originales siguen en las carpetas de Emi, enlazadas desde cada carátula.",
+      "nota_2026_12_08_1036": "00: «Reporte maestro INDEP» (Doc 18mvd_xDhKUoGE9uusDOzLyI-YLEsQEPaVZw1hsjj8B4) y TFCA v5 (1g8DZRTOshY-Q2Gx7Jxik34WInVocYfvs). 02 · JFCA: control v30 (1I5kVALfgynNIg6GFSgOyDuMtM1ndZ5GF) y «INDEP - Reasignados TU330-334.xlsx» (1d-Wn2JSpKjLFqhgUQq5MDe6vxGSoWfm1). Las copias anteriores, a la papelera."
     }
   ],
   "vigentes": [
@@ -134,8 +136,8 @@
       "drive_file_id_anterior": "14OwJ82pcMiTsvZXtEGmhktsXrw5BVP0k (v29 59f41f5729e8, en Anteriores); antes, 1GAfWKd6Hlg18HCPP3vIHdKGh72mqAm6S (v21)",
       "drive_sincronizado": {
         "fecha": "2026-12-08",
-        "sha256_verificado": "no verificado por este agente",
-        "nota": "El agente principal de la sesión del 08/12/2026 informó que subió la v30 (c833d39bdaff) con el nombre fijo y pasó la v29 a Anteriores. Falta releer el destino y comparar SHA-256 para darlo por comprobado."
+        "sha256_verificado": "c833d39bdaffb4690298a4ca76bee84a4495d28d656722d422001d4871b2bb0f",
+        "nota": "Descargada de Drive por el agente principal a las 10:12 con SHA-256 igual; la v29 pasó a Anteriores (14OwJ82pcMiTsvZXtEGmhktsXrw5BVP0k)."
       }
     },
     {
@@ -143,13 +145,13 @@
       "nombre_fijo": "Expedientes TFCA y San Lázaro.xlsx",
       "sha256": "f1c446a7ccf238d6a4ec94654fd36b5cb6834545c119c1743401fd3fecee7178",
       "size_bytes": 71651,
-      "drive_file_id": "pendiente: la v5 la sube el agente principal de la sesión del 08/12/2026",
+      "drive_file_id": "14Cto9EiYSwOK57z6mfJGfxQuBjiaByZE",
       "drive_anterior_file_id": "1REhrNqIUnbUZCq2D8w-VblQPqAavfQ8N (v3, en la papelera de Drive; su copia íntegra sigue en fuentes/tfca/383013436b7b…)",
-      "last_verified": "2026-12-08T05:43:00-06:00 (de la v4; la v5 aún no está en Drive)",
-      "drive_anterior_vigente": "En Drive sigue la v4 bf90cf2ccc6d con el nombre fijo (11sO-haMTOPMilwgQlGbogylT-VGVFSI6); al subir la v5 debe pasar a Anteriores con fecha y huella en el nombre",
+      "last_verified": "2026-12-08T10:35:00-06:00 (v5 descargada de Drive, SHA-256 igual)",
+      "drive_anterior_vigente": "v4 bf90cf2ccc6d en Anteriores: 11sO-haMTOPMilwgQlGbogylT-VGVFSI6 «Expedientes TFCA y San Lázaro (v4, 02-12-2026, bf90cf2ccc6d).xlsx»",
       "pendiente_destinos": {
         "desde": "2026-12-08T10:35:00-06:00",
-        "drive": "pendiente: subir f1c446a7ccf2 con el nombre fijo, mover la v4 a Anteriores, comprobar por descarga y actualizar el LÉEME (agente principal)",
+        "drive": "sincronizado 08/12/2026",
         "mac_escritorio": "pendiente: Mac no enlazada; tiene d9e1dcc79a77",
         "icloud": "pendiente: Mac no enlazada; tiene d9e1dcc79a77"
       }
