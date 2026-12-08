@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-08 · TFCA v11 e INDEP v36 vigentes, en GitHub y en Drive
+
+- Agente: Claude (Fable 5.2, subagente de la sesión con Emi)
+- Solicitud: agente principal de la sesión con Emi, 08/12/2026: integrar la tabla TFCA v11, que corrige los restos que encontró la segunda auditoría, y el maestro INDEP v36 de la entrega 74.
+- Cambios: `cerebro/fuentes/tfca/f86f69a92369_Expedientes_TFCA_y_San_Lazaro.xlsx` (v11: sin fechas estimadas del cumplimiento del 927/17; DT 1110/2026 al día; acuerdos del 1033/15 y del 256/17 ya en las fotos; bitácora del 927/17 «sin efecto»; citas literales de Emi; datos del control por verificar) y `cerebro/fuentes/indep/897f8c9bcf1c_Control_de_expedientes_Junta_Especial_2-4.xlsx` (maestro v36, copia idéntica; sin el PDF del acuse). Drive «Castorena · Tablas vigentes»: v11 (1Jwr8C6NXztBegf3c0VUatliFGFMLIFqB) y v36 (13qMn--zvgUOd30bzJVKEdEOxurWbr0yN) con nombre fijo; v10 y v35 a Anteriores con fecha y huella; LÉEME nuevo (16uEjTy1PmlK6GHvhO8eW_r_M5F2GUl98). Carpeta maestra: TFCA v11 en «00» (1V9PhwMlvZu2LizfKZXyZlyrpkhImglfu) y control v36 en «02 · JFCA» (1LDTqXCzDLl7emTqkpcx7jUGk95_WNWL-); las copias anteriores, a la papelera.
+- Archivos: `cerebro/fuentes/tfca/` y `cerebro/fuentes/indep/` (uno nuevo en cada una), `cerebro/evidencia/tfca_v11_2026-12-08/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-08_1657.json` y este registro.
+- Verificación: v10 contra v11 celda por celda (18 celdas, todas registradas); INDEP v36: manifiesto verificado y `comparar_excel.py` (ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA, 25 celdas); los cinco archivos subidos a Drive, descargados de vuelta con SHA-256 igual; `validar_matriz.py` → aprobado; `auditar_hashes.py` → CORRECTO; `ia/test_guard.py` → aprobado.
+- Pendiente: 927/17 (si el apersonamiento en el Colegiado fue electrónico o hay poder por recoger; acuerdo de la Tercera Sala); Escritorio e iCloud, al final.
+
 ## 2026-12-08 · TFCA v10 e INDEP v35 vigentes, en GitHub y en Drive
 
 - Agente: Claude (Opus 5.5, subagente de la sesión con Emi)

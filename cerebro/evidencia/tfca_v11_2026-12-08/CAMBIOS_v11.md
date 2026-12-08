@@ -1,0 +1,78 @@
+# Cambios de la v10 (ec63d5725547) a la v11 · 08/12/2026
+
+Fuente: segunda auditoría de la v10 y FUENTE_dichos_Emi_2026-12-08_v4.md. Misma estructura; ningún estilo cambiado. Encabezado y pie «v11, 08/12/2026». 18 celdas, todas registradas.
+
+- **Amparos!N7**
+  - Antes: Tercera Sala: nuevo laudo en cumplimiento; preguntar si ya se firmó. El licenciado estima el informe de cumplimiento de la Sala hacia el 24/12/2026 o el 12/01/2027 (plazo de la autoridad; cómputo por verificar, no calculado aquí). Preparar defensa de fondo (retiro voluntario 2003, baja de 2014).
+  - Después: Tercera Sala: nuevo laudo en cumplimiento; preguntar si ya se firmó. Informe de cumplimiento de la Sala: plazo de la autoridad, pendiente de verificar (el licenciado lo marca por verificar). Preparar defensa de fondo (retiro voluntario 2003, baja de 2014).
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Amparos!I9**
+  - Antes: El actor, por conducto de Rogelio Paredes Pérez. Tercero interesado reconocido: Nacional Financiera, fiduciaria del FOPESIBAN. El INDEP no figura.
+  - Después: El actor, por conducto de Rogelio Paredes Pérez. Tercero interesado reconocido: Nacional Financiera, fiduciaria del FOPESIBAN. El INDEP no figuraba; personalidad reconocida el 02/12/2026.
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Amparos!K9**
+  - Antes: Admitido el 10/11/2026 (lista de 11/11/2026). El INDEP presentó su apersonamiento electrónico el 01/12/2026 y el Colegiado reconoció su personalidad el 02/12/2026. Alegatos y amparo adhesivo del INDEP presentados (acuse 13668424/2026): el 03/12 según el control del licenciado; Emi precisó el 08/12 que fue el jueves 03/12 en la Oficialía General y el viernes 04/12 en el Tribunal Colegiado, en línea, lo que coincide con el acuse. Sin turno a ponencia al 02/12/2026; la carátula trae la nota «turnar 8/dic/26».
+  - Después: Admitido el 10/11/2026 (lista de 11/11/2026). El INDEP presentó su apersonamiento electrónico el 01/12/2026 y el Colegiado reconoció su personalidad el 02/12/2026. Alegatos y amparo adhesivo del INDEP presentados (acuse 13668424/2026): el 03/12 según el control del licenciado; Emi precisó el 08/12 que fue el jueves 03/12 en la Oficialía General y el viernes 04/12 en el Tribunal Colegiado, en línea, lo que coincide con el acuse. Sin turno a ponencia al 02/12/2026 (SISE); la carátula trae la nota «turnar 8/dic/26», por verificar.
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Hoy · pendientes!E15**
+  - Antes: Fotografiar los resolutivos del laudo de 07/07/2021 (no están en las fotos). Pedir el acuerdo publicado el 23/11.
+  - Después: Fotografiar los resolutivos del laudo de 07/07/2021 (no están en las fotos). El acuerdo que pidió el licenciado ya está en las fotos del 27/11 (foja 724 en el 1033/15); avisarle.
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Hoy · pendientes!E16**
+  - Antes: Pedir el acuerdo publicado el 10/11.
+  - Después: El acuerdo que pidió el licenciado ya está en las fotos del 27/11 (foja 1011 en el 256/17); avisarle.
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Bitácora de visitas!E45**
+  - Antes: Emi recogió la copia certificada del poder. Fecha de recogida no precisada; lo informó Emi el 08/12/2026 (la fila va con esa fecha). Corrección de Emi (12:09): la copia era del 929/17, de la Quinta Sala, no del 927/17 («Me confundí justo, recogí la copia del que está en la quinta sala»).
+  - Después: Sin efecto para el 927/17 (la copia era del 929/17, Quinta Sala; corrección de Emi de las 12:09). Emi recogió la copia certificada del poder. Fecha de recogida no precisada; lo informó Emi el 08/12/2026 (la fila va con esa fecha). Corrección de Emi (12:09): la copia era del 929/17, de la Quinta Sala, no del 927/17 («Me confundí justo, recogí la copia del que está en la quinta sala»).
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Bitácora de visitas!D45**
+  - Antes: 927/17
+  - Después: 927/17 (sin efecto) · 929/17
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Bitácora de visitas!B46**
+  - Antes: TFCA (sede sin precisar) · informado por Emi en el chat el 08/12; no es visita
+  - Después: TFCA · informado por Emi en el chat el 08/12; no es visita
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Bitácora de visitas!C46**
+  - Antes: Quinta Sala o sede sin precisar
+  - Después: Quinta Sala (según Emi, 12:09)
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Bitácora de visitas!G31**
+  - Antes: Confirmar si las copias certificadas ya se recibieron o si se recogen el jueves 03/12 (ver fila del 01/12).
+  - Después: Confirmar si las copias certificadas ya se recibieron o si se recogen el jueves 03/12 (ver fila del 01/12). (resuelto: Emi informó el 08/12 que ya las recogió)
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Bitácora de visitas!C45**
+  - Antes: Quinta Sala, según Emi: «El poder se recogió en las Salas y es en la quinta sala» (el 927/17 es de la Tercera Sala)
+  - Después: Quinta Sala, según Emi: «El poder se recogió el las Salas y es en la quinta sala» (sic) (el 927/17 es de la Tercera Sala)
+  - Fuente: FUENTE_dichos_Emi_2026-12-08_v4.md (entrega 73 de INDEP): cita literal
+- **Estado por expediente!K14**
+  - Antes: En el Colegiado (DT 1110/2026): el INDEP presentó su apersonamiento electrónico el 01/12/2026 a las 12:25 (acuse 18209158/2026, según el historial del control del licenciado); el Tribunal reconoció su personalidad y le dio acceso electrónico el 02/12/2026; es electrónico, sin poder físico que devolver, y Emi decidió el 08/12/2026 (11:54) que cuenta como apersonado («Sí, cuéntalo por favor»). En la Sala: escrito del 14/10/2026 reservado porque el expediente está en el Colegiado; sin acuerdo que lo resuelva. 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.
+  - Después: En el Colegiado (DT 1110/2026): el INDEP presentó su apersonamiento electrónico el 01/12/2026 a las 12:25 (acuse 18209158/2026, según el historial del control del licenciado); el Tribunal reconoció su personalidad y le dio acceso electrónico el 02/12/2026; es electrónico, sin poder físico que devolver, y Emi decidió el 08/12/2026 (11:54) que cuenta como apersonado («Si cuéntalo por favor» (sic)). En la Sala: escrito del 14/10/2026 reservado porque el expediente está en el Colegiado; sin acuerdo que lo resuelva. 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.
+  - Fuente: FUENTE_dichos_Emi_2026-12-08_v4.md (entrega 73 de INDEP): cita literal
+- **Amparos!F7**
+  - Antes: 30736/2025 (referencia de boletín)
+  - Después: 30736/2025 (según el control del licenciado, por verificar)
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Estado por expediente!L12**
+  - Antes: DT 1131/2025, 8.º TCC Trabajo, ponencia C: resuelto el 29/10/2026, ampara para efectos; en cumplimiento ante la Tercera Sala. Referencia TFCA 30736/2025.
+  - Después: DT 1131/2025, 8.º TCC Trabajo, ponencia C: resuelto el 29/10/2026, ampara para efectos; en cumplimiento ante la Tercera Sala. Referencia TFCA 30736/2025 (según el control del licenciado, por verificar).
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Estado por expediente!L6**
+  - Antes: SISE 02/12/2026: DT 1151/2025 del Tercer TCC del Trabajo; reclama el laudo de 11/02/2025 (nivelación de pensión); admitido 21/10/2025; turnado 25/11/2025 a la ponencia B (Mgdo. Gustavo Sánchez Fierros); 26/11/2025 el apoderado del tercero interesado se apersonó y sus manifestaciones solo se glosaron por extemporáneas; sin sentencia.
+DT 1151/2025, 3.er TCC Trabajo, ponencia B.
+  - Después: SISE 02/12/2026: DT 1151/2025 del Tercer TCC del Trabajo; reclama el laudo de 11/02/2025 (nivelación de pensión); admitido 21/10/2025; turnado 25/11/2025 a la ponencia B (Mgdo. Gustavo Sánchez Fierros, según el control, por verificar); 26/11/2025 el apoderado del tercero interesado se apersonó y sus manifestaciones solo se glosaron por extemporáneas; sin sentencia.
+DT 1151/2025, 3.er TCC Trabajo, ponencia B.
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Amparos!K6**
+  - Antes: En ponencia B (Mgdo. Gustavo Sánchez Fierros) desde 25/11/2025; sin sentencia al 02/12/2026. El 03/12/2026 seguía en ponencia, sin listar; lo tiene el Lic. Enrique, secretario proyectista. Apersonamiento del INDEP presentado el 07/12/2026 según el control del licenciado (acuse por agregar).
+  - Después: En ponencia B (Mgdo. Gustavo Sánchez Fierros, según el control, por verificar) desde 25/11/2025; sin sentencia al 02/12/2026. El 03/12/2026 seguía en ponencia, sin listar; lo tiene el Lic. Enrique, secretario proyectista. Apersonamiento del INDEP presentado el 07/12/2026 según el control del licenciado (acuse por agregar).
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Estado por expediente!A2**
+  - Antes: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026); si el apersonamiento es electrónico y está acordado, también cuenta (Emi, 08/12/2026 11:54). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v10): visitas del 02 y 03/12, lo que Emi informó por chat el 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.
+  - Después: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026); si el apersonamiento es electrónico y está acordado, también cuenta (Emi, 08/12/2026 11:54). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v11): visitas del 02 y 03/12, lo que Emi informó por chat el 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
+- **Hoy · pendientes!A2**
+  - Antes: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v10: 08/12/2026, con la compilación de apersonamientos actualizada ese día. «N.º» es el número del expediente en el reporte maestro.
+  - Después: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v11: 08/12/2026, con la compilación de apersonamientos actualizada ese día. «N.º» es el número del expediente en el reporte maestro.
+  - Fuente: Segunda auditoría de la v10 (08/12/2026), transmitida por el agente principal
