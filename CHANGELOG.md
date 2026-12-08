@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-08 · Cierre diario programado (18:45): sin cambios
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: tarea programada diaria (TAREA_PROGRAMADA.txt).
+- Cambios: ninguno en las fuentes. INDEP entregas 64 y 65 (boletines 212 y 213) sin coincidencias ni Excel nuevo; v29 sigue vigente. Concentrado y TFCA sin cambio en Drive.
+- Archivos: `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-08_1845.json`, este registro.
+- Pendiente: Emi sube INDEP v29 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud.
+
 ## 2026-12-03 · Cierre diario programado (18:44): maestro INDEP v29 copiado a la matriz
 
 - Agente: Claude Code (ejecución programada)

@@ -1,0 +1,44 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-08T18:45:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "b8cc2f7",
+  "Agente": "Claude Code (ejecución programada)",
+  "scope": {
+    "families_reviewed": 5,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false
+  },
+  "coverage": {
+    "github_matriz": "leído (origin/main 6ac0588); escritura en rama claude/amazing-allen-g30t7c",
+    "github_indep": "leído (origin/main f448a58): entregas 64 (boletín 212, 04/12) y 65 (boletín 213, 07/12), ambas sin coincidencias y sin Excel nuevo; vigente sigue v29",
+    "drive": "Concentrado (1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt) 82271 B, mod. 2026-11-17T23:52:18Z, sin cambio; TFCA v4 (11sO-haMTOPMilwgQlGbogylT-VGVFSI6) 58447 B, mod. 2026-12-02T21:45:33Z, sin cambio",
+    "no_accesibles": [
+      "Escritorio e iCloud (no enlazados)",
+      "Library de ChatGPT"
+    ]
+  },
+  "versions_before": {
+    "indep": "indep-59f41f5729e8 (v29)",
+    "concentrado": "concentrado-19013131d8dd",
+    "tfca": "tfca-bf90cf2ccc6d"
+  },
+  "versions_after": {
+    "indep": "indep-59f41f5729e8 (v29)",
+    "concentrado": "concentrado-19013131d8dd",
+    "tfca": "tfca-bf90cf2ccc6d"
+  },
+  "hash_checks": {
+    "indep": "manifiesto.py verificar entregas 64 y 65: errores [] ; ninguna incluye xlsx; referencia inmutable v29 59f41f5729e8",
+    "comparar_excel": "--base sobre v29: 45 folios, 44 turnos"
+  },
+  "changes": [],
+  "results": "Sin cambios en las cinco familias. INDEP publicó entregas 64 y 65 (boletines 212 y 213) sin coincidencias ni cambio del Excel; no se copia nada. Concentrado y TFCA sin cambio en Drive.",
+  "dudas": [
+    "Drive, Escritorio e iCloud siguen con INDEP v21 y Concentrado anterior.",
+    "ESTADO_API/entregas INDEP 64-65 marcan Drive NO_PUBLICADO_CUOTA; la matriz no lo modifica."
+  ],
+  "validacion": "validar_matriz.py y auditar_hashes.py: ver CHANGELOG",
+  "proximo_paso": "Emi: subir INDEP v29 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud. Siguiente cierre: revisar entregas INDEP posteriores a la 65."
+}
