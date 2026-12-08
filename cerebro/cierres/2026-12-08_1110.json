@@ -1,0 +1,130 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-08T11:10:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "a57bffd",
+  "Agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
+  "motivo": "Encargo del 08/12/2026 transmitido por el agente principal de la sesión con Emi: integrar la tabla TFCA v6 y el maestro INDEP v31 de la entrega 69, en GitHub y en Drive.",
+  "scope": {
+    "families_reviewed": 2,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false,
+    "drive_modified_by_this_agent": true
+  },
+  "coverage": {
+    "github_matriz": "origin/main a57bffd",
+    "github_indep": "copia local main cac52dc (entrega 69, commit 06f2d8a); solo lectura",
+    "drive": "conector de Google Drive con la cuenta personal (emilianogarciamilla@gmail.com)",
+    "no_accesibles": [
+      "Escritorio e iCloud (no enlazados)",
+      "Library de ChatGPT"
+    ]
+  },
+  "versions_before": {
+    "tfca": "tfca-f1c446a7ccf2",
+    "indep": "indep-c833d39bdaff (v30)"
+  },
+  "versions_after": {
+    "tfca": "tfca-b994f964ed46",
+    "indep": "indep-66ffe36fd906 (v31)",
+    "concentrado": "concentrado-19013131d8dd"
+  },
+  "hash_checks": {
+    "tfca": "b994f964ed462441c2f031f180cd27f381c621ecc93b20b0c150e181c9dfa496, 73501 B: igual en fuentes/tfca, en Drive vigentes (1qaqf4HAqz54xP43LJWHHVt9K8tHxX8Yr) y en la carpeta maestra (1mmr744-OvddCVcnvCQ16JQw206gUvR8w), descargados de vuelta",
+    "indep": "66ffe36fd9060233f2cd76283fea3ff10954ee1968bf1fe22198525d22d8e2f1, 20626 B: igual a versiones/69_2026-12-08 de lianfixx/INDEP, en Drive vigentes (1QFnN_uOfq62XJUqpY5xENgoJXUpuBuFx) y en 02 · JFCA (1KZefdtleuzIZCMp4xAqvy7LX-oM-sxl6), descargados de vuelta; manifiesto.py: MANIFIESTO_VERIFICADO (10 archivos); comparar_excel.py: ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA (10 celdas)",
+    "leeme": "1G-Nbf6QJ2DYhnr7R-rOZAuLoVzm_GZLW, 40172af56a2e0c40336486a87cdcc6681782bee5446e623c5cf54fb50a69c2a3, descargado de vuelta"
+  },
+  "changes": [
+    {
+      "familia": "tfca",
+      "operacion": "versión 6 vigente",
+      "antes": "f1c446a7ccf2",
+      "despues": "b994f964ed46",
+      "detalle": "evidencia/tfca_v6_2026-12-08/CAMBIOS_v6.md: 69 celdas (55 cambiadas, 14 nuevas) con antes, después y fuente; misma estructura que la v5."
+    },
+    {
+      "familia": "indep",
+      "operacion": "copia e índice del maestro v31",
+      "antes": "c833d39bdaff (v30)",
+      "despues": "66ffe36fd906 (v31)",
+      "detalle": "Copia idéntica por bytes de la entrega 69. Sin los PDF de acuses (repositorio público)."
+    }
+  ],
+  "sincronizacion": [
+    {
+      "destino": "github",
+      "archivo": "fuentes/tfca/b994f964ed46_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "github",
+      "archivo": "fuentes/indep/66ffe36fd906_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "drive",
+      "familia": "tfca",
+      "archivo": "Expedientes TFCA y San Lázaro.xlsx",
+      "id": "1qaqf4HAqz54xP43LJWHHVt9K8tHxX8Yr",
+      "antes": "f1c446a7ccf2 (14Cto9EiYSwOK57z6mfJGfxQuBjiaByZE, ahora en Anteriores)",
+      "despues": "b994f964ed46",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "drive",
+      "familia": "indep",
+      "archivo": "INDEP - Control de expedientes (Juntas y Salas).xlsx",
+      "id": "1QFnN_uOfq62XJUqpY5xENgoJXUpuBuFx",
+      "antes": "c833d39bdaff (1tYtx0u4_8pgz4vPi1PLod5EcKFGWRzYy, ahora en Anteriores)",
+      "despues": "66ffe36fd906",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "drive",
+      "archivo": "LÉEME - versiones vigentes.txt",
+      "id": "1G-Nbf6QJ2DYhnr7R-rOZAuLoVzm_GZLW",
+      "antes": "1KB8M-km1EqdokgqKmB2lrUQeGJfJDtpD (ahora en Anteriores)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "archivo": "00 · TFCA v6",
+      "id": "1mmr744-OvddCVcnvCQ16JQw206gUvR8w",
+      "antes": "1g8DZRTOshY-Q2Gx7Jxik34WInVocYfvs (v5, a la papelera)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "archivo": "02 · JFCA control v31",
+      "id": "1KZefdtleuzIZCMp4xAqvy7LX-oM-sxl6",
+      "antes": "1I5kVALfgynNIg6GFSgOyDuMtM1ndZ5GF (v30, a la papelera)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "mac_escritorio",
+      "resultado": "no accesible",
+      "motivo": "Mac no enlazada"
+    },
+    {
+      "destino": "icloud",
+      "resultado": "no accesible",
+      "motivo": "Mac no enlazada"
+    }
+  ],
+  "dudas": [
+    "927/17: la Tercera Sala devolvió la copia certificada del poder el 08/12; podría haber acuerdo sobre el escrito en la Sala. La tabla lo deja «Sala por confirmar».",
+    "929/17: no consta que se haya recogido la copia certificada del poder.",
+    "El id 1-B-j-AoLe3I78b-ID6YCsbbZYb8GEtey (maestro de la entrega 69 en el Drive de INDEP) lo informó el agente principal; este agente no lo releyó.",
+    "Escritorio e iCloud siguen sin las versiones vigentes."
+  ],
+  "validacion": "validar_matriz.py, auditar_hashes.py e ia/test_guard.py antes del commit; resultado en CHANGELOG",
+  "proximo_paso": "Escritorio e iCloud cuando la Mac esté enlazada. Emi: lo dicho en ventanilla el 02, 03 y 08/12."
+}

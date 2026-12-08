@@ -1,0 +1,280 @@
+# Cambios de la v5 (f1c446a7ccf2) a la v6 · 08/12/2026
+
+Fuentes: `indep/reporte/APERSONAMIENTOS_0812.md` y `indep/tfca/vigilados.json`. 69 celdas (55 cambiadas y 14 nuevas, dos filas de bitácora). Además: versión «v6, 08/12/2026» en el encabezado y el pie de las 9 hojas, y el filtro de la bitácora extendido a A4:H45.
+
+- **Estado por expediente!I5** (1026/15 · Apersonado)
+  - Antes: Por confirmar · escrito sellado el 14/10/2026, sin acuerdo conocido
+  - Después: Presentado sin acuerdo · escrito sellado el 14/10/2026
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I6** (4903/14 · Apersonado)
+  - Antes: Por confirmar · presentado el 07/12/2026 en el Colegiado, sin acuerdo conocido
+  - Después: Presentado sin acuerdo · 07/12/2026 en el Colegiado (DT 1151/2025), según el licenciado; sin acuse en nuestro poder
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I7** (1601/16 · Apersonado)
+  - Antes: Por confirmar · sin dato
+  - Después: Sin dato
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I8** (4801/04 · Apersonado)
+  - Antes: Por confirmar · presentado el 07/12/2026, sin acuerdo conocido
+  - Después: Presentado sin acuerdo · 07/12/2026, 12:15, con acuse
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I9** (4862/04 · Apersonado)
+  - Antes: Por confirmar · presentado, no acordado al 19/11/2026
+  - Después: Presentado sin acuerdo · no acordado al 19/11/2026
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I10** (1156/14 · Apersonado)
+  - Antes: Por confirmar · no aparece apersonado en las fotos del 20/10/2026
+  - Después: No · no aparece apersonado en las fotos del 20/10/2026; expediente archivado
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I11** (1028/15 · Apersonado)
+  - Antes: Por confirmar · presentado, no acordado al 19/11/2026
+  - Después: Presentado sin acuerdo · escrito del 14/10/2026; el licenciado preparó otro el 01/12/2026
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I12** (927/17 · Apersonado)
+  - Antes: Sí en el Colegiado (acuerdo de 27/10/2026) · por confirmar en la Sala
+  - Después: Reconocido en el Colegiado (DT 1131/2025, acuerdo de 27/10/2026) · Sala por confirmar
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I13** (929/17 · Apersonado)
+  - Antes: Sí en la Sala (acuerdo de 26/11/2026) · por confirmar en el Colegiado
+  - Después: Reconocido en la Sala (acuerdo de 26/11/2026, estrados 30/11/2026; foja no legible) · Colegiado (DT 346/2026) por confirmar
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I14** (1023/15 · Apersonado)
+  - Antes: Sí en el Colegiado (reconocido el 02/12/2026) · por confirmar en la Sala
+  - Después: Reconocido en el Colegiado (DT 1110/2026, 02/12/2026) · Sala por confirmar
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I15** (1024/15 · Apersonado)
+  - Antes: Por confirmar · sin dato
+  - Después: Sin dato
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I16** (1033/15 · Apersonado)
+  - Antes: Sí (acuerdo de 13/11/2026, foja 724)
+  - Después: Reconocido · acuerdo de 13/11/2026, foja 724
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I17** (256/17 · Apersonado)
+  - Antes: Sí (acuerdo de 23/10/2026, foja 1011)
+  - Después: Reconocido · acuerdo de 23/10/2026, foja 1011
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!I18** (2638/16 · Apersonado)
+  - Antes: Por confirmar · sin dato
+  - Después: Sin dato
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!A2** (Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado»: verde, consta acuerdo que reconoce al licenciado (en la Sala o en el Colegiado; el resto de la celda dice qué falta); rojo claro, presentado sin acuerdo, no apersonado o sin dato. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026: visitas del 02 y 03/12, fotos ordenadas el 07/12, control del licenciado del 07/12 y Boletín TFCA hasta el 07/12. · Expediente)
+  - Antes: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado»: verde, hay acuerdo que reconoce al licenciado; rojo claro, por confirmar. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026: visitas del 02 y 03/12, fotos ordenadas el 07/12, control del licenciado del 07/12 y Boletín TFCA hasta el 07/12.
+  - Después: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado»: verde, consta acuerdo que reconoce al licenciado (en la Sala o en el Colegiado; el resto de la celda dice qué falta); rojo claro, presentado sin acuerdo, no apersonado o sin dato. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v6): visitas del 02, 03 y 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!J8** (4801/04 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder))
+  - Antes: Apersonamiento presentado el 07/12/2026, según el control del licenciado (preparado el 01/12, versión para firma autógrafa). Acuerdo: por confirmar. En el SIJ el folio 81652 aparece como 6049/20, con tres homónimos: confirmar que el escrito quedó en el 4801/04. Nunca se ha visitado en la Sala.
+  - Después: Apersonamiento del Lic. Castorena presentado el 07/12/2026 a las 12:15 en la Oficialía de Partes del TFCA, dirigido a la Segunda Sala, exp. 4801/2004, con el original del testimonio notarial certificado, una copia y dos fotos (acuse sellado). Pide copia de la resolución dictada en cumplimiento de la ejecutoria del amparo indirecto 693/2024-III del Juzgado Sexto de Distrito en Materia de Trabajo. Sin acuerdo conocido. En el SIJ el folio 81652 aparece como 6049/20, con tres homónimos; el escrito del 07/12 va dirigido al 4801/2004. Nunca se ha visitado en la Sala.
+  - Fuente: Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
+- **Estado por expediente!K8** (4801/04 · Amparo relacionado)
+  - Antes: AI 1721/2023-I (con 1731/2023-I), AI 693/2024-III y AI 701/2024-I, todos del Juzgado Sexto de Distrito en Materia de Trabajo; concluidos.
+  - Después: AI 1721/2023-I (con 1731/2023-I), AI 693/2024-III y AI 701/2024-I, todos del Juzgado Sexto de Distrito en Materia de Trabajo; concluidos. El escrito del INDEP del 07/12/2026 confirma la relación del 4801/04 con el AI 693/2024-III.
+  - Fuente: Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
+- **Estado por expediente!N8** (4801/04 · Pendiente: qué pedir)
+  - Antes: Nueva resolución de liquidación dictada en cumplimiento (posterior a junio de 2024), su monto y su notificación al INDEP; si hay requerimiento de pago; si ya se pagó. Confirmar que el apersonamiento del 07/12 quedó en el 4801/04.
+  - Después: Nueva resolución de liquidación dictada en cumplimiento (posterior a junio de 2024), su monto y su notificación al INDEP; si hay requerimiento de pago; si ya se pagó. Pedir que se acuerde el apersonamiento del 07/12 (dirigido al exp. 4801/2004).
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!P8** (4801/04 · Fuentes)
+  - Antes: SISE (fichas y sentencias leídas completas el 02/12/2026); informe del licenciado (30/11/2026). Control del licenciado (revisado el 07/12/2026).
+  - Después: SISE (fichas y sentencias leídas completas el 02/12/2026); informe del licenciado (30/11/2026). Control del licenciado (revisado el 07/12/2026). Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12).
+  - Fuente: Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
+- **Estado por expediente!J6** (4903/14 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder))
+  - Antes: En el Colegiado (DT 1151/2025): apersonamiento del INDEP presentado el 07/12/2026, según el control del licenciado; el acuse está por agregar y el acuerdo, por confirmar. Antes, el licenciado pidió (26/11) firmar el escrito pendiente y tratar de comparecer por vía electrónica; el escrito lo firma él. En la Sala: sin dato.
+  - Después: En el Colegiado (DT 1151/2025): apersonamiento del INDEP presentado el 07/12/2026, según el control del licenciado; no tenemos el acuse y no se conoce acuerdo. Antes, el licenciado pidió (26/11) firmar el escrito pendiente y tratar de comparecer por vía electrónica; el escrito lo firma él. En la Sala: sin dato.
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!J14** (1023/15 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder))
+  - Antes: En el Colegiado (DT 1110/2026): el INDEP se apersonó el 01/12/2026; el Tribunal reconoció su personalidad y le dio acceso electrónico el 02/12/2026. En la Sala: escrito del 14/10/2026 sin acuerdo conocido. 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.
+  - Después: En el Colegiado (DT 1110/2026): el INDEP se apersonó el 01/12/2026; el Tribunal reconoció su personalidad y le dio acceso electrónico el 02/12/2026. En la Sala: escrito del 14/10/2026 reservado porque el expediente está en el Colegiado; sin acuerdo que lo resuelva. 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Estado por expediente!H14** (1023/15 · Estado procesal acreditado)
+  - Antes: Laudo de 23/06/2026, Sexta Sala, unanimidad (59 págs.). SEGUNDO: absuelve a Banrural en liquidación, «a través de su liquidador o Fiduciario Sustituto», de la antigüedad de 28 años y 5 meses, de la nulidad del contrato de 01/07/2003, de la pensión jubilatoria nivelada y de las extralegales (incisos 1 a 9): la relación terminó el 25/06/2003 con finiquito de $1,403,977.08 y la nueva, de 01/07/2003 a 28/02/2014, no alcanza los años (considerando QUINTO). TERCERO: CONDENA, por la acción subsidiaria, a la indemnización constitucional de tres meses, prima de antigüedad y proporcionales de aguinaldo, vacaciones y prima vacacional, solo del 01/07/2003 al 28/02/2014. CUARTO: incidente de liquidación (art. 843 LFT) con el último salario diario integrado. Notificación del laudo: al actor, por cédula 6681 de 02/10/2026 (el actor afirma conocerlo desde el 07/08/2026, en el AI 1559/2026 del Juzgado Cuarto de Distrito); a Banrural, cédula 6682 de 30/09/2026, 12:12 h, en Calle Alba 70, depto. 104, dejada «fijada» en la recepción del edificio sin firma de recibido. Amparo directo del actor DT 1110/2026 (3.er TCC Trabajo): demanda recibida en la Sala el 28/08/2026; el Colegiado la registró el 20/10/2026, reconoció como tercero interesado a Nacional Financiera, fiduciaria del FOPESIBAN, y requirió a la Sala la constancia de su emplazamiento; la Sala respondió el 04/11/2026 (oficio M6-2151/26) con el aviso a Banrural; ADMITIDO el 10/11/2026 (lista de 11/11/2026); sin sentencia. El INDEP no figuraba como parte: se apersonó el 01/12/2026 y el Colegiado reconoció su personalidad el 02/12/2026. Alegatos y amparo adhesivo del INDEP presentados: el control del licenciado dice 03/12/2026 (acuse 13668424/2026); Emi dijo que fue el 04/12 en la Oficialía General y el 05/12 en el Tribunal Colegiado, en línea. La fecha queda por confirmar con el acuse. La carátula del Colegiado trae la nota «turnar 8/dic/26».
+  - Después: Laudo de 23/06/2026, Sexta Sala, unanimidad (59 págs.). SEGUNDO: absuelve a Banrural en liquidación, «a través de su liquidador o Fiduciario Sustituto», de la antigüedad de 28 años y 5 meses, de la nulidad del contrato de 01/07/2003, de la pensión jubilatoria nivelada y de las extralegales (incisos 1 a 9): la relación terminó el 25/06/2003 con finiquito de $1,403,977.08 y la nueva, de 01/07/2003 a 28/02/2014, no alcanza los años (considerando QUINTO). TERCERO: CONDENA, por la acción subsidiaria, a la indemnización constitucional de tres meses, prima de antigüedad y proporcionales de aguinaldo, vacaciones y prima vacacional, solo del 01/07/2003 al 28/02/2014. CUARTO: incidente de liquidación (art. 843 LFT) con el último salario diario integrado. Notificación del laudo: al actor, por cédula 6681 de 02/10/2026 (el actor afirma conocerlo desde el 07/08/2026, en el AI 1559/2026 del Juzgado Cuarto de Distrito); a Banrural, cédula 6682 de 30/09/2026, 12:12 h, en Calle Alba 70, depto. 104, dejada «fijada» en la recepción del edificio sin firma de recibido. Amparo directo del actor DT 1110/2026 (3.er TCC Trabajo): demanda recibida en la Sala el 28/08/2026; el Colegiado la registró el 20/10/2026, reconoció como tercero interesado a Nacional Financiera, fiduciaria del FOPESIBAN, y requirió a la Sala la constancia de su emplazamiento; la Sala respondió el 04/11/2026 (oficio M6-2151/26) con el aviso a Banrural; ADMITIDO el 10/11/2026 (lista de 11/11/2026); sin sentencia. El INDEP no figuraba como parte: se apersonó el 01/12/2026 y el Colegiado reconoció su personalidad el 02/12/2026. Alegatos y amparo adhesivo del INDEP presentados: el control del licenciado dice 03/12/2026 (acuse 13668424/2026); Emi precisó el 08/12/2026 que se presentaron en línea el jueves 03/12 en la Oficialía General y el viernes 04/12 en el Tribunal Colegiado, lo que coincide con el acuse 13668424/2026. La carátula del Colegiado trae la nota «turnar 8/dic/26».
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!M14** (1023/15 · Volver / recordatorio)
+  - Antes: El plazo que el licenciado fijó para el viernes 04/12/2026 ya pasó: los alegatos y el amparo adhesivo del INDEP se presentaron (03/12 según el control del licenciado, acuse 13668424/2026; 04/12 en la Oficialía General y 05/12 en el Tribunal Colegiado, en línea, según Emi; fecha por confirmar con el acuse). Sigue el turno a ponencia: la carátula del Colegiado trae la nota «turnar 8/dic/26». El amparo directo propio del INDEP está en la hoja «Amparos».
+  - Después: El plazo que el licenciado fijó para el viernes 04/12/2026 ya pasó: los alegatos y el amparo adhesivo del INDEP se presentaron (03/12 según el control del licenciado, acuse 13668424/2026; jueves 03/12 en la Oficialía General y viernes 04/12 en el Tribunal Colegiado, en línea, según precisó Emi el 08/12; coincide con el acuse). Sigue el turno a ponencia: la carátula del Colegiado trae la nota «turnar 8/dic/26». El amparo directo propio del INDEP está en la hoja «Amparos».
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!P14** (1023/15 · Fuentes)
+  - Antes: Cuaderno de amparo 60982/2026 completo: 101 fotos del 27/11 más 62 fotos nuevas del laudo del 02/12 (carpeta de Drive «1024/15 CUADERNILLO INDEP», que en realidad es del 1023/15), transcritas y leídas; PDF de 102 páginas. SISE DT 1110/2026. Boletín TFCA. Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.; Informe del folio 74933 (despacho, creado el 04/12/2026); Control del licenciado (revisado el 07/12/2026).
+  - Después: Cuaderno de amparo 60982/2026 completo: 101 fotos del 27/11 más 62 fotos nuevas del laudo del 02/12 (carpeta de Drive «1024/15 CUADERNILLO INDEP», que en realidad es del 1023/15), transcritas y leídas; PDF de 102 páginas. SISE DT 1110/2026. Boletín TFCA. Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.; Informe del folio 74933 (despacho, creado el 04/12/2026); Control del licenciado (revisado el 07/12/2026). Emi, 08/12/2026 (fechas del adhesivo); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md).
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!J12** (927/17 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder))
+  - Antes: En el Colegiado: acuerdo de 27/10/2026 (publicado 28/10) tiene al apoderado del INDEP (G***, organismo descentralizado) por apersonado como tercero interesado, con notificaciones electrónicas. Ese acuerdo vale solo para el amparo. En la Sala: acuerdo del escrito [EN BLANCO — falta conseguirlo].
+  - Después: En el Colegiado: acuerdo de 27/10/2026 (publicado 28/10) tiene al apoderado del INDEP (G***, organismo descentralizado) por apersonado como tercero interesado, con notificaciones electrónicas. Ese acuerdo vale solo para el amparo. En la Sala: acuerdo del escrito [EN BLANCO — falta conseguirlo]. Copia certificada del poder: Emi la recogió en la Tercera Sala el 08/12/2026.
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!P12** (927/17 · Fuentes)
+  - Antes: Sentencia DT 1131/2025 leída completa (49 págs.) y ficha SISE (02/12/2026); tabla de visitas 20 y 21/10; tabla del licenciado. Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026; Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026).
+  - Después: Sentencia DT 1131/2025 leída completa (49 págs.) y ficha SISE (02/12/2026); tabla de visitas 20 y 21/10; tabla del licenciado. Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026; Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026). Emi, 08/12/2026 (copia certificada; lugar de las fotos del 03/12); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md).
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!J16** (1033/15 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder))
+  - Antes: Acuerdo de 13/11/2026 (foja 724): se agrega el escrito del 14/10/2026 (promoción 111209); se reconoce la personalidad de Guillermo Castorena Álvarez como apoderado del demandado con la copia certificada del instrumento 49,205; se le tiene delegando poder en favor de los profesionistas del escrito (art. 134 LFTSE); se devuelven los autos al archivo. Notificado por estrados. Copia certificada del poder: la v4 la daba por recogida el 01/12/2026 («Recogida (Emi, 01/12/2026). El acuerdo de 13/11 fotografiado no menciona expresamente la devolución.»), pero la bitácora registra que ese día no se entregó y que había que volver el jueves 03/12. Por confirmar si ya se recogió.
+  - Después: Acuerdo de 13/11/2026 (foja 724): se agrega el escrito del 14/10/2026 (promoción 111209); se reconoce la personalidad de Guillermo Castorena Álvarez como apoderado del demandado con la copia certificada del instrumento 49,205; se le tiene delegando poder en favor de los profesionistas del escrito (art. 134 LFTSE); se devuelven los autos al archivo. Notificado por estrados. Copia certificada del poder: Emi la recogió en la Octava Sala el 08/12/2026.
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!N16** (1033/15 · Pendiente: qué pedir)
+  - Antes: Fotografiar o pedir copia del laudo de 07/07/2021 (resolutivos: si absolvió o condenó) y del proveído de 21/09/2021 que mandó archivar; con eso se cierra el asunto en el SIJ. El licenciado pidió el acuerdo «autorizan apoderados» (07/12). Confirmar que se recogió la copia certificada del poder.
+  - Después: Fotografiar o pedir copia del laudo de 07/07/2021 (resolutivos: si absolvió o condenó) y del proveído de 21/09/2021 que mandó archivar; con eso se cierra el asunto en el SIJ. El licenciado pidió el acuerdo «autorizan apoderados» (07/12).
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!P16** (1033/15 · Fuentes)
+  - Antes: 82 fotos de Emi del 27/11/2026 (12:16 a 12:25 h), todas revisadas; leídas a detalle las fojas clave. PDF único de 82 páginas en la carpeta de Drive «1033/15 TFCA»: https://drive.google.com/file/d/1JTZl5hm1MFbWAJoR4kieQhs8U-9ZlXhf/view · Boletín TFCA. Fotos del expediente del 27/11/2026, reordenadas e inventariadas el 07/12/2026 (PDF nuevo de 82 págs. en la carpeta maestra); Control del licenciado (revisado el 07/12/2026).
+  - Después: 82 fotos de Emi del 27/11/2026 (12:16 a 12:25 h), todas revisadas; leídas a detalle las fojas clave. PDF único de 82 páginas en la carpeta de Drive «1033/15 TFCA»: https://drive.google.com/file/d/1JTZl5hm1MFbWAJoR4kieQhs8U-9ZlXhf/view · Boletín TFCA. Fotos del expediente del 27/11/2026, reordenadas e inventariadas el 07/12/2026 (PDF nuevo de 82 págs. en la carpeta maestra); Control del licenciado (revisado el 07/12/2026). Emi, 08/12/2026 (copia certificada recogida).
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!J17** (256/17 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder))
+  - Antes: Acuerdo de 23/10/2026 (foja 1011): se agrega el escrito del 14/10/2026 (promoción 111224) de Guillermo Castorena Álvarez, apoderado del INDEP; se le reconoce la personalidad con la copia certificada del instrumento 49,205, así como a las demás personas insertas en el instrumento y en el escrito (art. 134 LFTSE); se tienen por autorizadas las personas para oír y recibir notificaciones; se ordena devolver la copia certificada previo cotejo; el expediente vuelve al archivo. Notificado por estrados el 10/11/2026. Copia certificada del poder: la v4 la daba por recogida el 01/12/2026 («Recogida (Emi, 01/12/2026). Ordenada en el acuerdo de 23/10/2026.»), pero la bitácora registra que ese día no se entregó y que había que volver el jueves 03/12. Por confirmar si ya se recogió.
+  - Después: Acuerdo de 23/10/2026 (foja 1011): se agrega el escrito del 14/10/2026 (promoción 111224) de Guillermo Castorena Álvarez, apoderado del INDEP; se le reconoce la personalidad con la copia certificada del instrumento 49,205, así como a las demás personas insertas en el instrumento y en el escrito (art. 134 LFTSE); se tienen por autorizadas las personas para oír y recibir notificaciones; se ordena devolver la copia certificada previo cotejo; el expediente vuelve al archivo. Notificado por estrados el 10/11/2026. Copia certificada del poder: Emi la recogió en la Octava Sala el 08/12/2026.
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!N17** (256/17 · Pendiente: qué pedir)
+  - Antes: Nada en la Sala. Con el laudo absolutorio firme procede pedir la conclusión en el SIJ; confirmar la asignación del INDEP (no tiene turno). Dato resuelto en SISE (02/12/2026): el amparo del FOPESIBAN contra el laudo es el DT 17/2024 del 8.º TCC, desechado el 09/01/2024 y firme el 19/01/2024. Ojo: la Sala informó al Colegiado que Banrural «concluyó su existencia» y tiene a NAFIN-FOPESIBAN como tercero. El licenciado pidió el acuerdo «devuélvase copia certificada» (07/12). Confirmar que se recogió la copia certificada del poder.
+  - Después: Nada en la Sala. Con el laudo absolutorio firme procede pedir la conclusión en el SIJ; confirmar la asignación del INDEP (no tiene turno). Dato resuelto en SISE (02/12/2026): el amparo del FOPESIBAN contra el laudo es el DT 17/2024 del 8.º TCC, desechado el 09/01/2024 y firme el 19/01/2024. Ojo: la Sala informó al Colegiado que Banrural «concluyó su existencia» y tiene a NAFIN-FOPESIBAN como tercero. El licenciado pidió el acuerdo «devuélvase copia certificada» (07/12).
+  - Fuente: Emi, 08/12/2026
+- **Estado por expediente!P17** (256/17 · Fuentes)
+  - Antes: 275 archivos de Emi del 27/11/2026 (11:45 a 12:13 h), todos revisados; leídas a detalle las fojas 1011, 977, los resolutivos del laudo y la carátula y el resolutivo de la ejecutoria. PDF único de 275 páginas en la carpeta de Drive «256/17 TFCA»: https://drive.google.com/file/d/1mYzh9-CNOA15gLd3tqwBofMX1UV11nyQ/view · Boletín TFCA. Fotos del expediente del 27/11/2026, reordenadas e inventariadas el 07/12/2026 (PDF nuevo de 275 págs. en la carpeta maestra); Control del licenciado (revisado el 07/12/2026).
+  - Después: 275 archivos de Emi del 27/11/2026 (11:45 a 12:13 h), todos revisados; leídas a detalle las fojas 1011, 977, los resolutivos del laudo y la carátula y el resolutivo de la ejecutoria. PDF único de 275 páginas en la carpeta de Drive «256/17 TFCA»: https://drive.google.com/file/d/1mYzh9-CNOA15gLd3tqwBofMX1UV11nyQ/view · Boletín TFCA. Fotos del expediente del 27/11/2026, reordenadas e inventariadas el 07/12/2026 (PDF nuevo de 275 págs. en la carpeta maestra); Control del licenciado (revisado el 07/12/2026). Emi, 08/12/2026 (copia certificada recogida).
+  - Fuente: Emi, 08/12/2026
+- **Hoy · pendientes!D5** (1.ª Sala · piso 3 · Sec. Gral. Auxiliar · Qué pedir o hacer)
+  - Antes: ¿El cuaderno de amparo 11020/2026 ya se remitió al Colegiado? ¿A cuál y con qué número? ¿Ya se acordó el apersonamiento sellado el 14/10? Pedir la constancia de notificación a FOPESIBAN y las fojas 1000 a 1018 y 1024 a 1046.
+  - Después: Pedir que se acuerde el apersonamiento presentado sin acuerdo (escrito sellado el 14/10/2026). ¿El cuaderno de amparo 11020/2026 ya se remitió al Colegiado? ¿A cuál y con qué número? Pedir la constancia de notificación a FOPESIBAN y las fojas 1000 a 1018 y 1024 a 1046.
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!F5** (1.ª Sala · piso 3 · Sec. Gral. Auxiliar · Fuente)
+  - Antes: Control del licenciado (revisado el 07/12/2026); fotos del 20/10 ordenadas el 07/12
+  - Después: Control del licenciado (revisado el 07/12/2026); fotos del 20/10 ordenadas el 07/12; Control del licenciado del 07/12, fila 4 («usar los escritos de 03/12 para pedir que se acuerden»)
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!D7** (2.ª Sala · piso 4 · Qué pedir o hacer)
+  - Antes: Primera visita. ¿Hay liquidación posterior a junio de 2024, de cuánto y cuándo se notificó al INDEP? ¿Hay requerimiento de pago o ya se pagó? Confirmar que el apersonamiento del 07/12 quedó en el 4801/04 (en el SIJ el folio aparece como 6049/20).
+  - Después: Pedir que se acuerde el apersonamiento presentado sin acuerdo el 07/12/2026 a las 12:15 (con acuse; dirigido al exp. 4801/2004). Primera visita. ¿Hay liquidación posterior a junio de 2024, de cuánto y cuándo se notificó al INDEP? ¿Hay requerimiento de pago o ya se pagó?
+  - Fuente: Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
+- **Hoy · pendientes!F7** (2.ª Sala · piso 4 · Fuente)
+  - Antes: SISE (02/12); Control del licenciado (revisado el 07/12/2026)
+  - Después: SISE (02/12); Control del licenciado (revisado el 07/12/2026); Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
+  - Fuente: Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
+- **Hoy · pendientes!D8** (2.ª Sala · piso 4 · Unidad Técnica · Qué pedir o hacer)
+  - Antes: ¿Ya se acordó el apersonamiento? ¿Sigue en proyecto? ¿De qué trata el juicio?
+  - Después: Pedir que se acuerde el apersonamiento presentado sin acuerdo (no acordado al 19/11/2026). ¿Sigue en proyecto? ¿De qué trata el juicio?
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!D10** (3.ª Sala · piso 5 · Archivo de Sala · Qué pedir o hacer)
+  - Antes: Pedir el acta de la audiencia del 19/11/2026: si se presentó la testigo y cuál es la nueva fecha. ¿Ya se acordó el apersonamiento?
+  - Después: Pedir el acta de la audiencia del 19/11/2026: si se presentó la testigo y cuál es la nueva fecha. Pedir que se acuerde el apersonamiento presentado sin acuerdo (escrito del 14/10/2026; el licenciado preparó otro el 01/12).
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!D11** (3.ª Sala · piso 5 · Sec. Gral. Auxiliar · Qué pedir o hacer)
+  - Antes: ¿Ya se firmó el nuevo laudo? ¿Está apersonado el INDEP en el expediente laboral y con qué domicilio?
+  - Después: Confirmar el apersonamiento en la Sala (en el Colegiado está reconocido desde el 27/10/2026): si está acordado y con qué domicilio. ¿Ya se firmó el nuevo laudo?
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!D13** (6.ª Sala · piso 8 · Mesa 6 de amparos · Qué pedir o hacer)
+  - Antes: Pedir el acuerdo sobre el escrito del 14/10/2026. Foto nítida de la página 36 del laudo.
+  - Después: Confirmar el apersonamiento en la Sala: el escrito del 14/10/2026 se reservó porque el expediente está en el Colegiado; pedir el acuerdo. Foto nítida de la página 36 del laudo.
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!D15** (8.ª Sala · piso 10 · Archivo de Sala · Qué pedir o hacer)
+  - Antes: Fotografiar los resolutivos del laudo de 07/07/2021 (no están en las fotos). Pedir el acuerdo publicado el 23/11. Confirmar que se recogió la copia certificada del poder.
+  - Después: Fotografiar los resolutivos del laudo de 07/07/2021 (no están en las fotos). Pedir el acuerdo publicado el 23/11.
+  - Fuente: Emi, 08/12/2026
+- **Hoy · pendientes!D16** (8.ª Sala · piso 10 · Archivo de Sala · Qué pedir o hacer)
+  - Antes: Pedir el acuerdo publicado el 10/11. Confirmar que se recogió la copia certificada del poder.
+  - Después: Pedir el acuerdo publicado el 10/11.
+  - Fuente: Emi, 08/12/2026
+- **Hoy · pendientes!D18** (San Lázaro · 3.er TCC Trabajo · ponencia B · Qué pedir o hacer)
+  - Antes: DT 1151/2025. Con el Lic. Enrique, secretario proyectista: si ya se listó y si se acordó el apersonamiento presentado el 07/12.
+  - Después: DT 1151/2025. Con el Lic. Enrique, secretario proyectista: si ya se listó. Pedir que se acuerde el apersonamiento presentado el 07/12 (dicho del licenciado; no tenemos el acuse).
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!D20** (San Lázaro · 1.er TCC Trabajo · Qué pedir o hacer)
+  - Antes: DT 346/2026. Fecha de sesión y si el INDEP está reconocido como tercero interesado.
+  - Después: DT 346/2026. Confirmar el apersonamiento en el Colegiado: si el INDEP está reconocido como tercero interesado (en la Sala ya lo está, acuerdo de 26/11/2026). Fecha de sesión.
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!A2** (Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v6: 08/12/2026, con la compilación de apersonamientos de ese día. · Dónde (Sala · piso · área))
+  - Antes: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios.
+  - Después: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v6: 08/12/2026, con la compilación de apersonamientos de ese día.
+  - Fuente: Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!B42** (927/17 · Sede)
+  - Antes: San Lázaro
+  - Después: TFCA
+  - Fuente: Emi, 08/12/2026 («según recuerda Emi»)
+- **Bitácora de visitas!C42** (927/17 · Lugar)
+  - Antes: 8.º TCC Trabajo, 1.er Circuito (lugar de las fotos por confirmar)
+  - Después: Tercera Sala (según recuerda Emi; antes anotado como 8.º TCC, lugar por confirmar)
+  - Fuente: Emi, 08/12/2026 («según recuerda Emi»)
+- **Bitácora de visitas!H42** (927/17 · Fuente del registro)
+  - Antes: Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026
+  - Después: Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026; lugar: Emi, 08/12/2026 (lo recuerda, no es dato firme)
+  - Fuente: Emi, 08/12/2026
+- **Bitácora de visitas!A44** (1033/15 · 256/17 · Fecha)
+  - Antes: None
+  - Después: 08/12/2026
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!B44** (1033/15 · 256/17 · Sede)
+  - Antes: None
+  - Después: TFCA
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!C44** (1033/15 · 256/17 · Lugar)
+  - Antes: None
+  - Después: Octava Sala
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!D44** (1033/15 · 256/17 · Expediente)
+  - Antes: None
+  - Después: 1033/15 · 256/17
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!E44** (1033/15 · 256/17 · Qué se hizo o qué dijeron (literal cuando hay apunte))
+  - Antes: None
+  - Después: Emi recogió las copias certificadas del poder de los dos expedientes.
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!F44** (1033/15 · 256/17 · Resultado)
+  - Antes: None
+  - Después: Copias certificadas del poder recogidas.
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!G44** (1033/15 · 256/17 · Quedó pendiente / volver)
+  - Antes: None
+  - Después: —
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!H44** (1033/15 · 256/17 · Fuente del registro)
+  - Antes: None
+  - Después: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!A45** (927/17 · Fecha)
+  - Antes: None
+  - Después: 08/12/2026
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!B45** (927/17 · Sede)
+  - Antes: None
+  - Después: TFCA
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!C45** (927/17 · Lugar)
+  - Antes: None
+  - Después: Tercera Sala
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!D45** (927/17 · Expediente)
+  - Antes: None
+  - Después: 927/17
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!E45** (927/17 · Qué se hizo o qué dijeron (literal cuando hay apunte))
+  - Antes: None
+  - Después: Emi recogió la copia certificada del poder.
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!F45** (927/17 · Resultado)
+  - Antes: None
+  - Después: Copia certificada del poder recogida.
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!G45** (927/17 · Quedó pendiente / volver)
+  - Antes: None
+  - Después: Confirmar si en la Sala hay acuerdo sobre el apersonamiento del INDEP.
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!H45** (927/17 · Fuente del registro)
+  - Antes: None
+  - Después: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+  - Fuente: Emi, 08/12/2026 (chat); Compilación de apersonamientos del 08/12/2026 (APERSONAMIENTOS_0812.md)
+- **Amparos!K9** (1023/15 · Estado)
+  - Antes: Admitido el 10/11/2026 (lista de 11/11/2026). El INDEP se apersonó el 01/12/2026 y el Colegiado reconoció su personalidad el 02/12/2026. Alegatos y amparo adhesivo del INDEP presentados (acuse 13668424/2026): el 03/12 según el control del licenciado; el 04/12 en la Oficialía General y el 05/12 en el Tribunal Colegiado, en línea, según Emi; fecha por confirmar con el acuse. Sin turno a ponencia al 02/12/2026; la carátula trae la nota «turnar 8/dic/26».
+  - Después: Admitido el 10/11/2026 (lista de 11/11/2026). El INDEP se apersonó el 01/12/2026 y el Colegiado reconoció su personalidad el 02/12/2026. Alegatos y amparo adhesivo del INDEP presentados (acuse 13668424/2026): el 03/12 según el control del licenciado; Emi precisó el 08/12 que fue el jueves 03/12 en la Oficialía General y el viernes 04/12 en el Tribunal Colegiado, en línea, lo que coincide con el acuse. Sin turno a ponencia al 02/12/2026; la carátula trae la nota «turnar 8/dic/26».
+  - Fuente: Emi, 08/12/2026
+- **Amparos!P9** (1023/15 · Fuente)
+  - Antes: Cuaderno 60982/2026 transcrito completo (02/12); SISE; Boletín TFCA 7793 y 7798; Informe del folio 74933 (despacho, creado el 04/12/2026); Control del licenciado (revisado el 07/12/2026)
+  - Después: Cuaderno 60982/2026 transcrito completo (02/12); SISE; Boletín TFCA 7793 y 7798; Informe del folio 74933 (despacho, creado el 04/12/2026); Control del licenciado (revisado el 07/12/2026); Emi, 08/12/2026
+  - Fuente: Emi, 08/12/2026
+- **Amparos!K14** (4801/04 · Estado)
+  - Antes: 693/2024-III concedido (falta de motivación) y cumplido; 701/2024-I sobreseído por extemporáneo.
+  - Después: 693/2024-III concedido (falta de motivación) y cumplido; 701/2024-I sobreseído por extemporáneo. Relación con el 4801/04 confirmada por el escrito de apersonamiento del INDEP del 07/12/2026, que pide copia de la resolución dictada en cumplimiento de la ejecutoria del AI 693/2024-III.
+  - Fuente: Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
+- **Amparos!N14** (4801/04 · Siguiente paso)
+  - Antes: Nueva liquidación y su notificación (Segunda Sala).
+  - Después: Nueva liquidación dictada en cumplimiento y su notificación (Segunda Sala); el INDEP la pidió en su escrito del 07/12/2026.
+  - Fuente: Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
+- **Amparos!P14** (4801/04 · Fuente)
+  - Antes: Sentencia y fichas SISE leídas completas (02/12/2026)
+  - Después: Sentencia y fichas SISE leídas completas (02/12/2026); Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
+  - Fuente: Acuse del apersonamiento en el 4801/2004, Oficialía de Partes del TFCA, 07/12/2026 12:15 (PDF que subió Emi el 08/12)
