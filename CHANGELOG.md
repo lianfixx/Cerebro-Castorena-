@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-08 · TFCA v7 e INDEP v32 vigentes, en GitHub y en Drive
+
+- Agente: Claude (Opus 5.5, subagente de la sesión con Emi)
+- Solicitud: Emi, 08/12/2026 11:23, por conducto del agente principal: «solo es actualizar y mejorar» la tabla TFCA y «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»; integrar el maestro INDEP v32 de la entrega 70.
+- Cambios: `cerebro/fuentes/tfca/0f0ec0009541_Expedientes_TFCA_y_San_Lazaro.xlsx` (v7: «Apersonado» con la definición de Emi en verde, ámbar y rojo claro; columna «N.º» del reporte maestro en «Estado por expediente» y «Hoy · pendientes»; 929/17 con la copia del poder; fechas de recogida de las copias no precisadas) y `cerebro/fuentes/indep/d1a9f298ac09_Control_de_expedientes_Junta_Especial_2-4.xlsx` (maestro v32, copia idéntica: las 13 filas de Salas TFCA al 08/12). Drive «Castorena · Tablas vigentes»: v7 (1KvohxFpsXhI0-SwMeTVhCARRJLDQXvjR) y v32 (111GVA6u-zkz8sX8Q82mX-W7Q3IHFSz4r) con nombre fijo; v6 y v31 a Anteriores con fecha y huella; LÉEME nuevo (11nnP7zVRoGNqh_5YT7dN33bTZNeHG8xp). Carpeta maestra: TFCA v7 en «00» (1hgbOJ5UxaWae1pKrj3KD5LrvuqL5rFd7) y control v32 en «02 · JFCA» (1QK3t0kthUKeKb8ZYdIqzXf-PWY_-CFoq); las copias anteriores, a la papelera.
+- Archivos: `cerebro/fuentes/tfca/` y `cerebro/fuentes/indep/` (uno nuevo en cada una), `cerebro/evidencia/tfca_v7_2026-12-08/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-08_1140.json` y este registro.
+- Verificación: v6 contra v7 celda por celda (todas las diferencias registradas, 0 errores); INDEP v32: manifiesto verificado y `comparar_excel.py` (ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA, 39 celdas); los cinco archivos subidos a Drive, descargados de vuelta con SHA-256 igual; `validar_matriz.py` → aprobado; `auditar_hashes.py` → CORRECTO; `ia/test_guard.py` → aprobado.
+- Pendiente: Escritorio e iCloud, al final por indicación de Emi («al final va lo de iCloud»).
+
 ## 2026-12-08 · TFCA v6 e INDEP v31 vigentes, en GitHub y en Drive
 
 - Agente: Claude (Opus 5.5, subagente de la sesión con Emi)

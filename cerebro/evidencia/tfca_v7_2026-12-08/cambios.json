@@ -1,0 +1,482 @@
+[
+ {
+  "hoja": "Estado por expediente",
+  "celda": "J16",
+  "de_v6": "I16",
+  "antes": "Reconocido · acuerdo de 13/11/2026, foja 724",
+  "despues": "Apersonado · acuerdo de 13/11/2026 (foja 724); poder recogido por Emi (lo informó el 08/12/2026)",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder» / Ajuste del agente principal (08/12/2026): la fecha en que Emi recogió las copias no se conoce; solo consta que lo informó el 08/12"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "J17",
+  "de_v6": "I17",
+  "antes": "Reconocido · acuerdo de 23/10/2026, foja 1011",
+  "despues": "Apersonado · acuerdo de 23/10/2026 (foja 1011); poder recogido por Emi (lo informó el 08/12/2026)",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder» / Ajuste del agente principal (08/12/2026): la fecha en que Emi recogió las copias no se conoce; solo consta que lo informó el 08/12"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "J13",
+  "de_v6": "I13",
+  "antes": "Reconocido en la Sala (acuerdo de 26/11/2026, estrados 30/11/2026; foja no legible) · Colegiado (DT 346/2026) por confirmar",
+  "despues": "Apersonado en la Sala · acuerdo de 26/11/2026 (estrados 30/11) y poder en manos de Emi (08/12/2026); Colegiado (DT 346/2026) por confirmar",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "J12",
+  "de_v6": "I12",
+  "antes": "Reconocido en el Colegiado (DT 1131/2025, acuerdo de 27/10/2026) · Sala por confirmar",
+  "despues": "Poder devuelto, acuerdo por confirmar · poder recogido en la Tercera Sala (lo informó Emi el 08/12/2026); el acuerdo «está por verse» (Emi). En el Colegiado, personalidad reconocida el 27/10/2026",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder» / Ajuste del agente principal (08/12/2026): la fecha en que Emi recogió las copias no se conoce; solo consta que lo informó el 08/12"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "J14",
+  "de_v6": "I14",
+  "antes": "Reconocido en el Colegiado (DT 1110/2026, 02/12/2026) · Sala por confirmar",
+  "despues": "Acordado en el Colegiado, falta el poder · DT 1110/2026, personalidad reconocida el 02/12/2026; no consta devolución del poder",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "J10",
+  "de_v6": "I10",
+  "antes": "No · no aparece apersonado en las fotos del 20/10/2026; expediente archivado",
+  "despues": "No apersonado · no aparece en las fotos del 20/10/2026; expediente archivado",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A2",
+  "de_v6": "A2",
+  "antes": "Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado»: verde, consta acuerdo que reconoce al licenciado (en la Sala o en el Colegiado; el resto de la celda dice qué falta); rojo claro, presentado sin acuerdo, no apersonado o sin dato. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v6): visitas del 02, 03 y 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.",
+  "despues": "Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v6): visitas del 02, 03 y 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.",
+  "fuente": "Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A2",
+  "de_v6": "A2",
+  "antes": "Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v6): visitas del 02, 03 y 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.",
+  "despues": "Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v7): visitas del 02, 03 y 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "K13",
+  "de_v6": "J13",
+  "antes": "Escrito del Lic. Castorena de 13/10/2026, recibido el 14/10/2026 (promoción 111229). Acuerdo de 26/11/2026, notificado por estrados el 30/11/2026: reconoce su personalidad como apoderado del INDEP, tiene por autorizados a los profesionistas y ordena devolver las copias certificadas previo acuse. Es el asiento «apoderados titular demandado» del Boletín del 30/11/2026. Copia certificada del poder: no consta si ya se recogió. En el Colegiado: por confirmar si el INDEP está reconocido como tercero interesado.",
+  "despues": "Escrito del Lic. Castorena de 13/10/2026, recibido el 14/10/2026 (promoción 111229). Acuerdo de 26/11/2026, notificado por estrados el 30/11/2026: reconoce su personalidad como apoderado del INDEP, tiene por autorizados a los profesionistas y ordena devolver las copias certificadas previo acuse. Es el asiento «apoderados titular demandado» del Boletín del 30/11/2026. Copia certificada del poder: Emi ya la tiene (dicho de Emi, 08/12/2026; fecha de entrega no precisada). En el Colegiado: por confirmar si el INDEP está reconocido como tercero interesado.",
+  "fuente": "Emi, 08/12/2026 11:23"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "Q13",
+  "de_v6": "P13",
+  "antes": "Tabla de visitas 20 y 21/10; Boletín TFCA; SISE (02/12/2026). Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026).",
+  "despues": "Tabla de visitas 20 y 21/10; Boletín TFCA; SISE (02/12/2026). Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026). Emi, 08/12/2026 (copia certificada del poder).",
+  "fuente": "Emi, 08/12/2026 11:23"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "K12",
+  "de_v6": "J12",
+  "antes": "En el Colegiado: acuerdo de 27/10/2026 (publicado 28/10) tiene al apoderado del INDEP (G***, organismo descentralizado) por apersonado como tercero interesado, con notificaciones electrónicas. Ese acuerdo vale solo para el amparo. En la Sala: acuerdo del escrito [EN BLANCO — falta conseguirlo]. Copia certificada del poder: Emi la recogió en la Tercera Sala el 08/12/2026.",
+  "despues": "En el Colegiado: acuerdo de 27/10/2026 (publicado 28/10) tiene al apoderado del INDEP (G***, organismo descentralizado) por apersonado como tercero interesado, con notificaciones electrónicas. Ese acuerdo vale solo para el amparo. En la Sala: acuerdo del escrito [EN BLANCO — falta conseguirlo]. Copia certificada del poder: Emi la recogió en la Tercera Sala (fecha no precisada; lo informó el 08/12/2026). Si la Sala ya acordó el apersonamiento «está por verse» (Emi, 08/12/2026).",
+  "fuente": "Emi, 08/12/2026 11:23 / Ajuste del agente principal (08/12/2026): la fecha en que Emi recogió las copias no se conoce; solo consta que lo informó el 08/12"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "K14",
+  "de_v6": "J14",
+  "antes": "En el Colegiado (DT 1110/2026): el INDEP se apersonó el 01/12/2026; el Tribunal reconoció su personalidad y le dio acceso electrónico el 02/12/2026. En la Sala: escrito del 14/10/2026 reservado porque el expediente está en el Colegiado; sin acuerdo que lo resuelva. 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.",
+  "despues": "En el Colegiado (DT 1110/2026): el INDEP se apersonó el 01/12/2026; el Tribunal reconoció su personalidad y le dio acceso electrónico el 02/12/2026; no consta que haya devuelto el poder. En la Sala: escrito del 14/10/2026 reservado porque el expediente está en el Colegiado; sin acuerdo que lo resuelva. 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "E12",
+  "de_v6": "D12",
+  "antes": "Pedir la fecha en que se notificó al tercero interesado la admisión del amparo (DT 346/2026). Preguntar si ya se puede recoger la copia certificada del poder (acuerdo de 26/11/2026).",
+  "despues": "Pedir la fecha en que se notificó al tercero interesado la admisión del amparo (DT 346/2026).",
+  "fuente": "Emi, 08/12/2026 11:23"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "E20",
+  "de_v6": "D20",
+  "antes": "DT 346/2026. Confirmar el apersonamiento en el Colegiado: si el INDEP está reconocido como tercero interesado (en la Sala ya lo está, acuerdo de 26/11/2026). Fecha de sesión.",
+  "despues": "Confirmar apersonamiento en el Colegiado (DT 346/2026). Fecha de sesión.",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "E11",
+  "de_v6": "D11",
+  "antes": "Confirmar el apersonamiento en la Sala (en el Colegiado está reconocido desde el 27/10/2026): si está acordado y con qué domicilio. ¿Ya se firmó el nuevo laudo?",
+  "despues": "Ver si la Tercera Sala ya acordó el apersonamiento (el poder ya se devolvió el 08/12; en el Colegiado está reconocido desde el 27/10/2026) y con qué domicilio. ¿Ya se firmó el nuevo laudo?",
+  "fuente": "Emi, 08/12/2026 11:23"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "E19",
+  "de_v6": "D19",
+  "antes": "DT 1110/2026. Acuerdo que recae a los alegatos y al amparo adhesivo, si reconoce al licenciado y si ya se turnó a ponencia.",
+  "despues": "DT 1110/2026. Confirmar si se devolvió el poder en el Colegiado. Acuerdo que recae a los alegatos y al amparo adhesivo, si reconoce al licenciado y si ya se turnó a ponencia.",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A2",
+  "de_v6": "A2",
+  "antes": "Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v6: 08/12/2026, con la compilación de apersonamientos de ese día.",
+  "despues": "Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v7: 08/12/2026, con la compilación de apersonamientos actualizada ese día. «N.º» es el número del expediente en el reporte maestro.",
+  "fuente": "Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "A46",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": "08/12/2026",
+  "fuente": "Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "B46",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": "TFCA (sede sin precisar)",
+  "fuente": "Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "C46",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": "Quinta Sala o sede sin precisar",
+  "fuente": "Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "D46",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": "929/17",
+  "fuente": "Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "E46",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": "Emi ya tiene la copia certificada del poder. Fecha de entrega no precisada; dicho de Emi 08/12.",
+  "fuente": "Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "F46",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": "Copia certificada del poder en manos de Emi; con el acuerdo de 26/11/2026, apersonado en la Sala.",
+  "fuente": "Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "G46",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": "Confirmar el apersonamiento en el Colegiado (DT 346/2026).",
+  "fuente": "Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "H46",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": "Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)",
+  "fuente": "Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A5",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 33,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A6",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 31,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A7",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 39,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A8",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 44,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A9",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 37,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A10",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 30,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A11",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 36,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A12",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 40,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A13",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 41,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A14",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 34,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A15",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 35,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A16",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 32,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A17",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 42,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "A18",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 38,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A5",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 33,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A6",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 39,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A7",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 44,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A8",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 37,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A9",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 30,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A10",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 36,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A11",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 40,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A12",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 41,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A13",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 34,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A14",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 35,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A15",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 32,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A16",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 42,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A17",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 38,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A18",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 31,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A19",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 34,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A20",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 41,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Hoy · pendientes",
+  "celda": "A21",
+  "de_v6": "(nueva)",
+  "antes": null,
+  "despues": 33,
+  "fuente": "Reporte maestro: número del expediente, en el orden del control del licenciado (Salas TFCA por folio del control INDEP; 4801/04 en Poder Judicial)"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "K16",
+  "de_v6": "J16",
+  "antes": "Acuerdo de 13/11/2026 (foja 724): se agrega el escrito del 14/10/2026 (promoción 111209); se reconoce la personalidad de Guillermo Castorena Álvarez como apoderado del demandado con la copia certificada del instrumento 49,205; se le tiene delegando poder en favor de los profesionistas del escrito (art. 134 LFTSE); se devuelven los autos al archivo. Notificado por estrados. Copia certificada del poder: Emi la recogió en la Octava Sala el 08/12/2026.",
+  "despues": "Acuerdo de 13/11/2026 (foja 724): se agrega el escrito del 14/10/2026 (promoción 111209); se reconoce la personalidad de Guillermo Castorena Álvarez como apoderado del demandado con la copia certificada del instrumento 49,205; se le tiene delegando poder en favor de los profesionistas del escrito (art. 134 LFTSE); se devuelven los autos al archivo. Notificado por estrados. Copia certificada del poder: Emi la recogió en la Octava Sala (fecha no precisada; lo informó el 08/12/2026).",
+  "fuente": "Ajuste del agente principal (08/12/2026): la fecha en que Emi recogió las copias no se conoce; solo consta que lo informó el 08/12"
+ },
+ {
+  "hoja": "Estado por expediente",
+  "celda": "K17",
+  "de_v6": "J17",
+  "antes": "Acuerdo de 23/10/2026 (foja 1011): se agrega el escrito del 14/10/2026 (promoción 111224) de Guillermo Castorena Álvarez, apoderado del INDEP; se le reconoce la personalidad con la copia certificada del instrumento 49,205, así como a las demás personas insertas en el instrumento y en el escrito (art. 134 LFTSE); se tienen por autorizadas las personas para oír y recibir notificaciones; se ordena devolver la copia certificada previo cotejo; el expediente vuelve al archivo. Notificado por estrados el 10/11/2026. Copia certificada del poder: Emi la recogió en la Octava Sala el 08/12/2026.",
+  "despues": "Acuerdo de 23/10/2026 (foja 1011): se agrega el escrito del 14/10/2026 (promoción 111224) de Guillermo Castorena Álvarez, apoderado del INDEP; se le reconoce la personalidad con la copia certificada del instrumento 49,205, así como a las demás personas insertas en el instrumento y en el escrito (art. 134 LFTSE); se tienen por autorizadas las personas para oír y recibir notificaciones; se ordena devolver la copia certificada previo cotejo; el expediente vuelve al archivo. Notificado por estrados el 10/11/2026. Copia certificada del poder: Emi la recogió en la Octava Sala (fecha no precisada; lo informó el 08/12/2026).",
+  "fuente": "Ajuste del agente principal (08/12/2026): la fecha en que Emi recogió las copias no se conoce; solo consta que lo informó el 08/12"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "E44",
+  "de_v6": "E44",
+  "antes": "Emi recogió las copias certificadas del poder de los dos expedientes.",
+  "despues": "Emi recogió las copias certificadas del poder de los dos expedientes. Fecha de recogida no precisada; lo informó Emi el 08/12/2026 (la fila va con esa fecha).",
+  "fuente": "Ajuste del agente principal (08/12/2026): la fecha en que Emi recogió las copias no se conoce; solo consta que lo informó el 08/12"
+ },
+ {
+  "hoja": "Bitácora de visitas",
+  "celda": "E45",
+  "de_v6": "E45",
+  "antes": "Emi recogió la copia certificada del poder.",
+  "despues": "Emi recogió la copia certificada del poder. Fecha de recogida no precisada; lo informó Emi el 08/12/2026 (la fila va con esa fecha).",
+  "fuente": "Ajuste del agente principal (08/12/2026): la fecha en que Emi recogió las copias no se conoce; solo consta que lo informó el 08/12"
+ }
+]

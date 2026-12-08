@@ -1,0 +1,165 @@
+# Cambios de la v6 (b994f964ed46) a la v7 · 08/12/2026
+
+Fuentes: `indep/reporte/APERSONAMIENTOS_0812.md` (versión actualizada) y `indep/tfca/vigilados.json`. Las referencias de celda son de la v7. En «Estado por expediente» y «Hoy · pendientes» se agregó la columna A «N.º»: cada celda de la v6 desde la fila 4 se corrió una columna a la derecha (con su ancho, estilo y enlace), y los títulos de las filas 1 y 2 quedaron en su lugar. Encabezado y pie «v7, 08/12/2026» en las 9 hojas. Filtros: Estado A4:Q18, Hoy A4:G21 y Bitácora A4:H46.
+
+Resumen: 20 celdas con contenido cambiado (16 de la primera versión y 4 más por el ajuste final: K16, K17, E44 y E45), 31 celdas nuevas de «N.º» (14 en Estado y 17 en Hoy; más los dos encabezados) y 8 celdas nuevas (una fila de bitácora). Los 8 «Apersonado» de los presentados sin acuerdo y sin dato ya tenían el texto exacto de la nueva categoría y no cambiaron. Ninguna otra celda cambió.
+
+- **Estado por expediente!J16** (v6: I16)
+  - Antes: Reconocido · acuerdo de 13/11/2026, foja 724
+  - Después: Apersonado · acuerdo de 13/11/2026 (foja 724); poder recogido por Emi el 08/12/2026
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»
+- **Estado por expediente!J17** (v6: I17)
+  - Antes: Reconocido · acuerdo de 23/10/2026, foja 1011
+  - Después: Apersonado · acuerdo de 23/10/2026 (foja 1011); poder recogido por Emi el 08/12/2026
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»
+- **Estado por expediente!J13** (v6: I13)
+  - Antes: Reconocido en la Sala (acuerdo de 26/11/2026, estrados 30/11/2026; foja no legible) · Colegiado (DT 346/2026) por confirmar
+  - Después: Apersonado en la Sala · acuerdo de 26/11/2026 (estrados 30/11) y poder en manos de Emi (08/12/2026); Colegiado (DT 346/2026) por confirmar
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»
+- **Estado por expediente!J12** (v6: I12)
+  - Antes: Reconocido en el Colegiado (DT 1131/2025, acuerdo de 27/10/2026) · Sala por confirmar
+  - Después: Poder devuelto, acuerdo por confirmar · poder recogido en la Tercera Sala el 08/12/2026; el acuerdo «está por verse» (Emi). En el Colegiado, personalidad reconocida el 27/10/2026
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»
+- **Estado por expediente!J14** (v6: I14)
+  - Antes: Reconocido en el Colegiado (DT 1110/2026, 02/12/2026) · Sala por confirmar
+  - Después: Acordado en el Colegiado, falta el poder · DT 1110/2026, personalidad reconocida el 02/12/2026; no consta devolución del poder
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»
+- **Estado por expediente!J10** (v6: I10)
+  - Antes: No · no aparece apersonado en las fotos del 20/10/2026; expediente archivado
+  - Después: No apersonado · no aparece en las fotos del 20/10/2026; expediente archivado
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md); Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»
+- **Estado por expediente!A2** (v6: A2)
+  - Antes: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado»: verde, consta acuerdo que reconoce al licenciado (en la Sala o en el Colegiado; el resto de la celda dice qué falta); rojo claro, presentado sin acuerdo, no apersonado o sin dato. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v6): visitas del 02, 03 y 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.
+  - Después: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v7): visitas del 02, 03 y 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.
+  - Fuente: Definición de Emi (08/12/2026): «con apersonados me refiero a que ya nos acordaron y devolvieron el poder»
+- **Estado por expediente!K13** (v6: J13)
+  - Antes: Escrito del Lic. Castorena de 13/10/2026, recibido el 14/10/2026 (promoción 111229). Acuerdo de 26/11/2026, notificado por estrados el 30/11/2026: reconoce su personalidad como apoderado del INDEP, tiene por autorizados a los profesionistas y ordena devolver las copias certificadas previo acuse. Es el asiento «apoderados titular demandado» del Boletín del 30/11/2026. Copia certificada del poder: no consta si ya se recogió. En el Colegiado: por confirmar si el INDEP está reconocido como tercero interesado.
+  - Después: Escrito del Lic. Castorena de 13/10/2026, recibido el 14/10/2026 (promoción 111229). Acuerdo de 26/11/2026, notificado por estrados el 30/11/2026: reconoce su personalidad como apoderado del INDEP, tiene por autorizados a los profesionistas y ordena devolver las copias certificadas previo acuse. Es el asiento «apoderados titular demandado» del Boletín del 30/11/2026. Copia certificada del poder: Emi ya la tiene (dicho de Emi, 08/12/2026; fecha de entrega no precisada). En el Colegiado: por confirmar si el INDEP está reconocido como tercero interesado.
+  - Fuente: Emi, 08/12/2026 11:23
+- **Estado por expediente!Q13** (v6: P13)
+  - Antes: Tabla de visitas 20 y 21/10; Boletín TFCA; SISE (02/12/2026). Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026).
+  - Después: Tabla de visitas 20 y 21/10; Boletín TFCA; SISE (02/12/2026). Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026). Emi, 08/12/2026 (copia certificada del poder).
+  - Fuente: Emi, 08/12/2026 11:23
+- **Estado por expediente!K12** (v6: J12)
+  - Antes: En el Colegiado: acuerdo de 27/10/2026 (publicado 28/10) tiene al apoderado del INDEP (G***, organismo descentralizado) por apersonado como tercero interesado, con notificaciones electrónicas. Ese acuerdo vale solo para el amparo. En la Sala: acuerdo del escrito [EN BLANCO — falta conseguirlo]. Copia certificada del poder: Emi la recogió en la Tercera Sala el 08/12/2026.
+  - Después: En el Colegiado: acuerdo de 27/10/2026 (publicado 28/10) tiene al apoderado del INDEP (G***, organismo descentralizado) por apersonado como tercero interesado, con notificaciones electrónicas. Ese acuerdo vale solo para el amparo. En la Sala: acuerdo del escrito [EN BLANCO — falta conseguirlo]. Copia certificada del poder: Emi la recogió en la Tercera Sala el 08/12/2026. Si la Sala ya acordó el apersonamiento «está por verse» (Emi, 08/12/2026).
+  - Fuente: Emi, 08/12/2026 11:23
+- **Estado por expediente!K14** (v6: J14)
+  - Antes: En el Colegiado (DT 1110/2026): el INDEP se apersonó el 01/12/2026; el Tribunal reconoció su personalidad y le dio acceso electrónico el 02/12/2026. En la Sala: escrito del 14/10/2026 reservado porque el expediente está en el Colegiado; sin acuerdo que lo resuelva. 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.
+  - Después: En el Colegiado (DT 1110/2026): el INDEP se apersonó el 01/12/2026; el Tribunal reconoció su personalidad y le dio acceso electrónico el 02/12/2026; no consta que haya devuelto el poder. En la Sala: escrito del 14/10/2026 reservado porque el expediente está en el Colegiado; sin acuerdo que lo resuelva. 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!E12** (v6: D12)
+  - Antes: Pedir la fecha en que se notificó al tercero interesado la admisión del amparo (DT 346/2026). Preguntar si ya se puede recoger la copia certificada del poder (acuerdo de 26/11/2026).
+  - Después: Pedir la fecha en que se notificó al tercero interesado la admisión del amparo (DT 346/2026).
+  - Fuente: Emi, 08/12/2026 11:23
+- **Hoy · pendientes!E20** (v6: D20)
+  - Antes: DT 346/2026. Confirmar el apersonamiento en el Colegiado: si el INDEP está reconocido como tercero interesado (en la Sala ya lo está, acuerdo de 26/11/2026). Fecha de sesión.
+  - Después: Confirmar apersonamiento en el Colegiado (DT 346/2026). Fecha de sesión.
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!E11** (v6: D11)
+  - Antes: Confirmar el apersonamiento en la Sala (en el Colegiado está reconocido desde el 27/10/2026): si está acordado y con qué domicilio. ¿Ya se firmó el nuevo laudo?
+  - Después: Ver si la Tercera Sala ya acordó el apersonamiento (el poder ya se devolvió el 08/12; en el Colegiado está reconocido desde el 27/10/2026) y con qué domicilio. ¿Ya se firmó el nuevo laudo?
+  - Fuente: Emi, 08/12/2026 11:23
+- **Hoy · pendientes!E19** (v6: D19)
+  - Antes: DT 1110/2026. Acuerdo que recae a los alegatos y al amparo adhesivo, si reconoce al licenciado y si ya se turnó a ponencia.
+  - Después: DT 1110/2026. Confirmar si se devolvió el poder en el Colegiado. Acuerdo que recae a los alegatos y al amparo adhesivo, si reconoce al licenciado y si ya se turnó a ponencia.
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Hoy · pendientes!A2** (v6: A2)
+  - Antes: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v6: 08/12/2026, con la compilación de apersonamientos de ese día.
+  - Después: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v7: 08/12/2026, con la compilación de apersonamientos actualizada ese día. «N.º» es el número del expediente en el reporte maestro.
+  - Fuente: Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!A46** (v6: (nueva))
+  - Antes: None
+  - Después: 08/12/2026
+  - Fuente: Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!B46** (v6: (nueva))
+  - Antes: None
+  - Después: TFCA (sede sin precisar)
+  - Fuente: Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!C46** (v6: (nueva))
+  - Antes: None
+  - Después: Quinta Sala o sede sin precisar
+  - Fuente: Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!D46** (v6: (nueva))
+  - Antes: None
+  - Después: 929/17
+  - Fuente: Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!E46** (v6: (nueva))
+  - Antes: None
+  - Después: Emi ya tiene la copia certificada del poder. Fecha de entrega no precisada; dicho de Emi 08/12.
+  - Fuente: Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!F46** (v6: (nueva))
+  - Antes: None
+  - Después: Copia certificada del poder en manos de Emi; con el acuerdo de 26/11/2026, apersonado en la Sala.
+  - Fuente: Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!G46** (v6: (nueva))
+  - Antes: None
+  - Después: Confirmar el apersonamiento en el Colegiado (DT 346/2026).
+  - Fuente: Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+- **Bitácora de visitas!H46** (v6: (nueva))
+  - Antes: None
+  - Después: Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+  - Fuente: Emi, 08/12/2026 11:23 (chat); Compilación de apersonamientos del 08/12/2026, versión actualizada (APERSONAMIENTOS_0812.md)
+
+## Columna «N.º» (nueva)
+
+- Estado por expediente!A5 = 33
+- Estado por expediente!A6 = 31
+- Estado por expediente!A7 = 39
+- Estado por expediente!A8 = 44
+- Estado por expediente!A9 = 37
+- Estado por expediente!A10 = 30
+- Estado por expediente!A11 = 36
+- Estado por expediente!A12 = 40
+- Estado por expediente!A13 = 41
+- Estado por expediente!A14 = 34
+- Estado por expediente!A15 = 35
+- Estado por expediente!A16 = 32
+- Estado por expediente!A17 = 42
+- Estado por expediente!A18 = 38
+- Hoy · pendientes!A5 = 33
+- Hoy · pendientes!A6 = 39
+- Hoy · pendientes!A7 = 44
+- Hoy · pendientes!A8 = 37
+- Hoy · pendientes!A9 = 30
+- Hoy · pendientes!A10 = 36
+- Hoy · pendientes!A11 = 40
+- Hoy · pendientes!A12 = 41
+- Hoy · pendientes!A13 = 34
+- Hoy · pendientes!A14 = 35
+- Hoy · pendientes!A15 = 32
+- Hoy · pendientes!A16 = 42
+- Hoy · pendientes!A17 = 38
+- Hoy · pendientes!A18 = 31
+- Hoy · pendientes!A19 = 34
+- Hoy · pendientes!A20 = 41
+- Hoy · pendientes!A21 = 33
+
+## Ajuste final del agente principal (08/12/2026)
+
+La fecha en que Emi recogió las copias certificadas no se conoce; solo que lo informó el 08/12. Se corrigieron 8 celdas; el archivo final es SHA-256 0f0ec0009541290d958f43a6c9f197f42c14b3c1968f3fda48705ed14d78a9fb (74 213 B). E44 y E45 eran filas nuevas de la v6, que ahora cambian.
+
+- **Estado por expediente!J12**
+  - Primera versión de la v7: Poder devuelto, acuerdo por confirmar · poder recogido en la Tercera Sala el 08/12/2026; el acuerdo «está por verse» (Emi). En el Colegiado, personalidad reconocida el 27/10/2026
+  - Final: Poder devuelto, acuerdo por confirmar · poder recogido en la Tercera Sala (lo informó Emi el 08/12/2026); el acuerdo «está por verse» (Emi). En el Colegiado, personalidad reconocida el 27/10/2026
+- **Estado por expediente!K12**
+  - Primera versión de la v7: En el Colegiado: acuerdo de 27/10/2026 (publicado 28/10) tiene al apoderado del INDEP (G***, organismo descentralizado) por apersonado como tercero interesado, con notificaciones electrónicas. Ese acuerdo vale solo para el amparo. En la Sala: acuerdo del escrito [EN BLANCO — falta conseguirlo]. Copia certificada del poder: Emi la recogió en la Tercera Sala el 08/12/2026. Si la Sala ya acordó el apersonamiento «está por verse» (Emi, 08/12/2026).
+  - Final: En el Colegiado: acuerdo de 27/10/2026 (publicado 28/10) tiene al apoderado del INDEP (G***, organismo descentralizado) por apersonado como tercero interesado, con notificaciones electrónicas. Ese acuerdo vale solo para el amparo. En la Sala: acuerdo del escrito [EN BLANCO — falta conseguirlo]. Copia certificada del poder: Emi la recogió en la Tercera Sala (fecha no precisada; lo informó el 08/12/2026). Si la Sala ya acordó el apersonamiento «está por verse» (Emi, 08/12/2026).
+- **Estado por expediente!J16**
+  - Primera versión de la v7: Apersonado · acuerdo de 13/11/2026 (foja 724); poder recogido por Emi el 08/12/2026
+  - Final: Apersonado · acuerdo de 13/11/2026 (foja 724); poder recogido por Emi (lo informó el 08/12/2026)
+- **Estado por expediente!K16**
+  - Primera versión de la v7: Acuerdo de 13/11/2026 (foja 724): se agrega el escrito del 14/10/2026 (promoción 111209); se reconoce la personalidad de Guillermo Castorena Álvarez como apoderado del demandado con la copia certificada del instrumento 49,205; se le tiene delegando poder en favor de los profesionistas del escrito (art. 134 LFTSE); se devuelven los autos al archivo. Notificado por estrados. Copia certificada del poder: Emi la recogió en la Octava Sala el 08/12/2026.
+  - Final: Acuerdo de 13/11/2026 (foja 724): se agrega el escrito del 14/10/2026 (promoción 111209); se reconoce la personalidad de Guillermo Castorena Álvarez como apoderado del demandado con la copia certificada del instrumento 49,205; se le tiene delegando poder en favor de los profesionistas del escrito (art. 134 LFTSE); se devuelven los autos al archivo. Notificado por estrados. Copia certificada del poder: Emi la recogió en la Octava Sala (fecha no precisada; lo informó el 08/12/2026).
+- **Estado por expediente!J17**
+  - Primera versión de la v7: Apersonado · acuerdo de 23/10/2026 (foja 1011); poder recogido por Emi el 08/12/2026
+  - Final: Apersonado · acuerdo de 23/10/2026 (foja 1011); poder recogido por Emi (lo informó el 08/12/2026)
+- **Estado por expediente!K17**
+  - Primera versión de la v7: Acuerdo de 23/10/2026 (foja 1011): se agrega el escrito del 14/10/2026 (promoción 111224) de Guillermo Castorena Álvarez, apoderado del INDEP; se le reconoce la personalidad con la copia certificada del instrumento 49,205, así como a las demás personas insertas en el instrumento y en el escrito (art. 134 LFTSE); se tienen por autorizadas las personas para oír y recibir notificaciones; se ordena devolver la copia certificada previo cotejo; el expediente vuelve al archivo. Notificado por estrados el 10/11/2026. Copia certificada del poder: Emi la recogió en la Octava Sala el 08/12/2026.
+  - Final: Acuerdo de 23/10/2026 (foja 1011): se agrega el escrito del 14/10/2026 (promoción 111224) de Guillermo Castorena Álvarez, apoderado del INDEP; se le reconoce la personalidad con la copia certificada del instrumento 49,205, así como a las demás personas insertas en el instrumento y en el escrito (art. 134 LFTSE); se tienen por autorizadas las personas para oír y recibir notificaciones; se ordena devolver la copia certificada previo cotejo; el expediente vuelve al archivo. Notificado por estrados el 10/11/2026. Copia certificada del poder: Emi la recogió en la Octava Sala (fecha no precisada; lo informó el 08/12/2026).
+- **Bitácora de visitas!E44**
+  - Primera versión de la v7: Emi recogió las copias certificadas del poder de los dos expedientes.
+  - Final: Emi recogió las copias certificadas del poder de los dos expedientes. Fecha de recogida no precisada; lo informó Emi el 08/12/2026 (la fila va con esa fecha).
+- **Bitácora de visitas!E45**
+  - Primera versión de la v7: Emi recogió la copia certificada del poder.
+  - Final: Emi recogió la copia certificada del poder. Fecha de recogida no precisada; lo informó Emi el 08/12/2026 (la fila va con esa fecha).
