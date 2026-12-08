@@ -90,11 +90,11 @@
       "id": "indep",
       "title": "INDEP (Juntas/Salas)",
       "role": "Maestro operativo único; consultas por folio, sin duplicar seguimiento",
-      "current_version_id": "indep-dfa47016e499",
+      "current_version_id": "indep-56e39046479c",
       "current_library_url": null,
-      "sha256": "dfa47016e49957edf140a6dc5a0ce789bee62f602ee5bfb532aac12d18f4ffd3",
-      "current_sha256": "dfa47016e49957edf140a6dc5a0ce789bee62f602ee5bfb532aac12d18f4ffd3",
-      "current_snapshot_path": "fuentes/indep/dfa47016e499_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "sha256": "56e39046479cb0eba8f1b15b466e1c39add6e60eba2e08877f00a2f4df2b26e4",
+      "current_sha256": "56e39046479cb0eba8f1b15b466e1c39add6e60eba2e08877f00a2f4df2b26e4",
+      "current_snapshot_path": "fuentes/indep/56e39046479c_Control_de_expedientes_Junta_Especial_2-4.xlsx",
       "universo": {
         "unit": "folio maestro",
         "count": 45,
@@ -108,12 +108,12 @@
         "source": "evidencia/indep_tfca.json#contrato_maestro"
       },
       "current_selection_basis": {
-        "logical_master": 34,
-        "delivery_with_master": 72,
-        "last_documented_delivery": 72,
-        "source_commit": "b317f0fbccdc8d792b9eee65ecc4d6f5236f5333",
-        "previous_public_snapshot": "fuentes/indep/39774866412b_Control_de_expedientes_Junta_Especial_2-4.xlsx (v33)",
-        "note": "Copia pública de v34 hecha el 08/12/2026 en una sesión con Emi, conforme a su autorización del 04/11/2026. Manifiesto de la entrega 72 verificado (8 archivos); comparar_excel.py --base (ESTRUCTURA_BASE_VALIDADA, 45 folios y 44 turnos) y v33 contra v34 con AUTORIZACIONES.json (PRESERVACION_VALIDADA, 4 celdas: Salas TFCA F9, G9, F15 y G15). La v33 (entrega 71) y las anteriores se conservan."
+        "logical_master": 35,
+        "delivery_with_master": 73,
+        "last_documented_delivery": 73,
+        "source_commit": "e3e9f2443ed64100494280b8bd7d885673e4c33d",
+        "previous_public_snapshot": "fuentes/indep/dfa47016e499_Control_de_expedientes_Junta_Especial_2-4.xlsx (v34)",
+        "note": "Copia pública de v35 hecha el 08/12/2026 en una sesión con Emi, conforme a su autorización del 04/11/2026. Manifiesto de la entrega 73 verificado (8 archivos); comparar_excel.py --base (ESTRUCTURA_BASE_VALIDADA, 45 folios y 44 turnos) y v34 contra v35 con AUTORIZACIONES.json (PRESERVACION_VALIDADA, 4 celdas: Salas TFCA F15, G15, F16 y G16). La v34 (entrega 72) y las anteriores se conservan."
       },
       "audit_path": "evidencia/indep_tfca.json"
     },
@@ -121,11 +121,11 @@
       "id": "tfca",
       "title": "Expedientes TFCA",
       "role": "Guía auxiliar vinculada al maestro INDEP; no suma casos nuevos",
-      "current_version_id": "tfca-8e68f71c52ad",
-      "current_library_url": "https://drive.google.com/file/d/1hRHzb2-lgu7ATqXzjMGJG9fg0JQil-_S/view",
-      "sha256": "8e68f71c52ad2ae58089e8533bcc65228a65334a40bba9fda57c08e004d644cc",
-      "current_sha256": "8e68f71c52ad2ae58089e8533bcc65228a65334a40bba9fda57c08e004d644cc",
-      "current_snapshot_path": "fuentes/tfca/8e68f71c52ad_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "current_version_id": "tfca-ec63d5725547",
+      "current_library_url": "https://drive.google.com/file/d/1P4IQ_4_QoWiHM9_8zn3ee6FoiuOa5p0N/view",
+      "sha256": "ec63d5725547e917cc829334f7b4861362e9c88a035ff555bf2ad6f58c35bbd2",
+      "current_sha256": "ec63d5725547e917cc829334f7b4861362e9c88a035ff555bf2ad6f58c35bbd2",
+      "current_snapshot_path": "fuentes/tfca/ec63d5725547_Expedientes_TFCA_y_San_Lazaro.xlsx",
       "universo": {
         "unit": "folio ya incluido en INDEP",
         "count": 13,
@@ -142,10 +142,10 @@
         "nota_2026_12_08": "Sin casos nuevos: los mismos 14 expedientes (13 folios de Salas TFCA y el 81652). Las filas nuevas de la hoja «Amparos» son amparos de esos mismos expedientes."
       },
       "current_selection_basis": {
-        "auxiliary_guide": "Versión 9, del 08/12/2026 (Claude, sesión con Emi): v8 con las respuestas de Emi de las 11:54 (apersonamiento electrónico acordado cuenta como apersonado; lugar de la recogida de la copia del 927/17). Misma estructura; conserva intactas las dos hojas de d9e1dcc79a77.",
+        "auxiliary_guide": "Versión 10, del 08/12/2026 (Claude, sesión con Emi): v9 con la corrección de Emi de las 12:09 (la copia recogida en la Quinta Sala era del 929/17; el 927/17 queda «Acordado, falta el poder»). Misma estructura; conserva intactas las dos hojas de d9e1dcc79a77.",
         "no_new_cases": true,
-        "previous_version_id": "tfca-859450fb5895",
-        "drive": "1hRHzb2-lgu7ATqXzjMGJG9fg0JQil-_S con el nombre fijo (verificado por SHA-256); la v8 está en Anteriores (1NogRHNUx_YrdK1YzT9dhnY7voG32kKt4)"
+        "previous_version_id": "tfca-8e68f71c52ad",
+        "drive": "1P4IQ_4_QoWiHM9_8zn3ee6FoiuOa5p0N con el nombre fijo (verificado por SHA-256); la v9 está en Anteriores (1hRHzb2-lgu7ATqXzjMGJG9fg0JQil-_S)"
       },
       "audit_path": "evidencia/indep_tfca.json"
     },
