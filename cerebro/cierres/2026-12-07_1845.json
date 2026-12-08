@@ -1,6 +1,6 @@
 {
   "schema_version": "castorena-cierre-v1",
-  "fecha_hora_local": "2026-12-08T18:45:00-06:00",
+  "fecha_hora_local": "2026-12-07T18:45:00-06:00",
   "timezone": "America/Mexico_City",
   "base_matrix_commit": "b8cc2f7",
   "Agente": "Claude Code (ejecución programada)",
@@ -40,5 +40,6 @@
     "ESTADO_API/entregas INDEP 64-65 marcan Drive NO_PUBLICADO_CUOTA; la matriz no lo modifica."
   ],
   "validacion": "validar_matriz.py y auditar_hashes.py: ver CHANGELOG",
-  "proximo_paso": "Emi: subir INDEP v29 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud. Siguiente cierre: revisar entregas INDEP posteriores a la 65."
+  "proximo_paso": "Emi: subir INDEP v29 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud. Siguiente cierre: revisar entregas INDEP posteriores a la 65.",
+  "correccion_2026_12_08": "Este cierre se ejecutó el 07/12/2026 a las 18:44 de México (commit 8c49eb4) y quedó nombrado 2026-12-08_1845.json porque el servidor estaba en UTC. El 08/12/2026 se renombró y se corrigió fecha_hora_local; nada más cambió. Mismo arreglo que el commit 5e47b2c hizo con el cierre del 01/12."
 }

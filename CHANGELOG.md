@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-08 · TFCA v5 vigente (revisión a fondo) e INDEP v30 indexado
+
+- Agente: Claude (Fable 5.2, subagente de la sesión con Emi)
+- Solicitud: Emi, 08/12/2026, por conducto del agente principal de la sesión: revisar a fondo la tabla «Expedientes TFCA y San Lázaro» y dejarla estructurada, limpia, completa, cronológica y sin paja; registrar en el mismo commit el maestro INDEP v30 de la entrega 68.
+- Cambios: `cerebro/fuentes/tfca/f1c446a7ccf2_Expedientes_TFCA_y_San_Lazaro.xlsx` (v5) es la vigente de la familia TFCA; la v4 bf90cf2ccc6d se conserva. Hoja inicial «Hoy · pendientes»; «Estado por expediente» por Sala y piso con «Dónde está y con quién», «Apersonado» y enlace al expediente digital; bitácora en orden cronológico con fechas reales y las visitas del 02 y 03/12; amparos ligados a su laboral con órgano, número, quejoso, estado y siguiente paso; boletín y cobertura al 07/12/2026; filtros, encabezado inmovilizado e impresión ajustada. «Expedientes» y «San Lázaro», idénticas. `cerebro/fuentes/indep/c833d39bdaff_Control_de_expedientes_Junta_Especial_2-4.xlsx` (maestro v30, entrega 68: 929/17 en la Quinta Sala) es la vigente de INDEP, copiada sin modificar. El cierre `2026-12-08_1845.json` se renombró a `2026-12-07_1845.json` porque se ejecutó el 07/12 a las 18:44 de México.
+- Archivos: `cerebro/fuentes/tfca/` y `cerebro/fuentes/indep/` (uno nuevo en cada una), `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-08_1035.json`, `cerebro/cierres/2026-12-07_1845.json`, `cerebro/evidencia/tfca_v5_2026-12-08/` (diagnóstico, cambios celda por celda y los dos programas) y este registro.
+- Verificación: comparación v4 contra v5 celda por celda, 0 errores (1789 iguales, 452 de texto a fecha, 144 cambiadas con fuente, 361 nuevas con fuente, 27 integradas, 55 retiradas con motivo); v5 convertida a PDF y revisada hoja por hoja; INDEP v30: manifiesto verificado y `comparar_excel.py` (ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA); `validar_matriz.py` → aprobado; `auditar_hashes.py` → CORRECTO; `ia/test_guard.py` → aprobado.
+- Pendiente: subir la TFCA v5 a Drive con el nombre fijo y pasar la v4 a Anteriores (agente principal); releer la INDEP v30 en Drive; Escritorio e iCloud siguen sin enlazar; dudas en el cierre (fecha del adhesivo del 1023/15 y copias certificadas de 1033/15 y 256/17).
+
 ## 2026-12-08 · Regla: las siete tablas siempre vigentes en Drive
 
 - Agente: Claude (Opus 5.5, sesión con Emi)

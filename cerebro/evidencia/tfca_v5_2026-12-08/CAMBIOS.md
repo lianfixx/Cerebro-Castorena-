@@ -1,0 +1,1304 @@
+# Cambios de la v4 a la v5 · «Expedientes TFCA y San Lázaro»
+
+- v4: `bf90cf2ccc6d_Expedientes_TFCA_y_San_Lazaro.xlsx` (02/12/2026).
+- v5: `Expedientes TFCA y San Lázaro.xlsx` (08/12/2026).
+- Comparación hecha por `verificar_v5.py` releyendo los dos archivos, celda por celda. Los textos largos se cortan a 420 caracteres; el texto completo está en los dos libros.
+
+## Resumen
+
+| Concepto | Celdas |
+|---|---|
+| Celdas de la v4 que pasan a la v5 sin cambio | 1789 |
+| Mismo valor, ahora como fecha real (antes texto dd/mm/aaaa) | 452 |
+| Celdas con contenido cambiado (con fuente) | 144 |
+| Celdas nuevas (con fuente) | 361 |
+| Celdas de la v4 integradas en otra celda de la v5 | 27 |
+| Celdas de la v4 retiradas con motivo (títulos, encabezados y bandas) | 55 |
+| Hojas «Expedientes» y «San Lázaro» | idénticas (valores, formato, anchos, altos y combinaciones) |
+| Errores de verificación | 0 |
+
+Controles: los 14 expedientes están en «Estado por expediente» con su folio y turno de la v4; las 34 filas de visita de la v4 siguen en la bitácora, más 5 nuevas; la bitácora está en orden cronológico con fechas reales; no hay fórmulas; todas las hojas de trabajo tienen filtro y encabezado inmovilizado.
+
+## Cambios de estructura
+
+1. Hoja nueva «Hoy · pendientes» al inicio (17 filas).
+2. «Estado al 02-12-2026» pasa a «Estado por expediente»: columnas nuevas «Sala y piso», «Dónde está y con quién» y «Expediente digital (Drive)»; «Apersonamiento: estado» pasa a «Apersonado» (Sí / Por confirmar, con el matiz después del punto medio); «Copia certificada del poder» se integra en el detalle del apersonamiento; se retiran las 7 filas-banda de Sala.
+3. «Bitácora de visitas»: columna nueva «Sede» en lugar de las 5 bandas de fecha; filas en orden cronológico (la fila 39 de la v4, del 27/11, sube a su fecha); 5 filas nuevas (02/12 y 03/12).
+4. «Amparos»: columnas nuevas «Situación» y «Sala»; «Órgano federal y número» se divide en «Órgano» y «Número» (con el prefijo AI, DT, QT o RT); «Quién lo promovió» pasa a «Quejoso (quién lo promovió)» y «Qué pedir o hacer» a «Siguiente paso»; se retiran las 3 bandas; la fila 24 de la v4 (AI 1042/2022, repetido) se integra en la fila del mismo amparo; 5 filas nuevas.
+5. «Boletín TFCA», «Cobertura del Boletín» y «Fuera de la tabla»: fechas reales, enlaces que se pueden tocar, filtros; 4 boletines nuevos en la cobertura.
+6. Orden de hojas: Hoy · pendientes, Estado por expediente, Bitácora de visitas, Amparos, Boletín TFCA, Cobertura del Boletín, Fuera de la tabla, Expedientes, San Lázaro.
+7. Formato de las hojas de trabajo: primera columna y encabezado inmovilizados, filtros, anchos menores, impresión horizontal ajustada al ancho.
+
+## Celdas con contenido cambiado (144)
+
+### Estado por expediente
+
+- **H5** (1026/15 · Estado procesal acreditado; v4: F6)
+  - Antes: Instrucción cerrada el 29/10/2019. Laudos de 10/04/2026 y 10/08/2026 (dato del licenciado, 01/12). Del laudo de 10/08/2026 consta, por el cotejo de fotos del 20/10, absolución parcial y condena al reconocimiento de antigüedad y al pago de aguinaldo, vacaciones y prima vacacional. Amparo del actor en trámite (cuaderno 11020/2026).
+  - Después: Instrucción cerrada el 29/10/2019. Laudo de 25/11/2024, absolutorio. Amparo directo DT 473/2025 (9.º TCC del Trabajo, sesión de 14/01/2026): concedió para reconocer la antigüedad del 16/09/1985 al 30/06/2003 y los proporcionales de enero y febrero de 2014. Laudos en cumplimiento de 10/04/2026 y 10/08/2026; el de 10/08/2026 absuelve de la pensión y condena al reconocimiento de antigüedad y al pago de aguinaldo, vacaci…
+  - Fuente: Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026; Dictamen del despacho del 01/12/2026 (DT 473/2025)
+- **I5** (1026/15 · Apersonado; v4: G6)
+  - Antes: Presentado; acuerdo sin confirmar
+  - Después: Por confirmar · escrito sellado el 14/10/2026, sin acuerdo conocido
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **J5** (1026/15 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder); v4: H6)
+  - Antes: Escrito sellado el 14/10/2026. El 20/10 dijeron «checar el viernes si ya fue acordado». No hay publicación en el Boletín que lo acuerde (revisado 01/09 al 01/12/2026).
+  - Después: Escrito sellado el 14/10/2026. El 20/10 dijeron «checar el viernes si ya fue acordado». No consta en las fotos del 20/10 ni hay publicación en el Boletín que lo acuerde (revisado 01/09 al 07/12/2026). El licenciado espera esta semana la notificación del acuerdo de personalidad (07/12). Hay otro apersonamiento fechado el 01/12/2026; su presentación no consta. Copia certificada del poder: No aplica todavía.
+  - Fuente: Control del licenciado (revisado el 07/12/2026); Boletín TFCA 7824 a 7827 (02 al 07/12/2026), leídos completos: sin publicaciones de los 14 asuntos
+- **K5** (1026/15 · Amparo relacionado; v4: J6)
+  - Antes: Cuaderno TFCA 11020/2026. Boletín 7782 (30/09/2026): «se admite demanda de amparo» (acuerdo de la Sala). Boletín 7806 (05/11/2026): «se notifica demanda de amparo al tercero interesado» FOPESIBAN. El INDEP no figura. Búsqueda en SISE del 02/12/2026: no aparece en ningún Tribunal Colegiado del Trabajo del Primer Circuito (17 tribunales, amparos directos 880 a 1259 de 2026, ingresos de septiembre a fines de noviembre).…
+  - Después: Cuaderno TFCA 11020/2026: amparo directo del actor contra el laudo de 10/08/2026. Boletín 7782 (30/09/2026): «se admite demanda de amparo» (acuerdo de la Sala de 29/09). Boletín 7806 (05/11/2026): «se notifica demanda de amparo al tercero interesado» FOPESIBAN. El INDEP no figura. Búsqueda en SISE del 02/12/2026: no aparece en ningún Tribunal Colegiado del Trabajo del Primer Circuito (17 tribunales, amparos directos …
+  - Fuente: Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **M5** (1026/15 · Volver / recordatorio; v4: L6)
+  - Antes: Visita pendiente (Emi aún no va a la Primera Sala).
+  - Después: Visita pendiente: al 01/12 Emi aún no iba a la Primera Sala y no hay registro posterior. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **N5** (1026/15 · Pendiente: qué pedir; v4: M6)
+  - Antes: Preguntar en la Primera Sala si el cuaderno 11020/2026 ya se remitió al Colegiado, a cuál y con qué número; si ya se acordó el escrito del 14/10; laudos de 10/04 y 10/08/2026 completos; fecha de notificación de cada laudo a Banrural; si Banrural o el INDEP fueron emplazados.
+  - Después: Preguntar en la Primera Sala si el cuaderno 11020/2026 ya se remitió al Colegiado, a cuál y con qué número; si ya se acordó el escrito del 14/10. Pedir la constancia de notificación a FOPESIBAN y las fojas 1000 a 1018 y 1024 a 1046, que no están en las fotos. En la Oficina de Correspondencia Común de los Colegiados o en SISE: ubicar el amparo y su número DT.
+  - Fuente: Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **P5** (1026/15 · Fuentes; v4: N6)
+  - Antes: Informe del licenciado al INDEP (30/11/2026); mensajes del licenciado 26/11 y 01/12; tabla de visitas 20/10; Boletín TFCA.
+  - Después: Informe del licenciado al INDEP (30/11/2026); mensajes del licenciado 26/11 y 01/12; tabla de visitas 20/10; Boletín TFCA. Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026; Dictamen del despacho del 01/12/2026 (DT 473/2025); Control del licenciado (revisado el 07/12/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **G6** (4903/14 · De qué trata; v4: E7)
+  - Antes: [EN BLANCO — falta conseguirlo]
+  - Después: Nivelación de pensión (materia del laudo de 11/02/2025, según la ficha SISE del DT 1151/2025). Prestaciones y hechos: [EN BLANCO — falta conseguirlo]
+  - Fuente: Ficha SISE del DT 1151/2025 (02/12/2026), ya citada en la v4 en «Amparo relacionado»
+- **H6** (4903/14 · Estado procesal acreditado; v4: F7)
+  - Antes: En Tribunal Colegiado desde 2025. DT 1151/2025, Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, ponencia B, turnado el 25/11/2025; el 21/10/2026 tenía 19 asuntos antes.
+  - Después: En Tribunal Colegiado desde 2025. DT 1151/2025, Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, ponencia B, turnado el 25/11/2025; el 21/10/2026 tenía 19 asuntos antes. El 03/12/2026 seguía en la ponencia, sin listar.
+  - Fuente: Reporte de Emi de la visita del 03/12/2026
+- **I6** (4903/14 · Apersonado; v4: G7)
+  - Antes: Sin dato
+  - Después: Por confirmar · presentado el 07/12/2026 en el Colegiado, sin acuerdo conocido
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **J6** (4903/14 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder); v4: H7)
+  - Antes: El licenciado pidió (26/11) firmar el escrito pendiente y tratar de comparecer por vía electrónica; el escrito lo firma él.
+  - Después: En el Colegiado (DT 1151/2025): apersonamiento del INDEP presentado el 07/12/2026, según el control del licenciado; el acuse está por agregar y el acuerdo, por confirmar. Antes, el licenciado pidió (26/11) firmar el escrito pendiente y tratar de comparecer por vía electrónica; el escrito lo firma él. En la Sala: sin dato.
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **L6** (4903/14 · Última publicación en el Boletín TFCA; v4: K7)
+  - Antes: Sin publicaciones del 01/09 al 01/12/2026.
+  - Después: Sin publicaciones del 01/09 al 07/12/2026.
+  - Fuente: Boletín TFCA 7824 a 7827 (02 al 07/12/2026), leídos completos: sin publicaciones de los 14 asuntos
+- **M6** (4903/14 · Volver / recordatorio; v4: L7)
+  - Antes: San Lázaro: segunda semana de diciembre (indicación del 21/10).
+  - Después: San Lázaro: tercera semana de enero de 2027, con el Lic. Enrique, para ver si ya se listó (dicho el 03/12/2026). La indicación anterior, del 21/10, era la segunda semana de diciembre.
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **N6** (4903/14 · Pendiente: qué pedir; v4: M7)
+  - Antes: ¿Ya regresó del Colegiado? ¿Ya hay ejecutoria? De qué trata el juicio y sentido del laudo.
+  - Después: En San Lázaro: si ya se listó y si se acordó el apersonamiento del 07/12. Revisar en el portal las partes del amparo (encargo del licenciado, 07/12). Falta conseguir: el laudo de 11/02/2025, de qué trata el juicio y quién presentó el escrito que se glosó por extemporáneo en 2025.
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **P6** (4903/14 · Fuentes; v4: N7)
+  - Antes: Tabla de visitas 20 y 21/10; tabla del licenciado.
+  - Después: Tabla de visitas 20 y 21/10; tabla del licenciado; SISE (02/12/2026). Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **I7** (1601/16 · Apersonado; v4: G8)
+  - Antes: Sin dato
+  - Después: Por confirmar · sin dato
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **L7** (1601/16 · Última publicación en el Boletín TFCA; v4: K8)
+  - Antes: Sin publicaciones del 01/09 al 01/12/2026. (El 7116/11 «Aguilar Monroy Juan José» de la Quinta Sala es homónimo; descartado.)
+  - Después: Sin publicaciones del 01/09 al 07/12/2026. (El 7116/11 «Aguilar Monroy Juan José» de la Quinta Sala es homónimo; descartado.)
+  - Fuente: Boletín TFCA 7824 a 7827 (02 al 07/12/2026), leídos completos: sin publicaciones de los 14 asuntos
+- **N7** (1601/16 · Pendiente: qué pedir; v4: M8)
+  - Antes: Causa de conclusión y última actuación.
+  - Después: Causa de conclusión y última actuación: pedir copia de la última actuación. El licenciado no marca acción procesal; documentar la causa si el INDEP la pide (07/12).
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **P7** (1601/16 · Fuentes; v4: N8)
+  - Antes: Tabla de visitas 20/10.
+  - Después: Tabla de visitas 20/10. Control del licenciado (revisado el 07/12/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **I8** (4801/04 · Apersonado; v4: G10)
+  - Antes: Sin dato
+  - Después: Por confirmar · presentado el 07/12/2026, sin acuerdo conocido
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **J8** (4801/04 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder); v4: H10)
+  - Antes: No consta que se haya presentado escrito. Nunca se ha visitado en la Sala.
+  - Después: Apersonamiento presentado el 07/12/2026, según el control del licenciado (preparado el 01/12, versión para firma autógrafa). Acuerdo: por confirmar. En el SIJ el folio 81652 aparece como 6049/20, con tres homónimos: confirmar que el escrito quedó en el 4801/04. Nunca se ha visitado en la Sala.
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **L8** (4801/04 · Última publicación en el Boletín TFCA; v4: K10)
+  - Antes: Sin publicaciones del 01/09 al 01/12/2026.
+  - Después: Sin publicaciones del 01/09 al 07/12/2026.
+  - Fuente: Boletín TFCA 7824 a 7827 (02 al 07/12/2026), leídos completos: sin publicaciones de los 14 asuntos
+- **M8** (4801/04 · Volver / recordatorio; v4: L10)
+  - Antes: Visita pendiente (Segunda Sala).
+  - Después: Visita pendiente (Segunda Sala). Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **N8** (4801/04 · Pendiente: qué pedir; v4: M10)
+  - Antes: Nueva resolución de liquidación dictada en cumplimiento, su monto y su notificación al INDEP; si hay requerimiento de pago; si ya se pagó.
+  - Después: Nueva resolución de liquidación dictada en cumplimiento (posterior a junio de 2024), su monto y su notificación al INDEP; si hay requerimiento de pago; si ya se pagó. Confirmar que el apersonamiento del 07/12 quedó en el 4801/04.
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **P8** (4801/04 · Fuentes; v4: N10)
+  - Antes: SISE (fichas y sentencias leídas completas el 02/12/2026); informe del licenciado (30/11/2026).
+  - Después: SISE (fichas y sentencias leídas completas el 02/12/2026); informe del licenciado (30/11/2026). Control del licenciado (revisado el 07/12/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **I9** (4862/04 · Apersonado; v4: G11)
+  - Antes: Presentado; no acordado al 19/11
+  - Después: Por confirmar · presentado, no acordado al 19/11/2026
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **L9** (4862/04 · Última publicación en el Boletín TFCA; v4: K11)
+  - Antes: Sin publicaciones del 01/09 al 01/12/2026.
+  - Después: Sin publicaciones del 01/09 al 07/12/2026.
+  - Fuente: Boletín TFCA 7824 a 7827 (02 al 07/12/2026), leídos completos: sin publicaciones de los 14 asuntos
+- **G10** (1156/14 · De qué trata; v4: E12)
+  - Antes: [EN BLANCO — falta conseguirlo]
+  - Después: Jubilación conforme a las Condiciones Generales de Trabajo del sistema Banrural y otras prestaciones (demanda de 21/02/2014).
+  - Fuente: Fotos del expediente del 20/10/2026 (84), ordenadas e inventariadas el 07/12/2026
+- **H10** (1156/14 · Estado procesal acreditado; v4: F12)
+  - Antes: Archivo de Sala (apunte de 25/01/2023). Fotografiado el 20/10/2026. Después hubo acuerdo de 26/10/2026.
+  - Después: Laudo de 19/06/2018, absolutorio y firme: el incidente de nulidad del actor fue infundado (21/02/2019) y nadie promovió amparo directo. Expediente enviado al archivo (acuerdos de 19/03/2019 y 03/03/2021). Último asiento fotografiado: 20/01/2023. Después hubo acuerdo de 26/10/2026 («ténganse por hechas las manifestaciones»), sin leer.
+  - Fuente: Fotos del expediente del 20/10/2026 (84), ordenadas e inventariadas el 07/12/2026
+- **I10** (1156/14 · Apersonado; v4: G12)
+  - Antes: Sin confirmar
+  - Después: Por confirmar · no aparece apersonado en las fotos del 20/10/2026
+  - Fuente: Fotos del expediente del 20/10/2026 (84), ordenadas e inventariadas el 07/12/2026
+- **J10** (1156/14 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder); v4: H12)
+  - Antes: El acuerdo de 26/10/2026 («ténganse por hechas las manifestaciones») es posterior a las fotos; no se sabe quién presentó las manifestaciones ni si es nuestro escrito.
+  - Después: El INDEP no aparece apersonado en las fotos del 20/10/2026 (último asiento: 20/01/2023). El acuerdo de 26/10/2026 («ténganse por hechas las manifestaciones») es posterior a las fotos; no se sabe quién presentó las manifestaciones ni si es nuestro escrito.
+  - Fuente: Fotos del expediente del 20/10/2026 (84), ordenadas e inventariadas el 07/12/2026
+- **K10** (1156/14 · Amparo relacionado; v4: J12)
+  - Antes: Ninguno conocido.
+  - Después: Amparo indirecto 812/2018 (cuaderno 20323/2018), promovido por Banrural por la omisión de dictar laudo: concedido el 29/05/2018 y cumplido con el laudo. Concluido. Ninguno vivo conocido.
+  - Fuente: Fotos del expediente del 20/10/2026 (84), ordenadas e inventariadas el 07/12/2026
+- **M10** (1156/14 · Volver / recordatorio; v4: L12)
+  - Antes: Visita pendiente (Segunda Sala).
+  - Después: Visita pendiente (Segunda Sala). Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **N10** (1156/14 · Pendiente: qué pedir; v4: M12)
+  - Antes: Acuerdo de 26/10/2026 completo: quién promovió, qué determinó, si da vista o término.
+  - Después: Acuerdo de 26/10/2026 completo: quién promovió, qué determinó, si da vista o término. Fecha de la última promoción de parte (encargo del licenciado, 07/12). Actuaciones posteriores a enero de 2023.
+  - Fuente: Fotos del expediente del 20/10/2026 (84), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **P10** (1156/14 · Fuentes; v4: N12)
+  - Antes: Tabla de visitas 20/10; Boletín TFCA.
+  - Después: Tabla de visitas 20/10; Boletín TFCA. Fotos del expediente del 20/10/2026 (84), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **I11** (1028/15 · Apersonado; v4: G14)
+  - Antes: Presentado; no acordado al 19/11
+  - Después: Por confirmar · presentado, no acordado al 19/11/2026
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **J11** (1028/15 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder); v4: H14)
+  - Antes: 20/10: «se solicitará para que se turne acuerdo; 4 semanas para acordar». 19/11: pasar en semana y media para ver si ya fue acordado.
+  - Después: 20/10: «se solicitará para que se turne acuerdo; 4 semanas para acordar». 19/11: pasar en semana y media para ver si ya fue acordado. Hay otro apersonamiento preparado el 01/12/2026; su presentación está por confirmar.
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **N11** (1028/15 · Pendiente: qué pedir; v4: M14)
+  - Antes: Acta de la audiencia de 19/11/2026; si se presentó la testigo; si se declaró desierta alguna prueba; nueva fecha; actuaciones posteriores al 08/07/2024; si ya se acordó el escrito.
+  - Después: Acta de la audiencia de 19/11/2026; si se presentó la testigo; si se declaró desierta alguna prueba; nueva fecha; actuaciones posteriores al 08/07/2024; si ya se acordó el escrito. El licenciado pidió el acuerdo en la Sala (07/12).
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **P11** (1028/15 · Fuentes; v4: N14)
+  - Antes: Informe del licenciado (30/11/2026); tabla de visitas 20/10; apuntes 19/11; Boletín TFCA.
+  - Después: Informe del licenciado (30/11/2026); tabla de visitas 20/10; apuntes 19/11; Boletín TFCA. Control del licenciado (revisado el 07/12/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **H12** (927/17 · Estado procesal acreditado; v4: F15)
+  - Antes: Laudo de 20/05/2025 de la Tercera Sala: absolvió de todo (la reinstalación, por prescripción). Amparo directo del actor DT 1131/2025, Octavo TCC del Trabajo: el 29/10/2026 «la Justicia de la Unión AMPARA Y PROTEGE» al actor, solo para efectos (engrose 17/11/2026, publicado 18/11/2026; ponente Mgdo. Salvador Hernández Hernández; unanimidad). La jubilación queda absuelta. La Sala debe dejar sin efectos el laudo, reiter…
+  - Después: Laudo de 20/05/2025 de la Tercera Sala: absolvió de todo (la reinstalación, por prescripción). Amparo directo del actor DT 1131/2025, Octavo TCC del Trabajo: el 29/10/2026 «la Justicia de la Unión AMPARA Y PROTEGE» al actor, solo para efectos (engrose 17/11/2026, publicado 18/11/2026; ponente Mgdo. Salvador Hernández Hernández; unanimidad). La jubilación queda absuelta. La Sala debe dejar sin efectos el laudo, reiter…
+  - Fuente: Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026; Reporte de Emi de la visita del 03/12/2026
+- **I12** (927/17 · Apersonado; v4: G15)
+  - Antes: Sin dato
+  - Después: Sí en el Colegiado (acuerdo de 27/10/2026) · por confirmar en la Sala
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **K12** (927/17 · Amparo relacionado; v4: J15)
+  - Antes: DT 1131/2025, 8.º TCC Trabajo, ponencia C. Referencia TFCA 30736/2025.
+  - Después: DT 1131/2025, 8.º TCC Trabajo, ponencia C: resuelto el 29/10/2026, ampara para efectos; en cumplimiento ante la Tercera Sala. Referencia TFCA 30736/2025.
+  - Fuente: Sentencia y ficha SISE, ya citadas en la v4 en «Estado procesal»
+- **L12** (927/17 · Última publicación en el Boletín TFCA; v4: K15)
+  - Antes: Sin publicaciones del 01/09 al 01/12/2026.
+  - Después: Sin publicaciones del 01/09 al 07/12/2026.
+  - Fuente: Boletín TFCA 7824 a 7827 (02 al 07/12/2026), leídos completos: sin publicaciones de los 14 asuntos
+- **M12** (927/17 · Volver / recordatorio; v4: L15)
+  - Antes: Revisar en SISE y en la Tercera Sala.
+  - Después: Tercera Sala: preguntar si ya se firmó el nuevo laudo. Vigilar el Boletín y SISE.
+  - Fuente: Reporte de Emi de la visita del 03/12/2026
+- **N12** (927/17 · Pendiente: qué pedir; v4: M15)
+  - Antes: En la Tercera Sala: si ya recibió la ejecutoria y en qué fecha; si ya hay proyecto del nuevo laudo y en qué mesa; si se acordó el escrito de apersonamiento en el expediente laboral. Vigilar que el nuevo laudo resuelva aguinaldo e indemnización del art. 117 de las CGT.
+  - Después: En la Tercera Sala: si ya se firmó el nuevo laudo; si el INDEP está apersonado en el expediente laboral y con qué domicilio (encargo del licenciado, 07/12). Vigilar que el nuevo laudo resuelva aguinaldo e indemnización del art. 117 de las CGT. Confirmar el folio: un documento dice 76955; el control, 76995.
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **P12** (927/17 · Fuentes; v4: N15)
+  - Antes: Sentencia DT 1131/2025 leída completa (49 págs.) y ficha SISE (02/12/2026); tabla de visitas 20 y 21/10; tabla del licenciado.
+  - Después: Sentencia DT 1131/2025 leída completa (49 págs.) y ficha SISE (02/12/2026); tabla de visitas 20 y 21/10; tabla del licenciado. Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026; Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **D13** (929/17 · Actor; v4: C17)
+  - Antes: Galán Gaspariano Pedro Félix
+  - Después: Galán Gaspariano Pedro Félix (la carátula del cuaderno 50286/26 y el Boletín 7822 escriben «Gasparino»)
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **E13** (929/17 · Demandado; v4: D17)
+  - Antes: Banrural, S.N.C. (en liquidación)
+  - Después: Banrural, S.N.C. (en liquidación), a través del SAE, hoy INDEP
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **G13** (929/17 · De qué trata; v4: E17)
+  - Antes: [EN BLANCO — falta conseguirlo]
+  - Después: Reinstalación por despido que el actor ubica el 28/12/2016, antigüedad desde el 27/10/1988, jubilación conforme a las Condiciones Generales de Trabajo del sistema Banrural y otras prestaciones (demanda de 24/02/2017).
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **H13** (929/17 · Estado procesal acreditado; v4: F17)
+  - Antes: Laudo de 09/02/2026 de la Quinta Sala (sentido: [EN BLANCO — falta conseguirlo]). Amparo directo DT 346/2026 del Primer TCC del Trabajo: presentado 25/03/2026, admitido 30/03/2026, turnado el 12/05/2026 a la ponencia de la Mgda. Susana Casado García; sin sentencia al 02/12/2026.
+  - Después: Laudo de 09/02/2026 de la Quinta Sala, por unanimidad: el actor no acreditó su acción y se absuelve de todas las prestaciones (resolutivos PRIMERO y SEGUNDO). Amparo directo del actor DT 346/2026 del Primer TCC del Trabajo: demanda presentada en la Sala el 09/03/2026 (SISE registra 25/03/2026), admitido el 30/03/2026 (oficio 2681/2026), turnado el 12/05/2026 a la ponencia de la Mgda. Susana Casado García; sin sentenc…
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **I13** (929/17 · Apersonado; v4: G17)
+  - Antes: Indicio de acuerdo en el cuaderno de amparo
+  - Después: Sí en la Sala (acuerdo de 26/11/2026) · por confirmar en el Colegiado
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **J13** (929/17 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder); v4: H17)
+  - Antes: El Boletín del 30/11/2026 publica en el cuaderno de amparo 50286/26 «apoderados titular demandado». Falta ver el acuerdo para confirmar que es nuestro escrito.
+  - Después: Escrito del Lic. Castorena de 13/10/2026, recibido el 14/10/2026 (promoción 111229). Acuerdo de 26/11/2026, notificado por estrados el 30/11/2026: reconoce su personalidad como apoderado del INDEP, tiene por autorizados a los profesionistas y ordena devolver las copias certificadas previo acuse. Es el asiento «apoderados titular demandado» del Boletín del 30/11/2026. Copia certificada del poder: no consta si ya se re…
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **K13** (929/17 · Amparo relacionado; v4: J17)
+  - Antes: DT 346/2026, 1.er TCC Trabajo (confirmado en SISE el 02/12/2026; el 3046/2026 no existe). Cuaderno TFCA 50286/26.
+  - Después: DT 346/2026, 1.er TCC Trabajo (confirmado en SISE el 02/12/2026 y con el oficio 2681/2026 del cuaderno; el 3046/2026 no existe). Cuaderno TFCA 50286/26. Quejoso: el actor.
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **N13** (929/17 · Pendiente: qué pedir; v4: M17)
+  - Antes: En la Quinta Sala, cuaderno 50286/26: el acuerdo publicado el 30/11/2026 («apoderados titular demandado») y el escrito que acuerda; copia o fotos del laudo de 09/02/2026 (resolutivos); demanda de amparo. Nota: el control INDEP lo ubica en la Tercera Sala; SISE, la tabla de visitas y el Boletín lo ubican en la Quinta.
+  - Después: En San Lázaro, en enero: fecha de sesión y si el INDEP está reconocido como tercero interesado. En la Quinta Sala: fecha en que se notificó al tercero la admisión del amparo. Nota: el control INDEP conserva «Tercera» como Sala de origen y desde su versión 30 (08/12/2026) anota que el expediente está en la Quinta Sala, como dicen el laudo, el cuaderno, SISE y el Boletín.
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; control INDEP v30 (entrega 68, 08/12/2026)
+- **P13** (929/17 · Fuentes; v4: N17)
+  - Antes: Tabla de visitas 20 y 21/10; Boletín TFCA.
+  - Después: Tabla de visitas 20 y 21/10; Boletín TFCA; SISE (02/12/2026). Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **D14** (1023/15 · Actor; v4: C19)
+  - Antes: Faustinos Ramírez Rogelio Alfonso (el Boletín también escribe «Alonso»)
+  - Después: Faustinos Ramírez Rogelio Alfonso (el Boletín también escribe «Alonso»; la carátula de Drive y el dictamen lo escriben «Alfonso Rogelio»: orden por confirmar contra la demanda)
+  - Fuente: Cruce con el Drive del trabajo (08/12/2026)
+- **H14** (1023/15 · Estado procesal acreditado; v4: F19)
+  - Antes: Laudo de 23/06/2026, Sexta Sala, unanimidad (59 págs.). SEGUNDO: absuelve a Banrural en liquidación, «a través de su liquidador o Fiduciario Sustituto», de la antigüedad de 28 años y 5 meses, de la nulidad del contrato de 01/07/2003, de la pensión jubilatoria nivelada y de las extralegales (incisos 1 a 9): la relación terminó el 25/06/2003 con finiquito de $1,403,977.08 y la nueva, de 01/07/2003 a 28/02/2014, no alca…
+  - Después: Laudo de 23/06/2026, Sexta Sala, unanimidad (59 págs.). SEGUNDO: absuelve a Banrural en liquidación, «a través de su liquidador o Fiduciario Sustituto», de la antigüedad de 28 años y 5 meses, de la nulidad del contrato de 01/07/2003, de la pensión jubilatoria nivelada y de las extralegales (incisos 1 a 9): la relación terminó el 25/06/2003 con finiquito de $1,403,977.08 y la nueva, de 01/07/2003 a 28/02/2014, no alca…
+  - Fuente: Informe del folio 74933 (despacho, creado el 04/12/2026); Control del licenciado (revisado el 07/12/2026); Emi, 07/12/2026
+- **I14** (1023/15 · Apersonado; v4: G19)
+  - Antes: Presentado; no acordado al 19/11
+  - Después: Sí en el Colegiado (reconocido el 02/12/2026) · por confirmar en la Sala
+  - Fuente: Informe del folio 74933 (despacho, creado el 04/12/2026)
+- **J14** (1023/15 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder); v4: H19)
+  - Antes: 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.
+  - Después: En el Colegiado (DT 1110/2026): el INDEP se apersonó el 01/12/2026; el Tribunal reconoció su personalidad y le dio acceso electrónico el 02/12/2026. En la Sala: escrito del 14/10/2026 sin acuerdo conocido. 20/10: «volver en 3 semanas para ver si se acordó». 19/11: pasar la 1.ª semana de diciembre para ver si ya fue acordado.
+  - Fuente: Informe del folio 74933 (despacho, creado el 04/12/2026)
+- **K14** (1023/15 · Amparo relacionado; v4: J19)
+  - Antes: Cuaderno TFCA 60982/2026 (carátula: se inició el 28/08/2026; tercero interesado «Nacional Financiera, S.N.C., fiduciaria del FOPESIBAN»; anotación «EXP 02 UT»). DT 1110/2026, 3.er TCC Trabajo. La demanda de amparo solo señala como tercero interesado a NAFIN-FOPESIBAN. La Sala notificó al «Banco Nacional de Crédito Rural» en Calle Alba 70 (aviso de 30/09, razón de 05/10, lista del 23/10/2026).
+  - Después: Cuaderno TFCA 60982/2026 (carátula: se inició el 28/08/2026; tercero interesado «Nacional Financiera, S.N.C., fiduciaria del FOPESIBAN»; anotación «EXP 02 UT»). DT 1110/2026, 3.er TCC Trabajo. La demanda de amparo solo señala como tercero interesado a NAFIN-FOPESIBAN. La Sala notificó al «Banco Nacional de Crédito Rural» en Calle Alba 70 (aviso de 30/09, razón de 05/10, lista del 23/10/2026). Otros, del expediente: A…
+  - Fuente: Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.; Reporte de Emi de la visita del 03/12/2026
+- **M14** (1023/15 · Volver / recordatorio; v4: L19)
+  - Antes: VENCE EL VIERNES 04/12/2026 (según el licenciado): alegatos o amparo adhesivo del INDEP ante el 3.er TCC, contando desde la lista de admisión de 11/11/2026. El INDEP debe apersonarse como tercero interesado (art. 5, fr. III, Ley de Amparo) acreditando que el SAE, hoy INDEP, actuó en el juicio como fiduciario del Fondo de Desincorporación de Entidades.
+  - Después: El plazo que el licenciado fijó para el viernes 04/12/2026 ya pasó: los alegatos y el amparo adhesivo del INDEP se presentaron (03/12 según el control del licenciado, acuse 13668424/2026; 04/12 en la Oficialía General y 05/12 en el Tribunal Colegiado, en línea, según Emi; fecha por confirmar con el acuse). Sigue el turno a ponencia: la carátula del Colegiado trae la nota «turnar 8/dic/26». El amparo directo propio de…
+  - Fuente: Control del licenciado (revisado el 07/12/2026); Emi, 07/12/2026; Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.
+- **N14** (1023/15 · Pendiente: qué pedir; v4: M19)
+  - Antes: Para el licenciado: (1) apersonamiento y alegatos o adhesivo del INDEP antes del 04/12; (2) decidir si conviene amparo propio contra la condena del resolutivo TERCERO, dado que la notificación a Banrural se dejó en una recepción sin firma. En la Sala: si ya se acordó el escrito de apersonamiento; si el expediente laboral está en el Colegiado. En el Colegiado: auto de admisión y a quién se notificó. Foto nueva de la p…
+  - Después: En el Colegiado o en SISE: el acuerdo que recae a los alegatos y al adhesivo, si reconoce al licenciado y si ya se turnó a ponencia. En la Sexta Sala: el acuerdo del escrito del 14/10. Foto nítida de la p. 36 del laudo. Encargo del licenciado (07/12): revisar las actas de 2023 y 2024 por un posible cambio de domicilio.
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **P14** (1023/15 · Fuentes; v4: N19)
+  - Antes: Cuaderno de amparo 60982/2026 completo: 101 fotos del 27/11 más 62 fotos nuevas del laudo del 02/12 (carpeta de Drive «1024/15 CUADERNILLO INDEP», que en realidad es del 1023/15), transcritas y leídas; PDF de 102 páginas. SISE DT 1110/2026. Boletín TFCA.
+  - Después: Cuaderno de amparo 60982/2026 completo: 101 fotos del 27/11 más 62 fotos nuevas del laudo del 02/12 (carpeta de Drive «1024/15 CUADERNILLO INDEP», que en realidad es del 1023/15), transcritas y leídas; PDF de 102 páginas. SISE DT 1110/2026. Boletín TFCA. Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.; Informe del folio 74933 (despacho, creado el 04/12/2026); Control del licenci…
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **I15** (1024/15 · Apersonado; v4: G21)
+  - Antes: Sin dato
+  - Después: Por confirmar · sin dato
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **N15** (1024/15 · Pendiente: qué pedir; v4: M21)
+  - Antes: Qué se sobreseyó el 18/11/2026 y a petición de quién; qué resolvió la revocación de poder del 07/10/2026; estado de la ejecución de la liquidación de 22/11/2023 (monto, requerimiento de pago). Emi informó que ya hay fotos del cuadernillo en Drive, pero no aparecen: las carpetas «256/17 TFCA» y «1033/15 TFCA» solo contienen esos dos expedientes.
+  - Después: Qué se sobreseyó el 18/11/2026 y a petición de quién; qué resolvió la revocación de poder del 07/10/2026; estado de la ejecución de la liquidación de 22/11/2023 (monto, requerimiento de pago). El licenciado pidió los acuerdos en la Sala (07/12). Del 1024/15 no hay fotos: la carpeta de Drive «1024/15 CUADERNILLO INDEP» contiene el cuaderno del 1023/15.
+  - Fuente: Control del licenciado (revisado el 07/12/2026); cruce con el Drive del trabajo (08/12/2026)
+- **P15** (1024/15 · Fuentes; v4: N21)
+  - Antes: Sentencia AI 203/2024 y ejecutoria QT 102/2024 (leídas completas el 30/11); SISE; Boletín TFCA; apuntes 19/11.
+  - Después: Sentencia AI 203/2024 y ejecutoria QT 102/2024 (leídas completas el 30/11); SISE; Boletín TFCA; apuntes 19/11. Control del licenciado (revisado el 07/12/2026).
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **D16** (1033/15 · Actor; v4: C23)
+  - Antes: Davidovich Hernández Alexis
+  - Después: Davidovich Hernández Alexis (la Sala escribe «Alexi»)
+  - Fuente: Fotos del expediente del 27/11/2026 (carátula), inventariadas el 07/12/2026
+- **I16** (1033/15 · Apersonado; v4: G23)
+  - Antes: ACORDADO
+  - Después: Sí (acuerdo de 13/11/2026, foja 724)
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **J16** (1033/15 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder); v4: H23)
+  - Antes: Acuerdo de 13/11/2026 (foja 724): se agrega el escrito del 14/10/2026 (promoción 111209); se reconoce la personalidad de Guillermo Castorena Álvarez como apoderado del demandado con la copia certificada del instrumento 49,205; se le tiene delegando poder en favor de los profesionistas del escrito (art. 134 LFTSE); se devuelven los autos al archivo. Notificado por estrados.
+  - Después: Acuerdo de 13/11/2026 (foja 724): se agrega el escrito del 14/10/2026 (promoción 111209); se reconoce la personalidad de Guillermo Castorena Álvarez como apoderado del demandado con la copia certificada del instrumento 49,205; se le tiene delegando poder en favor de los profesionistas del escrito (art. 134 LFTSE); se devuelven los autos al archivo. Notificado por estrados. Copia certificada del poder: la v4 la daba p…
+  - Fuente: Contradicción interna de la v4 («Estado» I23 contra «Bitácora» fila 40); no resuelta
+- **N16** (1033/15 · Pendiente: qué pedir; v4: M23)
+  - Antes: Fotografiar o pedir copia del laudo de 07/07/2021 (resolutivos: si absolvió o condenó) y del proveído de 21/09/2021 que mandó archivar; con eso se cierra el asunto en el SIJ.
+  - Después: Fotografiar o pedir copia del laudo de 07/07/2021 (resolutivos: si absolvió o condenó) y del proveído de 21/09/2021 que mandó archivar; con eso se cierra el asunto en el SIJ. El licenciado pidió el acuerdo «autorizan apoderados» (07/12). Confirmar que se recogió la copia certificada del poder.
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **P16** (1033/15 · Fuentes; v4: N23)
+  - Antes: 82 fotos de Emi del 27/11/2026 (12:16 a 12:25 h), todas revisadas; leídas a detalle las fojas clave. PDF único de 82 páginas en la carpeta de Drive «1033/15 TFCA»: https://drive.google.com/file/d/1JTZl5hm1MFbWAJoR4kieQhs8U-9ZlXhf/view · Boletín TFCA.
+  - Después: 82 fotos de Emi del 27/11/2026 (12:16 a 12:25 h), todas revisadas; leídas a detalle las fojas clave. PDF único de 82 páginas en la carpeta de Drive «1033/15 TFCA»: https://drive.google.com/file/d/1JTZl5hm1MFbWAJoR4kieQhs8U-9ZlXhf/view · Boletín TFCA. Fotos del expediente del 27/11/2026, reordenadas e inventariadas el 07/12/2026 (PDF nuevo de 82 págs. en la carpeta maestra); Control del licenciado (revisado el 07/12/2…
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **I17** (256/17 · Apersonado; v4: G24)
+  - Antes: ACORDADO
+  - Después: Sí (acuerdo de 23/10/2026, foja 1011)
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **J17** (256/17 · Apersonamiento: detalle, fecha y fuente (incluye copia certificada del poder); v4: H24)
+  - Antes: Acuerdo de 23/10/2026 (foja 1011): se agrega el escrito del 14/10/2026 (promoción 111224) de Guillermo Castorena Álvarez, apoderado del INDEP; se le reconoce la personalidad con la copia certificada del instrumento 49,205, así como a las demás personas insertas en el instrumento y en el escrito (art. 134 LFTSE); se tienen por autorizadas las personas para oír y recibir notificaciones; se ordena devolver la copia cert…
+  - Después: Acuerdo de 23/10/2026 (foja 1011): se agrega el escrito del 14/10/2026 (promoción 111224) de Guillermo Castorena Álvarez, apoderado del INDEP; se le reconoce la personalidad con la copia certificada del instrumento 49,205, así como a las demás personas insertas en el instrumento y en el escrito (art. 134 LFTSE); se tienen por autorizadas las personas para oír y recibir notificaciones; se ordena devolver la copia cert…
+  - Fuente: Contradicción interna de la v4 («Estado» I24 contra «Bitácora» fila 40); no resuelta
+- **N17** (256/17 · Pendiente: qué pedir; v4: M24)
+  - Antes: Nada en la Sala. Con el laudo absolutorio firme procede pedir la conclusión en el SIJ; confirmar la asignación del INDEP (no tiene turno). Dato resuelto en SISE (02/12/2026): el amparo del FOPESIBAN contra el laudo es el DT 17/2024 del 8.º TCC, desechado el 09/01/2024 y firme el 19/01/2024. Ojo: la Sala informó al Colegiado que Banrural «concluyó su existencia» y tiene a NAFIN-FOPESIBAN como tercero.
+  - Después: Nada en la Sala. Con el laudo absolutorio firme procede pedir la conclusión en el SIJ; confirmar la asignación del INDEP (no tiene turno). Dato resuelto en SISE (02/12/2026): el amparo del FOPESIBAN contra el laudo es el DT 17/2024 del 8.º TCC, desechado el 09/01/2024 y firme el 19/01/2024. Ojo: la Sala informó al Colegiado que Banrural «concluyó su existencia» y tiene a NAFIN-FOPESIBAN como tercero. El licenciado pi…
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **P17** (256/17 · Fuentes; v4: N24)
+  - Antes: 275 archivos de Emi del 27/11/2026 (11:45 a 12:13 h), todos revisados; leídas a detalle las fojas 1011, 977, los resolutivos del laudo y la carátula y el resolutivo de la ejecutoria. PDF único de 275 páginas en la carpeta de Drive «256/17 TFCA»: https://drive.google.com/file/d/1mYzh9-CNOA15gLd3tqwBofMX1UV11nyQ/view · Boletín TFCA.
+  - Después: 275 archivos de Emi del 27/11/2026 (11:45 a 12:13 h), todos revisados; leídas a detalle las fojas 1011, 977, los resolutivos del laudo y la carátula y el resolutivo de la ejecutoria. PDF único de 275 páginas en la carpeta de Drive «256/17 TFCA»: https://drive.google.com/file/d/1mYzh9-CNOA15gLd3tqwBofMX1UV11nyQ/view · Boletín TFCA. Fotos del expediente del 27/11/2026, reordenadas e inventariadas el 07/12/2026 (PDF nue…
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **I18** (2638/16 · Apersonado; v4: G25)
+  - Antes: Sin dato
+  - Después: Por confirmar · sin dato
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **L18** (2638/16 · Última publicación en el Boletín TFCA; v4: K25)
+  - Antes: Sin publicaciones del 01/09 al 01/12/2026.
+  - Después: Sin publicaciones del 01/09 al 07/12/2026.
+  - Fuente: Boletín TFCA 7824 a 7827 (02 al 07/12/2026), leídos completos: sin publicaciones de los 14 asuntos
+- **N18** (2638/16 · Pendiente: qué pedir; v4: M25)
+  - Antes: ¿Ya salió de digitalización? Última actuación; si se acordó el escrito.
+  - Después: ¿Ya salió de digitalización? Última actuación; si se acordó el escrito. Número del amparo terminado en 2021 y materia del juicio.
+  - Fuente: Reporte maestro del 08/12/2026 (guion de visita)
+### Bitácora de visitas
+
+- **G35** (01/12/2026 · Quedó pendiente / volver; v4: F40)
+  - Antes: Volver el jueves 03/12/2026 (evento en el calendario, 9:30).
+  - Después: Volver el jueves 03/12/2026 (evento en el calendario, 9:30). Nota del 08/12: la v4 fecha esta fila el 01/12 (martes), pero «mañana jueves» apunta a que la visita fue el miércoles 02/12; fecha por confirmar. No hay registro de si la copia se recogió el 03/12.
+  - Fuente: Contradicción interna de la v4 (diagnóstico, puntos 20 y 21)
+### Amparos
+
+- **G5** (1026/15 · Órgano; v4: E7)
+  - Antes: [EN BLANCO — Colegiado y número DT] (no aparece en SISE en los amparos directos 880 a 1259/2026 de los 17 Colegiados del Trabajo)
+  - Después: [EN BLANCO — Colegiado] El licenciado lo ubica en el 9.º TCC, sin confirmar.
+  - Fuente: Columna E de la v4 dividida en Órgano y Número; Control del licenciado (revisado el 07/12/2026)
+- **H5** (1026/15 · Número; v4: E7)
+  - Antes: [EN BLANCO — Colegiado y número DT] (no aparece en SISE en los amparos directos 880 a 1259/2026 de los 17 Colegiados del Trabajo)
+  - Después: [EN BLANCO — número DT]
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **J5** (1026/15 · Acto reclamado; v4: G7)
+  - Antes: Laudo (10/08/2026; el licenciado menciona además uno de 10/04/2026)
+  - Después: Laudo en cumplimiento de 10/08/2026 (carátula del cuaderno; notificado al actor el 18/08/2026 según su demanda). Un solo concepto de violación, sobre el salario base del cálculo.
+  - Fuente: Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026
+- **K5** (1026/15 · Estado; v4: H7)
+  - Antes: Probablemente todavía en la Sala (sin remitir al 02/12/2026).
+  - Después: Presentado en la Sala el 08/09/2026; la Sala lo tramitó el 29/09/2026 y ordenó correr traslado a FOPESIBAN. Probablemente todavía en la Sala: al 02/12/2026 no aparecía en SISE (amparos directos 880 a 1259/2026 de los 17 Colegiados del Trabajo).
+  - Fuente: Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026
+- **L5** (1026/15 · Fechas clave; v4: I7)
+  - Antes: 29/09/2026: acuerdo de la Sala (publicado el 30/09: «se admite demanda de amparo»). 05/11/2026: se notifica la demanda al tercero interesado FOPESIBAN.
+  - Después: 08/09/2026: demanda. 29/09/2026: acuerdo de la Sala (publicado el 30/09: «se admite demanda de amparo»). 05/11/2026: se notifica la demanda al tercero interesado FOPESIBAN.
+  - Fuente: Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026
+- **P5** (1026/15 · Fuente; v4: M7)
+  - Antes: Boletín TFCA 7782 y 7806; mensajes del licenciado 01/12
+  - Después: Boletín TFCA 7782 y 7806; mensajes del licenciado 01/12; Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **G6** (4903/14 · Órgano; v4: E9)
+  - Antes: Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 1151/2025, ponencia B
+  - Después: Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, ponencia B
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H6** (4903/14 · Número; v4: E9)
+  - Antes: Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 1151/2025, ponencia B
+  - Después: DT 1151/2025
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **I6** (4903/14 · Quejoso (quién lo promovió); v4: F9)
+  - Antes: El actor (quejoso)
+  - Después: La actora (quejosa)
+  - Fuente: Corrección: la actora es Julieta del Villar Pereyra (columna Actor de la misma fila)
+- **K6** (4903/14 · Estado; v4: H9)
+  - Antes: En ponencia B (Mgdo. Gustavo Sánchez Fierros) desde 25/11/2025; sin sentencia al 02/12/2026.
+  - Después: En ponencia B (Mgdo. Gustavo Sánchez Fierros) desde 25/11/2025; sin sentencia al 02/12/2026. El 03/12/2026 seguía en ponencia, sin listar; lo tiene el Lic. Enrique, secretario proyectista. Apersonamiento del INDEP presentado el 07/12/2026 según el control del licenciado (acuse por agregar).
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **M6** (4903/14 · Riesgo / plazo para el INDEP (dicho por la fuente); v4: J9)
+  - Antes: MEDIO. Escrito pendiente de firma del licenciado.
+  - Después: MEDIO (valoración de la v4, cuando el escrito estaba pendiente de firma). El apersonamiento se presentó el 07/12/2026 según el control del licenciado.
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **N6** (4903/14 · Siguiente paso; v4: K9)
+  - Antes: Estado en SISE; volver la 2.ª semana de diciembre.
+  - Después: San Lázaro, tercera semana de enero de 2027: ver si ya se listó y si se acordó el apersonamiento. Revisar en el portal las partes del amparo.
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **P6** (4903/14 · Fuente; v4: M9)
+  - Antes: Hoja «San Lázaro»
+  - Después: Hoja «San Lázaro»; SISE (02/12/2026); Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **G7** (927/17 · Órgano; v4: E8)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 1131/2025, ponencia C
+  - Después: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, ponencia C
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H7** (927/17 · Número; v4: E8)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 1131/2025, ponencia C
+  - Después: DT 1131/2025
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **K7** (927/17 · Estado; v4: H8)
+  - Antes: RESUELTO 29/10/2026: AMPARA Y PROTEGE para efectos (publicado 18/11/2026). La jubilación queda absuelta; nuevo laudo sobre reinstalación, salarios vencidos, vacaciones y prima.
+  - Después: RESUELTO 29/10/2026: AMPARA Y PROTEGE para efectos (publicado 18/11/2026). La jubilación queda absuelta; nuevo laudo sobre reinstalación, salarios vencidos, vacaciones y prima. El 03/12/2026 dijeron en la Sala que el nuevo laudo está en proyecto.
+  - Fuente: Reporte de Emi de la visita del 03/12/2026
+- **L7** (927/17 · Fechas clave; v4: I8)
+  - Antes: Turnado 25/11/2025; returno 09/09/2026; INDEP apersonado 27/10/2026; sesión 29/10/2026; engrose 17/11/2026; requerimiento de cumplimiento a la Sala 17/11/2026.
+  - Después: Turnado 25/11/2025; returno 09/09/2026; INDEP apersonado 27/10/2026; sesión 29/10/2026; engrose 17/11/2026; requerimiento de cumplimiento a la Sala 17/11/2026 (oficio C.565/2026), recibido por la Sala el 18/11/2026.
+  - Fuente: Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026
+- **N7** (927/17 · Siguiente paso; v4: K8)
+  - Antes: Tercera Sala: recepción de la ejecutoria y proyecto. Preparar defensa de fondo (retiro voluntario 2003, baja de 2014).
+  - Después: Tercera Sala: nuevo laudo en cumplimiento; preguntar si ya se firmó. El licenciado estima el informe de cumplimiento de la Sala hacia el 24/12/2026 o el 12/01/2027 (plazo de la autoridad; cómputo por verificar, no calculado aquí). Preparar defensa de fondo (retiro voluntario 2003, baja de 2014).
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **P7** (927/17 · Fuente; v4: M8)
+  - Antes: Sentencia leída completa y ficha SISE (02/12/2026)
+  - Después: Sentencia leída completa y ficha SISE (02/12/2026); Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026; Reporte de Emi de la visita del 03/12/2026
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **G8** (929/17 · Órgano; v4: E10)
+  - Antes: Primer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 346/2026, ponencia de la Mgda. Susana Casado García
+  - Después: Primer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, ponencia de la Mgda. Susana Casado García
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H8** (929/17 · Número; v4: E10)
+  - Antes: Primer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 346/2026, ponencia de la Mgda. Susana Casado García
+  - Después: DT 346/2026
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **I8** (929/17 · Quejoso (quién lo promovió); v4: F10)
+  - Antes: [EN BLANCO]
+  - Después: El actor
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **J8** (929/17 · Acto reclamado; v4: G10)
+  - Antes: Laudo de 09/02/2026 de la Quinta Sala
+  - Después: Laudo absolutorio de 09/02/2026 de la Quinta Sala
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **K8** (929/17 · Estado; v4: H10)
+  - Antes: Admitido 30/03/2026; en ponencia desde 12/05/2026; sin sentencia al 02/12/2026.
+  - Después: Admitido 30/03/2026; en ponencia desde 12/05/2026; sin sentencia al 02/12/2026. En la Sala, el INDEP está apersonado (acuerdo de 26/11/2026).
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **L8** (929/17 · Fechas clave; v4: I10)
+  - Antes: Turnado el 12/05/2026. 30/11/2026: en el cuaderno de la Quinta Sala se publica «apoderados titular demandado».
+  - Después: Demanda presentada en la Sala el 09/03/2026; admitido el 30/03/2026 (oficio 2681/2026); turnado el 12/05/2026. 26/11/2026: la Quinta Sala reconoce la personalidad del licenciado (estrados del 30/11; es el asiento «apoderados titular demandado» del Boletín 7822).
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+- **N8** (929/17 · Siguiente paso; v4: K10)
+  - Antes: Ver en la Quinta Sala el acuerdo del 30/11/2026 (cuaderno 50286/26) y el laudo.
+  - Después: San Lázaro, enero de 2027: fecha de sesión y si el INDEP está reconocido como tercero interesado. La Tabla Maestra del licenciado anota «se va a estudiar en enero» (texto truncado, sin fuente oficial). Quinta Sala: fecha en que se notificó al tercero la admisión.
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **P8** (929/17 · Fuente; v4: M10)
+  - Antes: Hoja «San Lázaro»; Boletín TFCA 7822
+  - Después: Hoja «San Lázaro»; Boletín TFCA 7822; Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **G9** (1023/15 · Órgano; v4: E6)
+  - Antes: Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 1110/2026
+  - Después: Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H9** (1023/15 · Número; v4: E6)
+  - Antes: Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 1110/2026
+  - Después: DT 1110/2026
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **K9** (1023/15 · Estado; v4: H6)
+  - Antes: Admitido el 10/11/2026 (lista de 11/11/2026). Sin turno a ponencia ni sentencia al 02/12/2026.
+  - Después: Admitido el 10/11/2026 (lista de 11/11/2026). El INDEP se apersonó el 01/12/2026 y el Colegiado reconoció su personalidad el 02/12/2026. Alegatos y amparo adhesivo del INDEP presentados (acuse 13668424/2026): el 03/12 según el control del licenciado; el 04/12 en la Oficialía General y el 05/12 en el Tribunal Colegiado, en línea, según Emi; fecha por confirmar con el acuse. Sin turno a ponencia al 02/12/2026; la carát…
+  - Fuente: Informe del folio 74933 (despacho, creado el 04/12/2026); Control del licenciado (revisado el 07/12/2026); Emi, 07/12/2026; Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.
+- **L9** (1023/15 · Fechas clave; v4: I6)
+  - Antes: 07/08/2026: el actor dice conocer el laudo (AI 1559/2026). 28/08/2026: presenta la demanda en la Sala. 17/09: la Sala la recibe. 30/09: cédula del laudo y aviso de amparo en Calle Alba 70. 02/10: cédula del laudo al actor. 05/10: razón actuarial y acuerdo. 14/10: informe justificado. 20/10: el Colegiado registra y requiere constancia de emplazamiento a NAFIN-FOPESIBAN. 23/10: lista. 04/11: la Sala contesta. 10/11: ad…
+  - Después: 07/08/2026: el actor dice conocer el laudo (AI 1559/2026). 28/08/2026: presenta la demanda en la Sala. 17/09: la Sala la recibe. 30/09: cédula del laudo y aviso de amparo en Calle Alba 70. 02/10: cédula del laudo al actor. 05/10: razón actuarial y acuerdo. 14/10: informe justificado. 20/10: el Colegiado registra y requiere constancia de emplazamiento a NAFIN-FOPESIBAN. 23/10: lista. 04/11: la Sala contesta. 10/11: ad…
+  - Fuente: Informe del folio 74933 (despacho, creado el 04/12/2026)
+- **M9** (1023/15 · Riesgo / plazo para el INDEP (dicho por la fuente); v4: J6)
+  - Antes: MUY ALTO. Según el licenciado vence el viernes 04/12/2026 el plazo de alegatos o amparo adhesivo (art. 181 LA). El INDEP no es parte reconocida: debe apersonarse. Por oportunidad, la demanda del actor parece en tiempo (último día) si se toma el 07/08/2026.
+  - Después: Valoración de la v4, anterior a los escritos: MUY ALTO. El plazo de alegatos o amparo adhesivo que el licenciado fijó para el viernes 04/12/2026 (art. 181 LA) ya pasó y ambos se presentaron (fecha por confirmar). El INDEP ya es parte reconocida. Por oportunidad, la demanda del actor parece en tiempo (último día) si se toma el 07/08/2026.
+  - Fuente: Informe del folio 74933 (despacho, creado el 04/12/2026); Control del licenciado (revisado el 07/12/2026)
+- **N9** (1023/15 · Siguiente paso; v4: K6)
+  - Antes: Apersonamiento del INDEP y alegatos o adhesivo antes del 04/12. Auto de admisión en el expediente electrónico del DT 1110/2026.
+  - Después: Turno a ponencia. Confirmar el acuerdo que recae a los alegatos y al adhesivo y si reconoce al licenciado.
+  - Fuente: Control del licenciado (revisado el 07/12/2026)
+- **P9** (1023/15 · Fuente; v4: M6)
+  - Antes: Cuaderno 60982/2026 transcrito completo (02/12); SISE; Boletín TFCA 7793 y 7798
+  - Después: Cuaderno 60982/2026 transcrito completo (02/12); SISE; Boletín TFCA 7793 y 7798; Informe del folio 74933 (despacho, creado el 04/12/2026); Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Diagnóstico de la v4 (reestructura, sin dato nuevo)
+- **G13** (4801/04 · Órgano; v4: E17)
+  - Antes: Juzgado Sexto de Distrito en Materia de Trabajo en la CDMX, 1721/2023-I (con 1731/2023-I concentrado)
+  - Después: Juzgado Sexto de Distrito en Materia de Trabajo en la CDMX
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H13** (4801/04 · Número; v4: E17)
+  - Antes: Juzgado Sexto de Distrito en Materia de Trabajo en la CDMX, 1721/2023-I (con 1731/2023-I concentrado)
+  - Después: AI 1721/2023-I (con 1731/2023-I concentrado)
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G14** (4801/04 · Órgano; v4: E26)
+  - Antes: Juzgado Sexto de Distrito en Materia de Trabajo en la CDMX, 693/2024-III y 701/2024-I
+  - Después: Juzgado Sexto de Distrito en Materia de Trabajo en la CDMX
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H14** (4801/04 · Número; v4: E26)
+  - Antes: Juzgado Sexto de Distrito en Materia de Trabajo en la CDMX, 693/2024-III y 701/2024-I
+  - Después: AI 693/2024-III y AI 701/2024-I
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G18** (1024/15 · Órgano; v4: E18)
+  - Antes: Juzgado Tercero de Distrito en Materia de Trabajo en la CDMX, 203/2024-III
+  - Después: Juzgado Tercero de Distrito en Materia de Trabajo en la CDMX
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H18** (1024/15 · Número; v4: E18)
+  - Antes: Juzgado Tercero de Distrito en Materia de Trabajo en la CDMX, 203/2024-III
+  - Después: AI 203/2024-III
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G19** (1024/15 · Órgano; v4: E19)
+  - Antes: Décimo Primer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, QT 102/2024
+  - Después: Décimo Primer Tribunal Colegiado en Materia de Trabajo del Primer Circuito
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H19** (1024/15 · Número; v4: E19)
+  - Antes: Décimo Primer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, QT 102/2024
+  - Después: QT 102/2024
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G20** (1024/15 · Órgano; v4: E20)
+  - Antes: Juzgado Tercero de Distrito en Materia de Trabajo en la CDMX, 3298/2023-VIII (Juez Gabriel Domínguez Barrios)
+  - Después: Juzgado Tercero de Distrito en Materia de Trabajo en la CDMX (Juez Gabriel Domínguez Barrios)
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H20** (1024/15 · Número; v4: E20)
+  - Antes: Juzgado Tercero de Distrito en Materia de Trabajo en la CDMX, 3298/2023-VIII (Juez Gabriel Domínguez Barrios)
+  - Después: AI 3298/2023-VIII
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G21** (1033/15 · Órgano; v4: E21)
+  - Antes: Juzgado Sexto de Distrito en Materia de Trabajo en la CDMX, 1431/2022-I
+  - Después: Juzgado Sexto de Distrito en Materia de Trabajo en la CDMX
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H21** (1033/15 · Número; v4: E21)
+  - Antes: Juzgado Sexto de Distrito en Materia de Trabajo en la CDMX, 1431/2022-I
+  - Después: AI 1431/2022-I
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G22** (256/17 · Órgano; v4: E14)
+  - Antes: Juzgado Séptimo de Distrito en Materia de Trabajo en la CDMX, 1042/2022
+  - Después: Juzgado Séptimo de Distrito en Materia de Trabajo en la CDMX
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H22** (256/17 · Número; v4: E14)
+  - Antes: Juzgado Séptimo de Distrito en Materia de Trabajo en la CDMX, 1042/2022
+  - Después: AI 1042/2022
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **L22** (256/17 · Fechas clave; v4: I14)
+  - Antes: Desechado 23/03/2022; queja fundada 09/06/2022; admitido 06/07/2022; sentencia 05/08/2022.
+  - Después: Desechado 23/03/2022; queja fundada 09/06/2022; admitido 06/07/2022; sentencia 05/08/2022. Según el relato del propio Fideicomiso en su demanda (fotos IMG_3702 a 3704; lectura de años por confirmar): desechamiento 23/03/2022, sobreseimiento 31/03/2023 y revisión resuelta «el 6 de diciembre». Pidió que se repusiera el procedimiento para ser llamado al juicio; se sobreseyó porque no fue demandado en el origen.
+  - Fuente: Fila 24 de «Amparos» de la v4 (mismo amparo, repetido): su texto se integra aquí
+- **P22** (256/17 · Fuente; v4: M14)
+  - Antes: Sentencia y ficha SISE leídas completas (02/12/2026)
+  - Después: Sentencia y ficha SISE leídas completas (02/12/2026); fotos IMG_3702 a 3704 del expediente
+  - Fuente: Fila 24 de «Amparos» de la v4
+- **G23** (256/17 · Órgano; v4: E15)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, QT 65/2022
+  - Después: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H23** (256/17 · Número; v4: E15)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, QT 65/2022
+  - Después: QT 65/2022
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G24** (256/17 · Órgano; v4: E16)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, RT 46/2023
+  - Después: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H24** (256/17 · Número; v4: E16)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, RT 46/2023
+  - Después: RT 46/2023
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G25** (256/17 · Órgano; v4: E22)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 1134/2023
+  - Después: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H25** (256/17 · Número; v4: E22)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 1134/2023
+  - Después: DT 1134/2023
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G26** (256/17 · Órgano; v4: E23)
+  - Antes: Juzgado Séptimo de Distrito en Materia de Trabajo en la CDMX, 165/2022
+  - Después: Juzgado Séptimo de Distrito en Materia de Trabajo en la CDMX
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H26** (256/17 · Número; v4: E23)
+  - Antes: Juzgado Séptimo de Distrito en Materia de Trabajo en la CDMX, 165/2022
+  - Después: AI 165/2022
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **G27** (256/17 · Órgano; v4: E25)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 17/2024
+  - Después: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+- **H27** (256/17 · Número; v4: E25)
+  - Antes: Octavo Tribunal Colegiado en Materia de Trabajo del Primer Circuito, DT 17/2024
+  - Después: DT 17/2024
+  - Fuente: Columna E de la v4 dividida en Órgano y Número
+### Boletín TFCA
+
+- **A2** (Cotejo de los boletines publicados del 01/09 al 07/12/2026 (núm. 7764 a 7827), leídos del PDF oficial y buscados por número de expediente, por cuaderno de amparo y por actor. Del 02 al 07/12/2026 no hubo publicaciones de los 14 asuntos. Sin publicaciones en todo el periodo: 4903/14, 1601/16, 4801/04, 4862/04, 927/17 y 2638/16. «Sin publicación» no significa sin actividad. El sitio advierte que la consulta en línea es informativa y no oficial. · Fecha del Boletín; v4: A2)
+  - Antes: Cotejo de los 60 boletines publicados del 01/09 al 01/12/2026 (núm. 7764 a 7823), leídos del PDF oficial y buscados por número de expediente, por cuaderno de amparo y por actor. Sin publicaciones en ese periodo: 4903/14, 1601/16, 4801/04, 4862/04, 927/17 y 2638/16. «Sin publicación» no significa sin actividad. El sitio advierte que la consulta en línea es informativa y no oficial.
+  - Después: Cotejo de los boletines publicados del 01/09 al 07/12/2026 (núm. 7764 a 7827), leídos del PDF oficial y buscados por número de expediente, por cuaderno de amparo y por actor. Del 02 al 07/12/2026 no hubo publicaciones de los 14 asuntos. Sin publicaciones en todo el periodo: 4903/14, 1601/16, 4801/04, 4862/04, 927/17 y 2638/16. «Sin publicación» no significa sin actividad. El sitio advierte que la consulta en línea es…
+  - Fuente: Boletín TFCA 7824 a 7827 (02 al 07/12/2026), leídos completos: sin publicaciones de los 14 asuntos
+- **G11** (10/11/2026 · Qué significa para nosotros; v4: G11)
+  - Antes: Es el acuerdo de 23/10/2026 que reconoce la personalidad del licenciado y ordena devolver la copia certificada (confirmado con las fotos). Ya recogida.
+  - Después: Es el acuerdo de 23/10/2026 que reconoce la personalidad del licenciado y ordena devolver la copia certificada (confirmado con las fotos). Por confirmar si la copia ya se recogió.
+  - Fuente: Contradicción interna de la v4 (diagnóstico, punto 20)
+- **G16** (30/11/2026 · Qué significa para nosotros; v4: G16)
+  - Antes: NUEVO. Acuerdo en el cuaderno de amparo sobre apoderados del demandado; probablemente nuestro escrito (por confirmar). Confirma que el asunto está en la Quinta Sala.
+  - Después: Es el acuerdo de 26/11/2026 del cuaderno de amparo 50286/26 que reconoce la personalidad del licenciado como apoderado del INDEP (confirmado con las fotos del 02/12). Confirma que el asunto está en la Quinta Sala.
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+### Cobertura del Boletín
+
+- **A2** (Lista de todos los boletines publicados en trifeca.mx/boletin_laboral del 01/09 al 07/12/2026. Numeración consecutiva 7764–7827, sin huecos. La huella sirve para comprobar que el PDF no cambió. · Fecha; v4: A2)
+  - Antes: Lista de todos los boletines publicados en trifeca.mx/boletin_laboral del 01/09 al 01/12/2026. Numeración consecutiva 7764–7823, sin huecos. La huella sirve para comprobar que el PDF no cambió.
+  - Después: Lista de todos los boletines publicados en trifeca.mx/boletin_laboral del 01/09 al 07/12/2026. Numeración consecutiva 7764–7827, sin huecos. La huella sirve para comprobar que el PDF no cambió.
+  - Fuente: Boletín TFCA 7824 a 7827 (02 al 07/12/2026), leídos completos: sin publicaciones de los 14 asuntos
+### Fuera de la tabla
+
+- **A2** (Del 1 de septiembre al 1 de diciembre de 2026 (60 boletines, 1,492 páginas, 25,884 asientos leídos por el programa). No consta que sean del despacho. La última columna es para que tú o el licenciado marquen cuáles se agregan a la vigilancia diaria. Esta hoja no se actualizó en la v5: su corte sigue siendo el 01/12/2026. · Expediente; v4: A2)
+  - Antes: Del 1 de septiembre al 1 de diciembre de 2026 (60 boletines, 1,492 páginas, 25,884 asientos leídos por el programa). No consta que sean del despacho. La última columna es para que tú o el licenciado marquen cuáles se agregan a la vigilancia diaria.
+  - Después: Del 1 de septiembre al 1 de diciembre de 2026 (60 boletines, 1,492 páginas, 25,884 asientos leídos por el programa). No consta que sean del despacho. La última columna es para que tú o el licenciado marquen cuáles se agregan a la vigilancia diaria. Esta hoja no se actualizó en la v5: su corte sigue siendo el 01/12/2026.
+  - Fuente: Aviso de corte (la hoja no se rehízo)
+
+## Celdas nuevas (361)
+
+### Hoy · pendientes
+
+- **Fila 5** (1.ª Sala · piso 3 · Sec. Gral. Auxiliar · 1026/15)
+  - A5 · Dónde (Sala · piso · área): 1.ª Sala · piso 3 · Sec. Gral. Auxiliar
+  - B5 · Expediente: 1026/15
+  - C5 · Actor: Rojas Sahagún
+  - D5 · Qué pedir o hacer: ¿El cuaderno de amparo 11020/2026 ya se remitió al Colegiado? ¿A cuál y con qué número? ¿Ya se acordó el apersonamiento sellado el 14/10? Pedir la constancia de notificación a FOPESIBAN y las fojas 1000 a 1018 y 1024 a 1046.
+  - E5 · Cuándo (dicho por la fuente): Antes del 15/12. El licenciado espera esta semana la notificación del acuerdo de personalidad.
+  - F5 · Fuente: Control del licenciado (revisado el 07/12/2026); fotos del 20/10 ordenadas el 07/12
+  - Fuente: Control del licenciado (revisado el 07/12/2026); fotos del 20/10 ordenadas el 07/12 · detalle en «Estado por expediente» y «Amparos»
+- **Fila 6** (1.ª Sala · piso 3 · Archivo de Concentración · 1601/16)
+  - A6 · Dónde (Sala · piso · área): 1.ª Sala · piso 3 · Archivo de Concentración
+  - B6 · Expediente: 1601/16
+  - C6 · Actor: Aguilar Monroy
+  - D6 · Qué pedir o hacer: Pedir copia de la última actuación para conocer la causa de conclusión.
+  - E6 · Cuándo (dicho por la fuente): Sin fecha.
+  - F6 · Fuente: Visita del 20/10; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Visita del 20/10; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 7** (2.ª Sala · piso 4 · 4801/04)
+  - A7 · Dónde (Sala · piso · área): 2.ª Sala · piso 4
+  - B7 · Expediente: 4801/04
+  - C7 · Actor: Morales Sarmiento y otros
+  - D7 · Qué pedir o hacer: Primera visita. ¿Hay liquidación posterior a junio de 2024, de cuánto y cuándo se notificó al INDEP? ¿Hay requerimiento de pago o ya se pagó? Confirmar que el apersonamiento del 07/12 quedó en el 4801/04 (en el SIJ el folio aparece como 6049/20).
+  - E7 · Cuándo (dicho por la fuente): Antes del 15/12.
+  - F7 · Fuente: SISE (02/12); Control del licenciado (revisado el 07/12/2026)
+  - Fuente: SISE (02/12); Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 8** (2.ª Sala · piso 4 · Unidad Técnica · 4862/04)
+  - A8 · Dónde (Sala · piso · área): 2.ª Sala · piso 4 · Unidad Técnica
+  - B8 · Expediente: 4862/04
+  - C8 · Actor: Pérez de las Heras Pratt
+  - D8 · Qué pedir o hacer: ¿Ya se acordó el apersonamiento? ¿Sigue en proyecto? ¿De qué trata el juicio?
+  - E8 · Cuándo (dicho por la fuente): 1.ª o 2.ª semana de diciembre, antes del 15/12 (dicho en la Sala el 19/11).
+  - F8 · Fuente: Visitas del 20/10 y 19/11
+  - Fuente: Visitas del 20/10 y 19/11 · detalle en «Estado por expediente» y «Amparos»
+- **Fila 9** (2.ª Sala · piso 4 · Archivo de Sala · 1156/14)
+  - A9 · Dónde (Sala · piso · área): 2.ª Sala · piso 4 · Archivo de Sala
+  - B9 · Expediente: 1156/14
+  - C9 · Actor: Carrillo Ortiz
+  - D9 · Qué pedir o hacer: Leer el acuerdo de 26/10/2026 («ténganse por hechas las manifestaciones»): quién las hizo y qué determinó. Pedir la fecha de la última promoción de parte.
+  - E9 · Cuándo (dicho por la fuente): Antes del 15/12.
+  - F9 · Fuente: Boletín 7802; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Boletín 7802; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 10** (3.ª Sala · piso 5 · Archivo de Sala · 1028/15)
+  - A10 · Dónde (Sala · piso · área): 3.ª Sala · piso 5 · Archivo de Sala
+  - B10 · Expediente: 1028/15
+  - C10 · Actor: Lira García
+  - D10 · Qué pedir o hacer: Pedir el acta de la audiencia del 19/11/2026: si se presentó la testigo y cuál es la nueva fecha. ¿Ya se acordó el apersonamiento?
+  - E10 · Cuándo (dicho por la fuente): La «semana y media» dicha el 19/11 ya pasó.
+  - F10 · Fuente: Visita del 19/11; Boletín 7814 y 7816; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Visita del 19/11; Boletín 7814 y 7816; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 11** (3.ª Sala · piso 5 · Sec. Gral. Auxiliar · 927/17)
+  - A11 · Dónde (Sala · piso · área): 3.ª Sala · piso 5 · Sec. Gral. Auxiliar
+  - B11 · Expediente: 927/17
+  - C11 · Actor: Rosales Parra
+  - D11 · Qué pedir o hacer: ¿Ya se firmó el nuevo laudo? ¿Está apersonado el INDEP en el expediente laboral y con qué domicilio?
+  - E11 · Cuándo (dicho por la fuente): El 03/12 dijeron que está en proyecto.
+  - F11 · Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 12** (5.ª Sala · piso 7 · Sec. Gral. Auxiliar · 929/17)
+  - A12 · Dónde (Sala · piso · área): 5.ª Sala · piso 7 · Sec. Gral. Auxiliar
+  - B12 · Expediente: 929/17
+  - C12 · Actor: Galán Gaspariano
+  - D12 · Qué pedir o hacer: Pedir la fecha en que se notificó al tercero interesado la admisión del amparo (DT 346/2026). Preguntar si ya se puede recoger la copia certificada del poder (acuerdo de 26/11/2026).
+  - E12 · Cuándo (dicho por la fuente): Sin fecha.
+  - F12 · Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026 · detalle en «Estado por expediente» y «Amparos»
+- **Fila 13** (6.ª Sala · piso 8 · Mesa 6 de amparos · 1023/15)
+  - A13 · Dónde (Sala · piso · área): 6.ª Sala · piso 8 · Mesa 6 de amparos
+  - B13 · Expediente: 1023/15
+  - C13 · Actor: Faustinos Ramírez
+  - D13 · Qué pedir o hacer: Pedir el acuerdo sobre el escrito del 14/10/2026. Foto nítida de la página 36 del laudo.
+  - E13 · Cuándo (dicho por la fuente): La 1.ª semana de diciembre dicha el 19/11 ya pasó.
+  - F13 · Fuente: Visita del 19/11; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Visita del 19/11; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 14** (7.ª Sala · piso 9 · Unidad Técnica · 1024/15)
+  - A14 · Dónde (Sala · piso · área): 7.ª Sala · piso 9 · Unidad Técnica
+  - B14 · Expediente: 1024/15
+  - C14 · Actor: Martínez Coria
+  - D14 · Qué pedir o hacer: Leer el acuerdo «sobresee» del 18/11/2026 y la «revocación de poder» del 07/10/2026: quién, qué y en qué juicio. Preguntar el estado del pago de la liquidación.
+  - E14 · Cuándo (dicho por la fuente): Sin fecha.
+  - F14 · Fuente: Boletín 7801 y 7815; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Boletín 7801 y 7815; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 15** (8.ª Sala · piso 10 · Archivo de Sala · 1033/15)
+  - A15 · Dónde (Sala · piso · área): 8.ª Sala · piso 10 · Archivo de Sala
+  - B15 · Expediente: 1033/15
+  - C15 · Actor: Davidovich Hernández
+  - D15 · Qué pedir o hacer: Fotografiar los resolutivos del laudo de 07/07/2021 (no están en las fotos). Pedir el acuerdo publicado el 23/11. Confirmar que se recogió la copia certificada del poder.
+  - E15 · Cuándo (dicho por la fuente): Sin fecha; asunto concluido.
+  - F15 · Fuente: Fotos del 27/11; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Fotos del 27/11; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 16** (8.ª Sala · piso 10 · Archivo de Sala · 256/17)
+  - A16 · Dónde (Sala · piso · área): 8.ª Sala · piso 10 · Archivo de Sala
+  - B16 · Expediente: 256/17
+  - C16 · Actor: Cuéllar Muruato
+  - D16 · Qué pedir o hacer: Pedir el acuerdo publicado el 10/11. Confirmar que se recogió la copia certificada del poder.
+  - E16 · Cuándo (dicho por la fuente): Sin fecha; asunto concluido.
+  - F16 · Fuente: Fotos del 27/11; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Fotos del 27/11; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 17** (8.ª Sala · piso 10 · Mesa 8 de amparos · 2638/16)
+  - A17 · Dónde (Sala · piso · área): 8.ª Sala · piso 10 · Mesa 8 de amparos
+  - B17 · Expediente: 2638/16
+  - C17 · Actor: Ahedo Parreti
+  - D17 · Qué pedir o hacer: ¿Ya salió de digitalización? Última actuación. Número del amparo terminado en 2021 y materia del juicio.
+  - E17 · Cuándo (dicho por la fuente): Antes de la 2.ª semana de diciembre (dicho el 19/11).
+  - F17 · Fuente: Visita del 19/11
+  - Fuente: Visita del 19/11 · detalle en «Estado por expediente» y «Amparos»
+- **Fila 18** (San Lázaro · 3.er TCC Trabajo · ponencia B · 4903/14)
+  - A18 · Dónde (Sala · piso · área): San Lázaro · 3.er TCC Trabajo · ponencia B
+  - B18 · Expediente: 4903/14
+  - C18 · Actor: Del Villar Pereyra
+  - D18 · Qué pedir o hacer: DT 1151/2025. Con el Lic. Enrique, secretario proyectista: si ya se listó y si se acordó el apersonamiento presentado el 07/12.
+  - E18 · Cuándo (dicho por la fuente): Tercera semana de enero de 2027 (dicho el 03/12).
+  - F18 · Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 19** (San Lázaro · 3.er TCC Trabajo · 1023/15)
+  - A19 · Dónde (Sala · piso · área): San Lázaro · 3.er TCC Trabajo
+  - B19 · Expediente: 1023/15
+  - C19 · Actor: Faustinos Ramírez
+  - D19 · Qué pedir o hacer: DT 1110/2026. Acuerdo que recae a los alegatos y al amparo adhesivo, si reconoce al licenciado y si ya se turnó a ponencia.
+  - E19 · Cuándo (dicho por la fuente): La carátula trae la nota «turnar 8/dic/26».
+  - F19 · Fuente: Fotos del 03/12; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Fotos del 03/12; Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+- **Fila 20** (San Lázaro · 1.er TCC Trabajo · 929/17)
+  - A20 · Dónde (Sala · piso · área): San Lázaro · 1.er TCC Trabajo
+  - B20 · Expediente: 929/17
+  - C20 · Actor: Galán Gaspariano
+  - D20 · Qué pedir o hacer: DT 346/2026. Fecha de sesión y si el INDEP está reconocido como tercero interesado.
+  - E20 · Cuándo (dicho por la fuente): Enero de 2027 (regreso indicado el 21/10).
+  - F20 · Fuente: Visita del 21/10; Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+  - Fuente: Visita del 21/10; Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026 · detalle en «Estado por expediente» y «Amparos»
+- **Fila 21** (San Lázaro · Correspondencia Común o SISE · 1026/15)
+  - A21 · Dónde (Sala · piso · área): San Lázaro · Correspondencia Común o SISE
+  - B21 · Expediente: 1026/15
+  - C21 · Actor: Rojas Sahagún
+  - D21 · Qué pedir o hacer: Ubicar el amparo directo del cuaderno 11020/2026: Colegiado y número DT.
+  - E21 · Cuándo (dicho por la fuente): En cuanto se pueda.
+  - F21 · Fuente: SISE (02/12); Control del licenciado (revisado el 07/12/2026)
+  - Fuente: SISE (02/12); Control del licenciado (revisado el 07/12/2026) · detalle en «Estado por expediente» y «Amparos»
+### Estado por expediente
+
+- **Fila 5** (1026/15)
+  - B5 · Sala y piso: 1.ª Sala · piso 3
+  - F5 · Dónde está y con quién: Primera Sala, Secretaría General Auxiliar. El cuaderno de amparo 11020/2026 probablemente sigue en la Sala (al 02/12/2026 no aparecía en SISE); por confirmar.
+  - O5 · Expediente digital (Drive): Carpeta en Drive: carátula y PDF ordenado (157 págs., en 3 partes; fotos del 20/10/2026).
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Diagnóstico de la v4 (reestructura, sin dato nuevo) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 6** (4903/14)
+  - B6 · Sala y piso: 1.ª Sala · piso 3
+  - F6 · Dónde está y con quién: Expediente en el Tercer Tribunal Colegiado en Materia de Trabajo (San Lázaro), DT 1151/2025, ponencia B. Lo tiene el Lic. Enrique, secretario proyectista (dicho el 03/12/2026). En la Sala: Secretaría General Auxiliar.
+  - O6 · Expediente digital (Drive): Carpeta en Drive: solo carátula. Sin fotos del expediente.
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 7** (1601/16)
+  - B7 · Sala y piso: 1.ª Sala · piso 3
+  - F7 · Dónde está y con quién: Archivo de Concentración (dicho en la Primera Sala el 20/10/2026). El licenciado lo confirma en archivo (07/12).
+  - O7 · Expediente digital (Drive): Carpeta en Drive: solo carátula. Sin fotos del expediente.
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Control del licenciado (revisado el 07/12/2026) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 8** (4801/04)
+  - B8 · Sala y piso: 2.ª Sala · piso 4
+  - F8 · Dónde está y con quién: Segunda Sala. Nunca se ha visitado; área y mesa: no constan.
+  - O8 · Expediente digital (Drive): Carpeta en Drive: solo carátula. Sin fotos del expediente.
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Diagnóstico de la v4 (reestructura, sin dato nuevo) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 9** (4862/04)
+  - B9 · Sala y piso: 2.ª Sala · piso 4
+  - F9 · Dónde está y con quién: Segunda Sala, Unidad Técnica; «está en proyecto» (20/10/2026).
+  - O9 · Expediente digital (Drive): Carpeta en Drive: solo carátula. Sin fotos del expediente.
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Diagnóstico de la v4 (reestructura, sin dato nuevo) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 10** (1156/14)
+  - B10 · Sala y piso: 2.ª Sala · piso 4
+  - F10 · Dónde está y con quién: Segunda Sala, Archivo de Sala (expediente fotografiado ahí el 20/10/2026).
+  - O10 · Expediente digital (Drive): Carpeta en Drive: carátula y PDF ordenado (78 págs.; fotos del 20/10/2026).
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Diagnóstico de la v4 (reestructura, sin dato nuevo) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 11** (1028/15)
+  - B11 · Sala y piso: 3.ª Sala · piso 5
+  - F11 · Dónde está y con quién: Tercera Sala, Archivo de Sala (20/10/2026). Audiencias en la mesa de la Lic. Alejandra Ortiz Castro (Boletín 7814).
+  - O11 · Expediente digital (Drive): Carpeta en Drive: solo carátula. Sin fotos del expediente.
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Diagnóstico de la v4 (reestructura, sin dato nuevo) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 12** (927/17)
+  - B12 · Sala y piso: 3.ª Sala · piso 5
+  - F12 · Dónde está y con quién: Tercera Sala (Secretaría General Auxiliar). La Sala recibió el 18/11/2026 la ejecutoria y el expediente en dos cuadernos (oficio C.565/2026). El nuevo laudo está «en proyecto» (dicho en la Sala el 03/12/2026).
+  - O12 · Expediente digital (Drive): Carpeta en Drive: carátula y PDF de la sentencia del DT 1131/2025, la constancia SISE y el oficio C.565/2026 (47 págs.; fotos del 03/12/2026). Faltan demanda, contestación y laudo de 20/05/2025.
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026; Reporte de Emi de la visita del 03/12/2026 / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 13** (929/17)
+  - B13 · Sala y piso: 5.ª Sala · piso 7
+  - F13 · Dónde está y con quién: Quinta Sala, Secretaría General Auxiliar: ahí está el cuaderno de amparo 50286/26 (fotografiado el 02/12/2026). El expediente está en el Primer Tribunal Colegiado en Materia de Trabajo (DT 346/2026): la Sala reservó acordar otros escritos hasta que el Colegiado lo devuelva (acuerdo de 20/04/2026).
+  - O13 · Expediente digital (Drive): Carpeta en Drive: carátula y PDF del cuaderno de amparo 50286/26 (111 págs.; fotos del 02/12/2026).
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026 / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 14** (1023/15)
+  - B14 · Sala y piso: 6.ª Sala · piso 8
+  - F14 · Dónde está y con quién: Expediente laboral en el Tercer Tribunal Colegiado en Materia de Trabajo (DT 1110/2026); ahí lo fotografió Emi el 03/12/2026. El cuaderno de amparo 60982/26 está en la Sexta Sala, Mesa 6 de amparos.
+  - O14 · Expediente digital (Drive): Carpeta en Drive: carátula y PDF del expediente laboral consultado en el DT 1110/2026 (203 págs., en 3 partes; fotos del 03/12/2026). El cuaderno 60982/26 (102 págs.) está en la carpeta de Emi «1024/15 CUADERNILLO INDEP».
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs. / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 15** (1024/15)
+  - B15 · Sala y piso: 7.ª Sala · piso 9
+  - F15 · Dónde está y con quién: Séptima Sala, Unidad Técnica.
+  - O15 · Expediente digital (Drive): Carpeta en Drive: solo carátula. Sin fotos del expediente.
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Diagnóstico de la v4 (reestructura, sin dato nuevo) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 16** (1033/15)
+  - B16 · Sala y piso: 8.ª Sala · piso 10
+  - F16 · Dónde está y con quién: Octava Sala, Archivo de Sala. Asunto concluido.
+  - O16 · Expediente digital (Drive): Carpeta en Drive: carátula y PDF ordenado (82 págs.; fotos del 27/11/2026). Falta el laudo de 07/07/2021.
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Diagnóstico de la v4 (reestructura, sin dato nuevo) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 17** (256/17)
+  - B17 · Sala y piso: 8.ª Sala · piso 10
+  - F17 · Dónde está y con quién: Octava Sala, Archivo de Sala. Asunto concluido.
+  - O17 · Expediente digital (Drive): Carpeta en Drive: carátula y PDF ordenado (275 págs., fojas 784 a 1011; fotos del 27/11/2026).
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Diagnóstico de la v4 (reestructura, sin dato nuevo) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+- **Fila 18** (2638/16)
+  - B18 · Sala y piso: 8.ª Sala · piso 10
+  - F18 · Dónde está y con quién: Octava Sala, Mesa 8 de amparos (referencia de 10/10/2022). En digitalización (dicho el 19/11/2026).
+  - O18 · Expediente digital (Drive): Carpeta en Drive: solo carátula. Sin fotos del expediente.
+  - Fuente: Banda de la hoja «Estado» de la v4 (fila de sección), convertida en columna / Diagnóstico de la v4 (reestructura, sin dato nuevo) / Auditoría de la carpeta maestra de Drive «INDEP · Expedientes Castorena» (08/12/2026)
+### Bitácora de visitas
+
+- **Fila 5** (20/10/2026 · 4903/14)
+  - B5 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 6** (20/10/2026 · 1026/15)
+  - B6 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 7** (20/10/2026 · 1601/16)
+  - B7 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 8** (20/10/2026 · 1156/14)
+  - B8 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 9** (20/10/2026 · 4862/04)
+  - B9 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 10** (20/10/2026 · 1028/15)
+  - B10 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 11** (20/10/2026 · 927/17)
+  - B11 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 12** (20/10/2026 · 929/17)
+  - B12 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 13** (20/10/2026 · 1023/15)
+  - B13 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 14** (20/10/2026 · 1024/15)
+  - B14 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 15** (20/10/2026 · 1033/15 · 2638/16 · 256/17)
+  - B15 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 16** (21/10/2026 · 929/17 (Galán))
+  - B16 · Sede: San Lázaro
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 17** (21/10/2026 · 4903/14 (Del Villar))
+  - B17 · Sede: San Lázaro
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 18** (21/10/2026 · 927/17 (Rosales Parra))
+  - B18 · Sede: San Lázaro
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 19** (19/11/2026 · 4862/04)
+  - B19 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 20** (19/11/2026 · 1028/15)
+  - B20 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 21** (19/11/2026 · 1023/15)
+  - B21 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 22** (19/11/2026 · 1024/15)
+  - B22 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 23** (19/11/2026 · 1033/15)
+  - B23 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 24** (19/11/2026 · 2638/16)
+  - B24 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 25** (19/11/2026 · 256/17)
+  - B25 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 26** (27/11/2026 · 1024/15)
+  - B26 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 27** (27/11/2026 · 256/17)
+  - B27 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 28** (27/11/2026 · 1033/15)
+  - B28 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 29** (27/11/2026 · 1023/15)
+  - B29 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 30** (27/11/2026 · 1028/15 · 927/17 · 1026/15 · 4903/14)
+  - B30 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 31** (27/11/2026 · 256/17 · 1033/15)
+  - B31 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 32** (01/12/2026 · 256/17 · 1033/15)
+  - B32 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 33** (01/12/2026 · 1024/15)
+  - B33 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 34** (01/12/2026 · 1026/15 · 4903/14 · 4801/04 · 4862/04 · 1156/14 · 1028/15 · 927/17)
+  - B34 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 35** (01/12/2026 · 256/17 · 1033/15)
+  - B35 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 36** (02/12/2026 · 1023/15 · 927/17 · 929/17 · 4903/14)
+  - B36 · Sede: SISE (en línea)
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 37** (02/12/2026 · 1023/15 · 927/17 · 929/17 · 4903/14 · 256/17 · 1024/15 · 1033/15 · 4801/04 · 1026/15)
+  - B37 · Sede: SISE (en línea)
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 38** (02/12/2026 · 1023/15)
+  - B38 · Sede: TFCA
+  - Fuente: Banda de fecha de la v4, convertida en columna
+- **Fila 39** (02/12/2026 · 929/17)
+  - A39 · Fecha: 02/12/2026
+  - B39 · Sede: TFCA
+  - C39 · Lugar: Quinta Sala · Sec. Gral. Auxiliar
+  - D39 · Expediente: 929/17
+  - E39 · Qué se hizo o qué dijeron (literal cuando hay apunte): Emi fotografió completo el cuaderno de amparo 50286/26: 112 fotos entre las 12:40 y las 12:53 h (demanda de amparo, laudo de 09/02/2026, cédulas, informe justificado, oficio 2681/2026 del Colegiado, escrito de apersonamiento y acuerdo de 26/11/2026). Lo dicho en ventanilla: [EN BLANCO — Emi: anota q…
+  - F39 · Resultado: Confirmados la Quinta Sala, el DT 346/2026, el laudo absolutorio y el apersonamiento del INDEP (acuerdo de 26/11/2026).
+  - G39 · Quedó pendiente / volver: Fecha en que se notificó al tercero la admisión del amparo.
+  - H39 · Fuente del registro: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; PDF de 111 págs.
+  - Fuente: Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; PDF de 111 págs.
+- **Fila 40** (03/12/2026 · 1023/15)
+  - A40 · Fecha: 03/12/2026
+  - B40 · Sede: San Lázaro
+  - C40 · Lugar: 3.er TCC Trabajo, 1.er Circuito
+  - D40 · Expediente: 1023/15
+  - E40 · Qué se hizo o qué dijeron (literal cuando hay apunte): Emi consultó y fotografió el expediente laboral 1023/15 dentro del DT 1110/2026: 89 fotos entre las 12:07 y las 12:29 h (demanda inicial, actas de 2017, escrito de 23/10/2019 que señala Calle Alba 70, cédula 469 de 18/03/2021, AI 1559/2026 y constancia del amparo directo). La carátula trae la nota «…
+  - F40 · Resultado: Expediente fotografiado; PDF de 203 págs. con lo recibido después.
+  - G40 · Quedó pendiente / volver: Turno a ponencia; acuerdo de los alegatos y del adhesivo.
+  - H40 · Fuente del registro: Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.
+  - Fuente: Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.
+- **Fila 41** (03/12/2026 · 4903/14)
+  - A41 · Fecha: 03/12/2026
+  - B41 · Sede: San Lázaro
+  - C41 · Lugar: 3.er TCC Trabajo, 1.er Circuito
+  - D41 · Expediente: 4903/14
+  - E41 · Qué se hizo o qué dijeron (literal cuando hay apunte): DT 1151/2025: sigue en la ponencia B; lo tiene el Lic. Enrique, secretario proyectista. Indicaron volver la tercera semana de enero.
+  - F41 · Resultado: Sin listar.
+  - G41 · Quedó pendiente / volver: Tercera semana de enero de 2027.
+  - H41 · Fuente del registro: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+- **Fila 42** (03/12/2026 · 927/17)
+  - A42 · Fecha: 03/12/2026
+  - B42 · Sede: San Lázaro
+  - C42 · Lugar: 8.º TCC Trabajo, 1.er Circuito (lugar de las fotos por confirmar)
+  - D42 · Expediente: 927/17
+  - E42 · Qué se hizo o qué dijeron (literal cuando hay apunte): Fotos de la sentencia del DT 1131/2025 (fojas 50 a 72), de la constancia de captura en el SISE (foja 74) y del oficio C.565/2026 a la Tercera Sala: 47 fotos entre las 13:22 y las 13:26 h. Lo dicho en ventanilla: [EN BLANCO — Emi: anota qué te dijeron]
+  - F42 · Resultado: Sentencia completa con firmas; oficio de requerimiento de cumplimiento, recibido por la Sala el 18/11/2026.
+  - G42 · Quedó pendiente / volver: —
+  - H42 · Fuente del registro: Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026
+  - Fuente: Fotos del 03/12/2026 (47): sentencia del DT 1131/2025, constancia SISE y oficio C.565/2026
+- **Fila 43** (03/12/2026 · 927/17)
+  - A43 · Fecha: 03/12/2026
+  - B43 · Sede: TFCA
+  - C43 · Lugar: Tercera Sala
+  - D43 · Expediente: 927/17
+  - E43 · Qué se hizo o qué dijeron (literal cuando hay apunte): Dijeron que el nuevo laudo, en cumplimiento del DT 1131/2025, está en proyecto.
+  - F43 · Resultado: Cumplimiento en proyecto.
+  - G43 · Quedó pendiente / volver: Preguntar si ya se firmó el nuevo laudo.
+  - H43 · Fuente del registro: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+### Amparos
+
+- **Fila 5** (1026/15)
+  - B5 · Situación: Vivo
+  - C5 · Sala: 1.ª Sala · piso 3
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 6** (4903/14)
+  - B6 · Situación: Vivo
+  - C6 · Sala: 1.ª Sala · piso 3
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 7** (927/17)
+  - B7 · Situación: Vivo
+  - C7 · Sala: 3.ª Sala · piso 5
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 8** (929/17)
+  - B8 · Situación: Vivo
+  - C8 · Sala: 5.ª Sala · piso 7
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 9** (1023/15)
+  - B9 · Situación: Vivo
+  - C9 · Sala: 6.ª Sala · piso 8
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 10** (1023/15)
+  - A10 · Expediente TFCA: 1023/15
+  - B10 · Situación: Por presentar
+  - C10 · Sala: 6.ª Sala · piso 8
+  - D10 · Actor: Faustinos Ramírez Rogelio Alfonso
+  - E10 · Tipo: Amparo directo (propio del INDEP)
+  - F10 · Cuaderno en la Sala: —
+  - G10 · Órgano: Se presentaría por conducto de la Sexta Sala
+  - H10 · Número: Sin número (no presentado)
+  - I10 · Quejoso (quién lo promovió): El INDEP
+  - J10 · Acto reclamado: Condena subsidiaria del laudo de 23/06/2026 (resolutivo TERCERO)
+  - K10 · Estado: Borrador listo. No consta presentado.
+  - L10 · Fechas clave: Fechas que da la fuente, no calculadas aquí: el informe al INDEP pide que el Instituto decida antes del 09/12 y propone presentar antes del 11/12; el licenciado fija su meta el 17/12 y estima el vencimiento el 22/12/2026, con el calendario del TFCA por verificar.
+  - M10 · Riesgo / plazo para el INDEP (dicho por la fuente): El informe señala como riesgo principal la extemporaneidad: el laudo se notificó a Banrural el 30/09/2026 en Calle Alba 70.
+  - N10 · Siguiente paso: Decisión del INDEP y del licenciado; presentación por la Sexta Sala.
+  - O10 · Dónde se revisa: Sexta Sala
+  - P10 · Fuente: Control del licenciado (revisado el 07/12/2026); Informe del folio 74933 (despacho, creado el 04/12/2026)
+  - Fuente: Control del licenciado (revisado el 07/12/2026); Informe del folio 74933 (despacho, creado el 04/12/2026)
+- **Fila 11** (1024/15)
+  - B11 · Situación: Sin identificar
+  - C11 · Sala: 7.ª Sala · piso 9
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 12** (1026/15)
+  - A12 · Expediente TFCA: 1026/15
+  - B12 · Situación: Concluido
+  - C12 · Sala: 1.ª Sala · piso 3
+  - D12 · Actor: Rojas Sahagún Roberto
+  - E12 · Tipo: Amparo directo
+  - F12 · Cuaderno en la Sala: 10260/2025
+  - G12 · Órgano: Noveno Tribunal Colegiado en Materia de Trabajo del Primer Circuito
+  - H12 · Número: DT 473/2025
+  - I12 · Quejoso (quién lo promovió): El actor
+  - J12 · Acto reclamado: Laudo absolutorio de 25/11/2024
+  - K12 · Estado: Concedido para reconocer la antigüedad del 16/09/1985 al 30/06/2003 y condenar a los proporcionales de enero y febrero de 2014. El laudo de 10/04/2026 se declaró incumplido; el de 10/08/2026 se tuvo por cumplido el 04/09/2026. Archivo el 30/10/2026.
+  - L12 · Fechas clave: Demanda 24/02/2025; sesión 14/01/2026; engrose 22/01/2026.
+  - M12 · Riesgo / plazo para el INDEP (dicho por la fuente): Ninguno. De su cumplimiento nace el amparo del cuaderno 11020/2026.
+  - N12 · Siguiente paso: —
+  - O12 · Dónde se revisa: —
+  - P12 · Fuente: Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026; Dictamen del despacho del 01/12/2026 (DT 473/2025)
+  - Fuente: Fotos del expediente del 20/10/2026 (187), ordenadas e inventariadas el 07/12/2026; Dictamen del despacho del 01/12/2026 (DT 473/2025)
+- **Fila 13** (4801/04)
+  - B13 · Situación: Concluido
+  - C13 · Sala: 2.ª Sala · piso 4
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 14** (4801/04)
+  - B14 · Situación: Concluido
+  - C14 · Sala: 2.ª Sala · piso 4
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 15** (1156/14)
+  - A15 · Expediente TFCA: 1156/14
+  - B15 · Situación: Concluido
+  - C15 · Sala: 2.ª Sala · piso 4
+  - D15 · Actor: Carrillo Ortiz Jorge
+  - E15 · Tipo: Amparo indirecto
+  - F15 · Cuaderno en la Sala: 20323/2018
+  - G15 · Órgano: Juzgado Segundo de Distrito en Materia de Trabajo en la CDMX
+  - H15 · Número: AI 812/2018
+  - I15 · Quejoso (quién lo promovió): Banrural
+  - J15 · Acto reclamado: Omisión de la Segunda Sala de dictar laudo
+  - K15 · Estado: Concedido el 29/05/2018 para que se dictara el laudo; cumplido con el laudo de 19/06/2018.
+  - L15 · Fechas clave: Demanda 27/04/2018; admisión 02/05/2018; sentencia 29/05/2018.
+  - M15 · Riesgo / plazo para el INDEP (dicho por la fuente): Ninguno.
+  - N15 · Siguiente paso: —
+  - O15 · Dónde se revisa: —
+  - P15 · Fuente: Fotos del expediente del 20/10/2026 (84), ordenadas e inventariadas el 07/12/2026
+  - Fuente: Fotos del expediente del 20/10/2026 (84), ordenadas e inventariadas el 07/12/2026
+- **Fila 16** (1023/15)
+  - A16 · Expediente TFCA: 1023/15
+  - B16 · Situación: Concluido
+  - C16 · Sala: 6.ª Sala · piso 8
+  - D16 · Actor: Faustinos Ramírez Rogelio Alfonso
+  - E16 · Tipo: Amparo indirecto
+  - F16 · Cuaderno en la Sala: —
+  - G16 · Órgano: Juzgado Cuarto de Distrito en Materia de Trabajo en la CDMX
+  - H16 · Número: AI 1559/2026
+  - I16 · Quejoso (quién lo promovió): El actor
+  - J16 · Acto reclamado: Omisión de dictar laudo
+  - K16 · Estado: Amparó el 20/05/2026; cumplido el 14/08/2026 con el laudo de 23/06/2026. El AI 1263/2026 del Juzgado Séptimo se returnó al Cuarto.
+  - L16 · Fechas clave: Sentencia 20/05/2026; ejecutoria y requerimiento 09/06/2026; nuevo requerimiento 13/07/2026.
+  - M16 · Riesgo / plazo para el INDEP (dicho por la fuente): Ninguno.
+  - N16 · Siguiente paso: —
+  - O16 · Dónde se revisa: SISE
+  - P16 · Fuente: Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.; Control del licenciado (revisado el 07/12/2026)
+  - Fuente: Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.; Control del licenciado (revisado el 07/12/2026)
+- **Fila 17** (1023/15)
+  - A17 · Expediente TFCA: 1023/15
+  - B17 · Situación: Concluido
+  - C17 · Sala: 6.ª Sala · piso 8
+  - D17 · Actor: Faustinos Ramírez Rogelio Alfonso
+  - E17 · Tipo: Amparo indirecto (del IMSS)
+  - F17 · Cuaderno en la Sala: —
+  - G17 · Órgano: No consta
+  - H17 · Número: AI 1629/2024
+  - I17 · Quejoso (quién lo promovió): El IMSS
+  - J17 · Acto reclamado: Multa impuesta por la Sala
+  - K17 · Estado: Suspensión definitiva de 30/05/2024. El estado final no consta; no es un amparo del actor ni del INDEP.
+  - L17 · Fechas clave: Acta de 10/07/2024: la audiencia se suspendió por este amparo.
+  - M17 · Riesgo / plazo para el INDEP (dicho por la fuente): Ninguno conocido.
+  - N17 · Siguiente paso: —
+  - O17 · Dónde se revisa: —
+  - P17 · Fuente: Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.; Reporte de Emi de la visita del 03/12/2026
+  - Fuente: Fotos del expediente 1023/15 en el DT 1110/2026, del 03/12/2026 (89); PDF de 203 págs.; Reporte de Emi de la visita del 03/12/2026
+- **Fila 18** (1024/15)
+  - B18 · Situación: Concluido
+  - C18 · Sala: 7.ª Sala · piso 9
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 19** (1024/15)
+  - B19 · Situación: Concluido
+  - C19 · Sala: 7.ª Sala · piso 9
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 20** (1024/15)
+  - B20 · Situación: Concluido
+  - C20 · Sala: 7.ª Sala · piso 9
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 21** (1033/15)
+  - B21 · Situación: Concluido
+  - C21 · Sala: 8.ª Sala · piso 10
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 22** (256/17)
+  - B22 · Situación: Concluido
+  - C22 · Sala: 8.ª Sala · piso 10
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 23** (256/17)
+  - B23 · Situación: Concluido
+  - C23 · Sala: 8.ª Sala · piso 10
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 24** (256/17)
+  - B24 · Situación: Concluido
+  - C24 · Sala: 8.ª Sala · piso 10
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 25** (256/17)
+  - B25 · Situación: Concluido
+  - C25 · Sala: 8.ª Sala · piso 10
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 26** (256/17)
+  - B26 · Situación: Concluido
+  - C26 · Sala: 8.ª Sala · piso 10
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 27** (256/17)
+  - B27 · Situación: Concluido
+  - C27 · Sala: 8.ª Sala · piso 10
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+- **Fila 28** (2638/16)
+  - B28 · Situación: Concluido (dicho en ventanilla)
+  - C28 · Sala: 8.ª Sala · piso 10
+  - Fuente: Banda de la hoja «Amparos» de la v4, convertida en columna / Hoja «Estado» (Sala del expediente laboral)
+### Cobertura del Boletín
+
+- **Fila 65** (02/12/2026)
+  - A65 · Fecha: 02/12/2026
+  - B65 · Núm.: 7824
+  - C65 · Páginas: 30
+  - D65 · Estado: Leído completo (texto del PDF)
+  - E65 · Huella SHA-256 (primeros 16): 5a166451ae23
+  - F65 · Enlace: https://trifeca.mx/boletin_laboral/boletin/2026/12/boletin_2026-12-02.pdf
+  - G65 · Nota: De la huella solo constan 12 caracteres.
+  - Fuente: Cobertura del Boletín TFCA del 07/09 al 07/12/2026 (lectura del 07/12/2026) y reportes diarios del 03, 04 y 07/12/2026
+- **Fila 66** (03/12/2026)
+  - A66 · Fecha: 03/12/2026
+  - B66 · Núm.: 7825
+  - C66 · Páginas: 25
+  - D66 · Estado: Leído completo (texto del PDF)
+  - E66 · Huella SHA-256 (primeros 16): 7b23bc208c415a66
+  - F66 · Enlace: https://trifeca.mx/boletin_laboral/boletin/2026/12/boletin_2026-12-03.pdf
+  - Fuente: Cobertura del Boletín TFCA del 07/09 al 07/12/2026 (lectura del 07/12/2026) y reportes diarios del 03, 04 y 07/12/2026
+- **Fila 67** (04/12/2026)
+  - A67 · Fecha: 04/12/2026
+  - B67 · Núm.: 7826
+  - C67 · Páginas: 17
+  - D67 · Estado: Leído completo (texto del PDF)
+  - E67 · Huella SHA-256 (primeros 16): a7cc806b0bf0845b
+  - F67 · Enlace: https://trifeca.mx/boletin_laboral/boletin/2026/12/boletin_2026-12-04.pdf
+  - Fuente: Cobertura del Boletín TFCA del 07/09 al 07/12/2026 (lectura del 07/12/2026) y reportes diarios del 03, 04 y 07/12/2026
+- **Fila 68** (07/12/2026)
+  - A68 · Fecha: 07/12/2026
+  - B68 · Núm.: 7827
+  - C68 · Páginas: 21
+  - D68 · Estado: Leído completo (texto del PDF)
+  - E68 · Huella SHA-256 (primeros 16): c9e0aa5f738b1e8c
+  - F68 · Enlace: https://trifeca.mx/boletin_laboral/boletin/2026/12/boletin_2026-12-07_1.pdf
+  - Fuente: Cobertura del Boletín TFCA del 07/09 al 07/12/2026 (lectura del 07/12/2026) y reportes diarios del 03, 04 y 07/12/2026
+
+## Celdas de la v4 integradas en otra (27)
+
+- Estado al 02-12-2026!I6 («No aplica todavía») → Estado por expediente!J5
+- Estado al 02-12-2026!I7 («No aplica») → Estado por expediente!J6 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I8 («No aplica») → Estado por expediente!J7 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I10 («No aplica») → Estado por expediente!J8 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I11 («No aplica») → Estado por expediente!J9 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I12 («No aplica») → Estado por expediente!J10 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I14 («No aplica») → Estado por expediente!J11 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I15 («No aplica») → Estado por expediente!J12 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I17 («No aplica») → Estado por expediente!J13 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I19 («No aplica») → Estado por expediente!J14 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I21 («No aplica») → Estado por expediente!J15 — no se copia literal: valor «No aplica», sin información
+- Estado al 02-12-2026!I23 («Recogida (Emi, 01/12/2026). El acuerdo de 13/11 fotografiado no menciona expresamente la devolución.») → Estado por expediente!J16
+- Estado al 02-12-2026!I24 («Recogida (Emi, 01/12/2026). Ordenada en el acuerdo de 23/10/2026.») → Estado por expediente!J17
+- Estado al 02-12-2026!I25 («No aplica») → Estado por expediente!J18 — no se copia literal: valor «No aplica», sin información
+- Amparos!A24 («256/17») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!B24 («Cuéllar Muruato Mario») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!C24 («Amparo indirecto (antecedente)») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!D24 («—») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!E24 («Juzgado Séptimo de Distrito en Materia de Trabajo en la CDMX, 1042/2022; queja QT 65/2022 y revisión RT 46/2023 del Octavo TCC») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!F24 («Fideicomiso FOPESIBAN (Nacional Financiera)») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!G24 («Que se repusiera el procedimiento para ser llamado al juicio») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!H24 («Desechado, admitido tras queja fundada y sobreseído porque el Fideicomiso no fue demandado en el origen. Concluido.») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!I24 («Fechas según el relato del propio Fideicomiso (lectura de años por confirmar): desechamiento 23/03/2022, sobreseimiento 31/03/2023, revisión resuelta el 6 de di…») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!J24 («Ninguno.») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!K24 («—») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!L24 («—») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+- Amparos!M24 («Fotos IMG_3702 a 3704») → Amparos!L22 — no se copia literal: fila repetida del AI 1042/2022; su contenido propio quedó en «Fechas clave» y «Fuente»
+
+## Celdas de la v4 retiradas con motivo (55)
+
+- Estado al 02-12-2026!A1 («TFCA · Estado por expediente al 2 de diciembre de 2026»): Título de la hoja: se reescribe con el corte del 08/12/2026.
+- Estado al 02-12-2026!A2 («Una fila por expediente (14 asuntos del TFCA). Amarillo: dato que falta conseguir. Verde: apersonamiento acordado. Rojo …»): Nota de cabecera: se reescribe con el corte del 08/12/2026.
+- Estado al 02-12-2026!A4 («Expediente»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!B4 («Folio SIJ / Turno»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!C4 («Actor»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!D4 («Demandado»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!E4 («De qué trata»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!F4 («Estado procesal acreditado»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!G4 («Apersonamiento: estado»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!H4 («Apersonamiento: detalle, fecha y fuente»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!I4 («Copia certificada del poder»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!J4 («Amparo relacionado»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!K4 («Última publicación en el Boletín TFCA»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!L4 («Volver / recordatorio»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!M4 («Pendiente: qué pedir»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!N4 («Fuentes»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Estado al 02-12-2026!A5 («PRIMERA SALA — piso 3 (Secretaría General Auxiliar)»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Estado al 02-12-2026!A9 («SEGUNDA SALA — piso 4»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Estado al 02-12-2026!A13 («TERCERA SALA — piso 5»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Estado al 02-12-2026!A16 («QUINTA SALA — piso 7 (Secretaría General Auxiliar)»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Estado al 02-12-2026!A18 («SEXTA SALA — piso 8 (Mesa 6 de amparos)»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Estado al 02-12-2026!A20 («SÉPTIMA SALA — piso 9 (Unidad Técnica)»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Estado al 02-12-2026!A22 («OCTAVA SALA — piso 10 (Archivo de Sala)»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Bitácora de visitas!A1 («Bitácora de visitas · TFCA y San Lázaro»): Título de la hoja: se reescribe con el corte del 08/12/2026.
+- Bitácora de visitas!A2 («Una fila por visita y expediente; las filas nuevas se agregan al final de su fecha. Los textos entre comillas son apunte…»): Nota de cabecera: se reescribe con el corte del 08/12/2026.
+- Bitácora de visitas!A4 («Fecha»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Bitácora de visitas!B4 («Lugar»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Bitácora de visitas!C4 («Expediente»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Bitácora de visitas!D4 («Qué se hizo o qué dijeron (literal cuando hay apunte)»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Bitácora de visitas!E4 («Resultado»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Bitácora de visitas!F4 («Quedó pendiente / volver»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Bitácora de visitas!G4 («Fuente del registro»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Bitácora de visitas!A5 («20/10/2026 — TFCA (primera ronda)»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Bitácora de visitas!A17 («21/10/2026 — San Lázaro (Tribunales Colegiados)»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Bitácora de visitas!A21 («19/11/2026 — TFCA (segunda ronda)»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Bitácora de visitas!A29 («27/11/2026 — TFCA (tercera ronda)»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Bitácora de visitas!A35 («01/12/2026»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Amparos!A1 («Amparos de los asuntos del TFCA»): Título de la hoja: se reescribe con el corte del 08/12/2026.
+- Amparos!A2 («Separados en vivos, sin identificar y concluidos. Ningún plazo se computa sin constancia de notificación. El número que …»): Nota de cabecera: se reescribe con el corte del 08/12/2026.
+- Amparos!A4 («Expediente TFCA»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!B4 («Actor»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!C4 («Tipo»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!D4 («Número en la Sala (cuaderno)»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!E4 («Órgano federal y número»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!F4 («Quién lo promovió»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!G4 («Acto reclamado»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!H4 («Estado»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!I4 («Fechas clave»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!J4 («Riesgo / plazo para el INDEP»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!K4 («Qué pedir o hacer»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!L4 («Dónde se revisa»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!M4 («Fuente»): Encabezado de columna: la hoja se reorganizó (ver columnas de la v5).
+- Amparos!A5 («VIVOS — en trámite»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Amparos!A11 («SIN IDENTIFICAR»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+- Amparos!A13 («CONCLUIDOS»): Fila-banda de sección: su dato pasa a una columna filtrable («Sala y piso», «Sede» o «Situación»).
+
+## Fechas posteriores al 08/12/2026 que aparecen en textos nuevos o cambiados
+
+Se listan para comprobar que ninguna es un plazo calculado por esta tabla. Cada una viene de una fuente que la dijo.
+
+- **09/12/2026**
+  - Amparos!L10: …Fechas que da la fuente, no calculadas aquí: el informe al INDEP pide que el Instituto decida antes del 09/12 y propone presentar antes del 11/12; el licenciado fija su …
+- **11/12/2026**
+  - Amparos!L10: …lculadas aquí: el informe al INDEP pide que el Instituto decida antes del 09/12 y propone presentar antes del 11/12; el licenciado fija su meta el 17/12 y estima el vencimient…
+- **15/12/2026**
+  - Estado por expediente!M10: …Visita pendiente (Segunda Sala). Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11/2026).…
+  - Estado por expediente!M5: …ente: al 01/12 Emi aún no iba a la Primera Sala y no hay registro posterior. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11/2026).…
+  - Estado por expediente!M8: …Visita pendiente (Segunda Sala). Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11/2026).…
+  - Hoy · pendientes!E5: …Antes del 15/12. El licenciado espera esta semana la notificación del acuer…
+  - Hoy · pendientes!E7: …Antes del 15/12.…
+  - Hoy · pendientes!E8: …1.ª o 2.ª semana de diciembre, antes del 15/12 (dicho en la Sala el 19/11).…
+  - Hoy · pendientes!E9: …Antes del 15/12.…
+- **17/12/2026**
+  - Amparos!L10: …de que el Instituto decida antes del 09/12 y propone presentar antes del 11/12; el licenciado fija su meta el 17/12 y estima el vencimiento el 22/12/2026, con el calendario de…
+- **22/12/2026**
+  - Amparos!L10: …del 09/12 y propone presentar antes del 11/12; el licenciado fija su meta el 17/12 y estima el vencimiento el 22/12/2026, con el calendario del TFCA por verificar.…
+- **24/12/2026**
+  - Amparos!N7: …n cumplimiento; preguntar si ya se firmó. El licenciado estima el informe de cumplimiento de la Sala hacia el 24/12/2026 o el 12/01/2027 (plazo de la autoridad; cómputo por verific…
+- **12/01/2027**
+  - Amparos!N7: …preguntar si ya se firmó. El licenciado estima el informe de cumplimiento de la Sala hacia el 24/12/2026 o el 12/01/2027 (plazo de la autoridad; cómputo por verificar, no calculado…
