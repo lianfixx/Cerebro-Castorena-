@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-08 · Drive sincronizado y carpeta maestra de expedientes
+
+- Agente: Claude (Opus 5.5, sesión con Emi)
+- Solicitud: Emi pidió registrar en el Cerebro la carpeta maestra «de manera perfecta» después de regularizar la cuota de Google One (07/12/2026).
+- Cambios: en «Castorena · Tablas vigentes» de Drive se subieron Concentrado 19013131d8dd e INDEP v29 59f41f5729e8 con su nombre fijo; Concentrado fe4026421a68, INDEP v21 y TFCA d9e1dcc79a77 pasaron a Anteriores con fecha y huella en el nombre; la TFCA v4 quedó con el nombre fijo; LÉEME nuevo (el anterior, en Anteriores). Se registra la carpeta maestra «INDEP · Expedientes Castorena» como destino en SINCRONIZACION.json.
+- Archivos: `cerebro/SINCRONIZACION.json`, `cerebro/cierres/2026-12-08_0543.json`, este registro.
+- Verificación: SHA-256 de Concentrado, INDEP y TFCA descargados de vuelta de Drive; validar_matriz.py y auditar_hashes.py (resultado en el commit).
+- Pendiente: Escritorio e iCloud siguen sin enlazar (Concentrado 19013131d8dd, INDEP v29 y TFCA v4).
+
 ## 2026-12-08 · Cierre diario programado (18:45): sin cambios
 
 - Agente: Claude Code (ejecución programada)

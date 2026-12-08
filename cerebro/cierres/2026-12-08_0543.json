@@ -1,0 +1,54 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-08T05:43:00-06:00",
+  "timezone": "America/Mexico_City",
+  "Agente": "Claude (Opus 5.5, sesión con Emi)",
+  "scope": {
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false
+  },
+  "motivo": "Encargo de Emi (07-08/12/2026): sincronizar Drive tras regularizar la cuota y registrar la carpeta maestra de expedientes.",
+  "changes": [
+    {
+      "destino": "drive",
+      "familia": "concentrado",
+      "antes": "fe4026421a68 (1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt)",
+      "despues": "19013131d8dd (1k6qUKiZqZG9_RWY_s4DHiLBvNbh0W7N0)",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 descargado de Drive"
+    },
+    {
+      "destino": "drive",
+      "familia": "indep",
+      "antes": "6504026c7fa9 v21 (1GAfWKd6Hlg18HCPP3vIHdKGh72mqAm6S)",
+      "despues": "59f41f5729e8 v29 (14OwJ82pcMiTsvZXtEGmhktsXrw5BVP0k)",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 descargado de Drive; la v21 se movió a Anteriores desde la interfaz de Drive"
+    },
+    {
+      "destino": "drive",
+      "familia": "tfca",
+      "antes": "dos archivos: d9e1dcc79a77 con nombre fijo y bf90cf2ccc6d con nombre de versión",
+      "despues": "bf90cf2ccc6d con nombre fijo (11sO-haMTOPMilwgQlGbogylT-VGVFSI6); d9e1dcc79a77 en Anteriores",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 descargado de Drive"
+    },
+    {
+      "destino": "drive",
+      "archivo": "LÉEME - versiones vigentes.txt",
+      "antes": "1Fu7oo5c591kEt8yZCv8LGu_IjxvD6gVs (09/11)",
+      "despues": "1jl2RNaRepCMMoA14YisHI5rdBKAPXyqT (08/12)",
+      "resultado": "sincronizado"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "resultado": "registrada",
+      "folder_id": "1xCBNr274CPmRZ86TFsjxoVcKm-9g4pfp"
+    }
+  ],
+  "no_accesibles": [
+    "Escritorio e iCloud (Mac no enlazada): siguen pendientes Concentrado 19013131d8dd, INDEP v29 y TFCA v4"
+  ],
+  "results": "Drive queda con las siete tablas vigentes con su nombre fijo y el LÉEME al día; la carpeta maestra de expedientes queda registrada como destino."
+}

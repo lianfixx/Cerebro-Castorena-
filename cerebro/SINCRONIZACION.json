@@ -59,11 +59,11 @@
       "folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
       "parent_folder_id": "1ukWtDdOzdtMOaR9cGXkkuh2Ks-Ev-nrq",
       "cuenta": "emilianogarciamilla@gmail.com",
-      "estado": "pendiente Concentrado 19013131d8dd (Drive tiene fe4026421a68) e INDEP v29",
-      "last_verified": "2026-11-17T17:55:00-06:00",
+      "estado": "sincronizado (las siete tablas vigentes con nombre fijo; Concentrado, INDEP y TFCA verificados por SHA-256 el 08/12/2026)",
+      "last_verified": "2026-12-08T05:43:00-06:00",
       "subida": "Subidos los 6 archivos el 09/11/2026 por Muse con el conector de Google Drive; SHA-256 verificado descargando de vuelta de Drive. Falta el LÉEME (no está en GitHub, solo en el Escritorio).",
       "anteriores_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
-      "leeme_file_id": "1Fu7oo5c591kEt8yZCv8LGu_IjxvD6gVs",
+      "leeme_file_id": "1jl2RNaRepCMMoA14YisHI5rdBKAPXyqT",
       "nota": "Segunda verificación independiente de Claude Code (15:38): descargó cada archivo de Drive y comprobó SHA-256 y tamaño. El LÉEME y la subcarpeta Anteriores los creó Claude con el conector. La carpeta hereda acceso «cualquier persona con el enlace puede ver» de «CASTORENA ABOGADOS »; Emi decidió conservarlo (09/11/2026 16:04).",
       "permisos_observados": {
         "anyoneWithLink": "reader",
@@ -72,11 +72,29 @@
       "decision_permisos": "Emi, 09/11/2026 16:04: «1.- No» a dejar privada la carpeta; se conserva el acceso «cualquier persona con el enlace puede ver».",
       "leemes_anteriores": [
         "1DYAmKR_P-rYdHXuHd9Xh-GC3gY4qQQiy",
-        "1Kkrv_Atyd8FjJ1PflK4zXDcQYBlYSgFR"
+        "1Kkrv_Atyd8FjJ1PflK4zXDcQYBlYSgFR",
+        "1Fu7oo5c591kEt8yZCv8LGu_IjxvD6gVs (09/11/2026, en Anteriores)"
       ],
-      "pendiente": "Reemplazar «INDEP - Control de expedientes (Juntas y Salas).xlsx» por 59f41f5729e8 (19652 B, v29) y mover la v21 a Anteriores; actualizar el LÉEME.",
+      "pendiente": "",
       "concentrado_2026_11_17": "Vigente 1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt (fe4026421a68), comprobado por SHA-256 al descargarlo. En Anteriores: 1CEqqyTQOa79F9L74tpKDsrKRfU4ZC0tX «versión del 03-11-2026» (7cbaad8795b9) y 1GdOYU1hsWzcFw7HQ-jd7GIBIkWRRX2ra «versión del 17-11-2026 17.40» (eca13064f3b1). El LÉEME de Drive no se modificó.",
-      "concentrado_2026_11_17_id12": "No escrito en Drive por instrucción de Emi de hacer solo la parte de GitHub. Metadatos leídos con el conector el 17/11/2026 18:50: 1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt sigue con 82271 B (fe4026421a68). Pendiente: mover ese archivo a Anteriores como «Concentrado de Expedientes (versión del 17-11-2026 17.55).xlsx» y subir 19013131d8dd con el nombre fijo."
+      "concentrado_2026_11_17_id12": "No escrito en Drive por instrucción de Emi de hacer solo la parte de GitHub. Metadatos leídos con el conector el 17/11/2026 18:50: 1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt sigue con 82271 B (fe4026421a68). Pendiente: mover ese archivo a Anteriores como «Concentrado de Expedientes (versión del 17-11-2026 17.55).xlsx» y subir 19013131d8dd con el nombre fijo.",
+      "nota_2026_12_08": "La cuota de Google One estuvo excedida en noviembre y principios de diciembre; regularizada el 07/12/2026 (5 TB). Por eso se acumularon los pendientes de Drive."
+    },
+    {
+      "id": "carpeta_maestra_indep",
+      "ubicacion": "Mi unidad/INDEP · Expedientes Castorena",
+      "folder_id": "1xCBNr274CPmRZ86TFsjxoVcKm-9g4pfp",
+      "cuenta": "emilianogarciamilla@gmail.com",
+      "compartida_con": "emilla@castorena.com.mx (editor, verificado 07/12/2026)",
+      "estado": "creada 07/12/2026",
+      "contenido": {
+        "00 · Reporte maestro y tablas": "1Wsd8pAwm6kewQbKUAOKwjyk5_qxqzYHF",
+        "01 · TFCA · Salas y amparos": "1fm6CmtfAjmS7QIFXYCQ1gp84Cy7IxJNh (14 carpetas por expediente, cada una con carátula en Google Docs y PDF ordenado cuando existe)",
+        "02 · JFCA · Junta Especial 2": "1601N2GPwMckc9RechP9czt9wvrGfx5YC",
+        "03 · Boletines revisados": "1Wmjj8GD3956X6S3KF-wZ6tHzetHfFupb"
+      },
+      "registro": "lianfixx/INDEP tfca/fuentes/revision_2026-12-07/CARPETA_MAESTRA.md",
+      "nota": "No es carpeta de versiones vigentes: guarda expedientes digitales y carátulas. Las fotos originales siguen en las carpetas de Emi, enlazadas desde cada carátula."
     }
   ],
   "vigentes": [
@@ -85,18 +103,20 @@
       "nombre_fijo": "Concentrado de Expedientes.xlsx",
       "sha256": "19013131d8ddfb28e335502d5f35f08511f1aa9a7140bb5111be226430fefcbb",
       "size_bytes": 83339,
-      "drive_file_id": "1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt",
-      "drive_file_id_anterior": "1GdOYU1hsWzcFw7HQ-jd7GIBIkWRRX2ra",
+      "drive_file_id": "1k6qUKiZqZG9_RWY_s4DHiLBvNbh0W7N0",
+      "drive_file_id_anterior": "1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt (fe4026421a68, ahora en Anteriores como «Concentrado de Expedientes (versión del 17-11-2026 17-55, fe4026421a68).xlsx»)",
       "pendiente_destinos": {
         "desde": "2026-11-17T19:05:00-06:00",
         "sha256_que_aun_tienen": {
-          "drive": "fe4026421a6874f65747d6b2464e334d228c3f7b572b5b2666f85f19d4aabf4c",
           "mac_escritorio": "7cbaad8795b98452e5bd604fbec64c6eda1dfd8416cd76d2a50a7c29e030e748",
           "icloud": "7cbaad8795b98452e5bd604fbec64c6eda1dfd8416cd76d2a50a7c29e030e748"
         },
-        "drive": "pendiente: no se escribió por instrucción de Emi (solo GitHub en esta sesión); el conector sí respondió en lectura. Mover fe4026421a68 a Anteriores y subir 19013131d8dd.",
         "mac_escritorio": "pendiente: Mac no enlazada (17/11/2026). Comprobar que el archivo siga siendo 7cbaad8795b9, moverlo a «2 · Anteriores» como «Concentrado de Expedientes (versión del 03-11-2026).xlsx» y copiar 19013131d8dd.",
         "icloud": "pendiente: Mac no enlazada (17/11/2026). Mismo movimiento en «Castorena · Tablas vigentes» y su subcarpeta «Anteriores»."
+      },
+      "drive_sincronizado": {
+        "fecha": "2026-12-08T05:43:00-06:00",
+        "sha256_verificado": "19013131d8dd (descargado de vuelta de Drive)"
       }
     },
     {
@@ -104,13 +124,17 @@
       "nombre_fijo": "INDEP - Control de expedientes (Juntas y Salas).xlsx",
       "sha256": "59f41f5729e89a03fadd4d8f3970be999f0f7a65f0f1afb255553af68e078318",
       "size_bytes": 19652,
-      "drive_file_id": "1GAfWKd6Hlg18HCPP3vIHdKGh72mqAm6S",
+      "drive_file_id": "14OwJ82pcMiTsvZXtEGmhktsXrw5BVP0k",
       "pendiente_destinos": {
         "desde": "2026-11-10T18:58:00-06:00",
         "sha256_que_aun_tienen": "6504026c7fa968c2877e8c689aad7d9daafe84e2d96eca90a00fb7d274eef865",
-        "drive": "pendiente: el archivo 1GAfWKd6Hlg18HCPP3vIHdKGh72mqAm6S sigue siendo v21 (18 406 B, metadatos leídos el 13/11/2026). La ejecución programada no intenta escrituras en Drive (no puede aprobarlas).",
         "mac_escritorio": "pendiente: Mac no enlazada",
         "icloud": "pendiente: Mac no enlazada"
+      },
+      "drive_file_id_anterior": "1GAfWKd6Hlg18HCPP3vIHdKGh72mqAm6S (v21 6504026c7fa9, movida a Anteriores con la interfaz de Drive porque el conector no puede moverla)",
+      "drive_sincronizado": {
+        "fecha": "2026-12-08T05:43:00-06:00",
+        "sha256_verificado": "59f41f5729e8 (descargado de vuelta de Drive)"
       }
     },
     {
@@ -119,10 +143,13 @@
       "sha256": "bf90cf2ccc6d50d11b8c9f31562c471851c33a99bfc8a6f44e43aae9e59bd6c4",
       "size_bytes": 58447,
       "drive_file_id": "11sO-haMTOPMilwgQlGbogylT-VGVFSI6",
-      "drive_nombre_actual": "Expedientes TFCA y San Lázaro (versión del 02-12-2026, v4).xlsx",
       "drive_anterior_file_id": "1REhrNqIUnbUZCq2D8w-VblQPqAavfQ8N (v3, en la papelera de Drive; su copia íntegra sigue en fuentes/tfca/383013436b7b…)",
-      "pendiente": "En Drive la nueva quedó junto a la anterior: falta mover la anterior (d9e1dcc79a77) a Anteriores y dejar la nueva con el nombre fijo. Escritorio e iCloud siguen con d9e1dcc79a77.",
-      "last_verified": "2026-12-02T15:50:00-06:00"
+      "last_verified": "2026-12-08T05:43:00-06:00",
+      "drive_anterior_vigente": "«Expedientes TFCA y San Lázaro (versión del 09-11-2026, d9e1dcc79a77).xlsx» movida a Anteriores (08/12/2026); la v4 quedó con el nombre fijo",
+      "pendiente_destinos": {
+        "mac_escritorio": "pendiente: Mac no enlazada; tiene d9e1dcc79a77",
+        "icloud": "pendiente: Mac no enlazada; tiene d9e1dcc79a77"
+      }
     },
     {
       "family_id": "archivo_muerto",
