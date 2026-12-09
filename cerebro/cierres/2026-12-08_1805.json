@@ -1,0 +1,95 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-08T18:05:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "c977df6",
+  "Agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
+  "motivo": "Encargo del 08/12/2026 (agente principal de la sesión con Emi): integrar el maestro INDEP v37 de la entrega 75 en GitHub y en Drive. La tabla TFCA no cambia.",
+  "scope": {
+    "families_reviewed": 1,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false,
+    "drive_modified_by_this_agent": true
+  },
+  "coverage": {
+    "github_matriz": "origin/main c977df6",
+    "github_indep": "copia local main b04495e (entrega 75, commit f17eac4); solo lectura",
+    "drive": "conector de Google Drive con la cuenta personal (emilianogarciamilla@gmail.com)",
+    "no_accesibles": [
+      "Escritorio e iCloud: quedan para el final por indicación de Emi («al final va lo de iCloud»)",
+      "Library de ChatGPT"
+    ]
+  },
+  "versions_before": {
+    "indep": "indep-897f8c9bcf1c (v36)",
+    "tfca": "tfca-f86f69a92369"
+  },
+  "versions_after": {
+    "indep": "indep-77e1610b3d66 (v37)",
+    "tfca": "tfca-f86f69a92369",
+    "concentrado": "concentrado-19013131d8dd"
+  },
+  "hash_checks": {
+    "indep": "77e1610b3d6636cc8f6e89dba2c44fe639c4dab4e63bdf714f94cb53e878e5a2, 29343 B: igual a versiones/75_2026-12-08 de lianfixx/INDEP, en Drive vigentes (124nehLAi2RcD46A1x0J0II66cTsMFgHp) y en 02 · JFCA (1G4MeBb-2OXau9U3PXXeARvm5a635dtpi), descargados de vuelta; manifiesto.py: MANIFIESTO_VERIFICADO (8 archivos); comparar_excel.py: ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA (6 celdas)",
+    "leeme": "1chgzoEPW9obfGhBoETOMuFrSDvzU8nlu, f79c574486063c17780ec8cd408bcf976cfb95bb69a1909f1b4e642751e94fb1, descargado de vuelta"
+  },
+  "changes": [
+    {
+      "familia": "indep",
+      "operacion": "copia e índice del maestro v37",
+      "antes": "897f8c9bcf1c (v36)",
+      "despues": "77e1610b3d66 (v37)",
+      "detalle": "Copia idéntica por bytes de la entrega 75. Sin los PDF de acuses."
+    }
+  ],
+  "sincronizacion": [
+    {
+      "destino": "github",
+      "archivo": "fuentes/indep/77e1610b3d66_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "drive",
+      "familia": "indep",
+      "id": "124nehLAi2RcD46A1x0J0II66cTsMFgHp",
+      "antes": "897f8c9bcf1c (13qMn--zvgUOd30bzJVKEdEOxurWbr0yN, ahora en Anteriores)",
+      "despues": "77e1610b3d66",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "drive",
+      "archivo": "LÉEME - versiones vigentes.txt",
+      "id": "1chgzoEPW9obfGhBoETOMuFrSDvzU8nlu",
+      "antes": "16uEjTy1PmlK6GHvhO8eW_r_M5F2GUl98 (ahora en Anteriores)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "archivo": "02 · JFCA control v37",
+      "id": "1G4MeBb-2OXau9U3PXXeARvm5a635dtpi",
+      "antes": "1LDTqXCzDLl7emTqkpcx7jUGk95_WNWL- (v36, a la papelera)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "mac_escritorio",
+      "resultado": "pendiente",
+      "motivo": "Emi, 08/12/2026: «al final va lo de iCloud»; además la Mac no está enlazada"
+    },
+    {
+      "destino": "icloud",
+      "resultado": "pendiente",
+      "motivo": "Emi, 08/12/2026: «al final va lo de iCloud»; además la Mac no está enlazada"
+    }
+  ],
+  "dudas": [
+    "538/2016: el sello del escrito del 08/12 indica destino Junta Especial No. 05, no la 2; lo registra el maestro v37.",
+    "El id 1KUHigukfl5kqV_yRsVpPFigU-UBIBCXq lo informó el agente principal; este agente no lo releyó."
+  ],
+  "validacion": "validar_matriz.py, auditar_hashes.py e ia/test_guard.py antes del commit; resultado en CHANGELOG",
+  "proximo_paso": "Escritorio e iCloud al final; cierre diario de las 18:45."
+}

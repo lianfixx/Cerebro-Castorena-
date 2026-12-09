@@ -90,11 +90,11 @@
       "id": "indep",
       "title": "INDEP (Juntas/Salas)",
       "role": "Maestro operativo único; consultas por folio, sin duplicar seguimiento",
-      "current_version_id": "indep-897f8c9bcf1c",
+      "current_version_id": "indep-77e1610b3d66",
       "current_library_url": null,
-      "sha256": "897f8c9bcf1ca2aec84bcb2157bbf84d1144e1fb1a6bab83cddd3c8e05310c4c",
-      "current_sha256": "897f8c9bcf1ca2aec84bcb2157bbf84d1144e1fb1a6bab83cddd3c8e05310c4c",
-      "current_snapshot_path": "fuentes/indep/897f8c9bcf1c_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "sha256": "77e1610b3d6636cc8f6e89dba2c44fe639c4dab4e63bdf714f94cb53e878e5a2",
+      "current_sha256": "77e1610b3d6636cc8f6e89dba2c44fe639c4dab4e63bdf714f94cb53e878e5a2",
+      "current_snapshot_path": "fuentes/indep/77e1610b3d66_Control_de_expedientes_Junta_Especial_2-4.xlsx",
       "universo": {
         "unit": "folio maestro",
         "count": 45,
@@ -108,12 +108,12 @@
         "source": "evidencia/indep_tfca.json#contrato_maestro"
       },
       "current_selection_basis": {
-        "logical_master": 36,
-        "delivery_with_master": 74,
-        "last_documented_delivery": 74,
-        "source_commit": "ef00879e28b5c213f3a88dd72c005080740fe9f6",
-        "previous_public_snapshot": "fuentes/indep/56e39046479c_Control_de_expedientes_Junta_Especial_2-4.xlsx (v35)",
-        "note": "Copia pública de v36 hecha el 08/12/2026 en una sesión con Emi, conforme a su autorización del 04/11/2026. Manifiesto de la entrega 74 verificado (9 archivos); comparar_excel.py --base (ESTRUCTURA_BASE_VALIDADA, 45 folios y 44 turnos) y v35 contra v36 con AUTORIZACIONES.json (PRESERVACION_VALIDADA, 25 celdas: Salas TFCA F y G, y Poder Judicial H6 e I6). La v35 (entrega 73) y las anteriores se conservan."
+        "logical_master": 37,
+        "delivery_with_master": 75,
+        "last_documented_delivery": 75,
+        "source_commit": "f17eac4b498fe4a03e9ec8628e40fefe0570f907",
+        "previous_public_snapshot": "fuentes/indep/897f8c9bcf1c_Control_de_expedientes_Junta_Especial_2-4.xlsx (v36)",
+        "note": "Copia pública de v37 hecha el 08/12/2026 en una sesión con Emi, conforme a su autorización del 04/11/2026. Manifiesto de la entrega 75 verificado (8 archivos); comparar_excel.py --base (ESTRUCTURA_BASE_VALIDADA, 45 folios y 44 turnos) y v36 contra v37 con AUTORIZACIONES.json (PRESERVACION_VALIDADA, 6 celdas: Junta Especial 2 E, F y G de 80196 y 82255). Sin los PDF de acuses. La v36 (entrega 74) y las anteriores se conservan."
       },
       "audit_path": "evidencia/indep_tfca.json"
     },
