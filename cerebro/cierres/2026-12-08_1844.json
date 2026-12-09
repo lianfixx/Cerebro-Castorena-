@@ -1,0 +1,40 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-08T18:44:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "a63290e",
+  "Agente": "Claude Code (ejecución programada)",
+  "motivo": "Cierre diario programado de las cinco familias. Sin cambios en fuentes.",
+  "scope": {
+    "families_reviewed": 7,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false,
+    "drive_modified_by_this_agent": false
+  },
+  "coverage": {
+    "github_matriz": "origin/main a63290e",
+    "github_indep": "origin/main b04495e (entrega 75 sigue vigente en ACTUAL.json); solo lectura",
+    "drive": "conector de Google Drive (cuenta personal); carpeta «Castorena · Tablas vigentes» listada con metadatos: tamaños y fechas de modificación coinciden con SINCRONIZACION.json",
+    "no_accesibles": [
+      "Escritorio e iCloud (Mac no enlazada; pendientes al final por indicación de Emi)",
+      "Library de ChatGPT"
+    ]
+  },
+  "versions_before": {
+    "indep": "indep-77e1610b3d66 (v37)",
+    "tfca": "tfca-f86f69a92369",
+    "concentrado": "concentrado-19013131d8dd"
+  },
+  "versions_after": {
+    "indep": "indep-77e1610b3d66 (v37)",
+    "tfca": "tfca-f86f69a92369",
+    "concentrado": "concentrado-19013131d8dd"
+  },
+  "changes": [],
+  "dudas": [
+    "No se descargaron los archivos de Drive para recalcular SHA-256; se compararon tamaño y fecha de modificación de metadatos (sin cambios desde el 08/12 18:03)."
+  ],
+  "validacion": "validar_matriz.py ejecutado antes del commit",
+  "proximo_paso": "Escritorio e iCloud al final con la Mac de Emi; siguiente cierre diario."
+}
