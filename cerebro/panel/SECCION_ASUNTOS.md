@@ -1,6 +1,6 @@
 # Sección «Asuntos del despacho» del Panel
 
-Especificación para importar al Panel (decisión de Emi del 09/12/2026: el Panel se publica en Cloudflare). Esquema de datos: `asuntos_despacho.schema.json`. Los datos no se publican en este repositorio: el archivo «Panel · asuntos del despacho (sin INDEP).json» está en Drive, carpeta «Castorena · Tablas vigentes», y se genera del libro «Castorena · Asuntos del despacho (sin INDEP).xlsx».
+Especificación para importar al Panel (decisión de Emi del 09/12/2026: el Panel se publica en Cloudflare). Esquema de datos: `asuntos_despacho.schema.json`. El libro «Castorena · Asuntos del despacho (sin INDEP).xlsx», con los nombres de las partes, sí está en `cerebro/fuentes/asuntos_despacho/` por la autorización de Emi del 04/11/2026 para copiar las versiones de las tablas. El archivo «Panel · asuntos del despacho (sin INDEP).json» es un derivado de ese libro: está en Drive, carpeta «Castorena · Tablas vigentes», y no se copió aquí porque se regenera del libro y no se pidió publicarlo.
 
 ## Vistas
 
@@ -18,5 +18,5 @@ Familia; con novedades; con pendiente; sede o texto en `organo_sede`; búsqueda 
 
 - Solo lectura: se corrige el libro y se regenera el JSON; el Panel no edita datos.
 - Expedientes y folios como texto. Sin cálculo de plazos ni alertas de vencimiento; «Último movimiento» no es plazo.
-- Acceso privado: el JSON contiene nombres de partes. No publicarlo en un sitio abierto ni en este repositorio.
+- El Panel es de acceso privado (sesión y permisos en servidor). El JSON trae los mismos datos que el libro; quién puede verlo en el Panel lo decide Emi.
 - Mostrar la fecha `estado_al` y el SHA-256 corto del libro en el pie, para saber de qué versión vienen los datos.

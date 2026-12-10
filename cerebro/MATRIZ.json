@@ -6,11 +6,11 @@
       "id": "archivo_muerto",
       "title": "Archivo muerto",
       "role": "Inventario físico; no cartera activa por inferencia",
-      "current_version_id": "archivo_muerto-0057efb95600",
+      "current_version_id": "archivo_muerto-19513e069826",
       "current_library_url": "https://chatgpt.com/library?file_id=libfile_cd92ec8392c48191a35ec4c885982ead&account_id=personal",
-      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "registro de folder",
         "count": 78,
@@ -28,7 +28,8 @@
           "No se obtuvo historial interno de versiones; los resultados mostraron version_id nulo."
         ],
         "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hoja «Archivo muerto» (78 registros); «Resumen por caja» y «Pendientes» pasan a la hoja «Resumen». Sin fuentes nuevas desde el 28/09/2026. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora».",
-        "previous_current": "archivo_muerto-8305a4b41f43"
+        "previous_current": "archivo_muerto-0057efb95600",
+        "update_2026_12_09_auditoria": "Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919."
       },
       "audit_path": "evidencia/archivo_muerto.json",
       "presentation": {
@@ -41,11 +42,11 @@
       "id": "concentrado",
       "title": "Concentrado de expedientes",
       "role": "Tabla de control de 26 registros y vistas por sede; conservar ID y saltos.",
-      "current_version_id": "concentrado-0057efb95600",
+      "current_version_id": "concentrado-19513e069826",
       "current_library_url": null,
-      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "registro de control",
         "count": 26,
@@ -87,10 +88,11 @@
         "newer_source": "Drive laboral 1YtT78mIRVDr_oZvkEVDyqBl0howya5R8, modificado 2026-11-03T20:10:28.721Z; revisión actual modificada 20:10:36.774Z por gcastorena.",
         "caution": "Mayor fecha del archivo Drive no vuelve superiores todos sus campos: conserva 19 registros y asociaciones históricas que el adjunto corrigió. Hay al menos una nota nueva relevante en ID12; requiere reconciliación posterior autorizada.",
         "update_2026_11_17": "Emi, 17/11/2026, sesión de Claude: pidió agregar al Concentrado más actualizado sus indicaciones numeradas 2 a 20, que coinciden uno a uno con los ID 2 a 20. Base verificada: 7cbaad8795b9 (vigente en GitHub y Drive). Columna N «INDICACIONES 17/11/2026» en Principal con las indicaciones de Emi para los ID 2 a 20 (texto literal; solo acentos y ortografía). Los ID 24 a 34 quedan vacíos. Columna I «Indicaciones 17/11/2026» en las 13 vistas por sede (INDEX/MATCH por ID a Principal!N). Fila 100 en «Fuentes y cotejo» con la procedencia. Nota de versión en Principal!A4. Ningún otro valor cambió (cotejo celda por celda contra 7cbaad8795b9). La hoja del despacho en Drive (1YtT78…) sigue idéntica a d527520672b8; su reconciliación (ID 12) continúa pendiente.",
-        "previous_current": "concentrado-19013131d8dd",
+        "previous_current": "concentrado-0057efb95600",
         "update_2026_11_17_auditoria": "Auditoría por sede pedida por Emi (17/11/2026). Celdas de Principal: N6 (encabezado «INDICACIONES 11/11/2026»: la lista la escribió Emi el 11/11, correo a sí mismo), A4, G14 y K14 (ID 9: la audiencia del 13/11 ya pasó), G16, K16 y L16 (ID 11: instrucción cerrada por acuerdo de 06/03/2026, leído en fotografía), G17, K17 y L17 (ID 12: sesión del 13/11/2026, modifica y ampara; engrose pendiente), K31 (ID 33: nota de control, sin cambio de etapa). Vistas: I6 en las 13; TJACDMX D9 y E9; Colegiados 2321 E8; Juzgados 1950 E7. Fuentes y cotejo: fila 100 corregida y filas 101 a 104 nuevas. Niveles de evidencia: ID 11, documento leído; ID 12, video de la sesión y captura de Emi (no engrose); ID 33, pendiente de confirmar.",
         "update_2026_11_17_id12": "ID 12 conciliado (Emi, 17/11/2026 18:48): sesión del 13/11/2026 del Décimo Tribunal Colegiado en Materia Administrativa del Primer Circuito, Magistrado Alfredo Enrique Báez López; por unanimidad modifica la sentencia y mantiene el amparo; en espera del engrose para conocer los efectos y el monto a devolver. La nota de Drive (Hoja1!Q17, «viernes 6» y «Penmdiente memorando») y la de la base (regreso 29 o 30/10) quedan como antecedente superado, citadas literalmente. Se retiró de K17 la frase «el memorándum fechado el 06/11 se preparó antes de la sesión» y se sustituyó por lo que consta: el memorándum se preparó el 05/11/2026 y lleva fecha 6 de noviembre de 2026; no consta su entrega. No se afirma qué fecha era el «viernes 6» de la nota. Celdas: Principal: A4 (nota de versión), G17 (etapa) y K17 (comentarios) del ID 12; vista Colegiados 2321: E8 (qué confirmar); Fuentes y cotejo: filas 105 (conciliación de notas) y 106 (memorándum) nuevas, tabla EvidenciaCLSR extendida a A6:G106. Ningún otro valor ni estilo cambió (cotejo celda por celda contra fe4026421a68); valores en caché de las vistas recalculados.",
-        "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hojas «Concentrado», «Concentrado · Visitas» (sustituye las 13 vistas por sede) y «Concentrado · Fuentes». Novedades con fuente en ID 5, 6 y 12. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora»."
+        "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hojas «Concentrado», «Concentrado · Visitas» (sustituye las 13 vistas por sede) y «Concentrado · Fuentes». Novedades con fuente en ID 5, 6 y 12. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora».",
+        "update_2026_12_09_auditoria": "Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919."
       },
       "audit_path": "evidencia/concentrado.json",
       "presentation": {
@@ -167,11 +169,11 @@
       "id": "no_laborales_tfja",
       "title": "No laborales (TFJA)",
       "role": "Asuntos no laborales de INDEP ante el TFJA; tabla separada que no suma a los 45 laborales ni los sustituye.",
-      "current_version_id": "no_laborales_tfja-0057efb95600",
+      "current_version_id": "no_laborales_tfja-19513e069826",
       "current_library_url": null,
-      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "folio no laboral",
         "count": 2,
@@ -188,7 +190,8 @@
         "overlap_check": "Ninguno de sus expedientes aparece en el Concentrado vigente; los folios no están en el maestro INDEP v21.",
         "fuente_inequivoca_2026_11_17": "La fuente se copió byte a byte a fuentes/no_laborales_tfja/a52c4946e09d_No_laborales_TFJA_hoja4_de_Control_de_expedientes_Junta_Especial_2_C_1_.xlsx (mismo SHA-256 a52c4946e09d…, 14027 B). Solo cuenta la hoja «No laborales (TFJA)», A1:J6. El original fuentes/indep/a52c4946e09d_Control_de_expedientes_Junta_Especial_2_C_1_.xlsx sigue en su lugar, sin cambios, como antecedente INDEP (Junta Especial 2, Salas TFCA y Poder Judicial).",
         "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hoja «No laborales (TFJA)». Columnas comunes completadas con las altas ID 21 y 22 del Concentrado del 13/10/2026 (4a810a1f82e3): 17432/26-17-09-3, Novena Sala Regional CDMX; Tauroplaza México vs. IMPI, INDEP tercero interesado. Vigencia y responsable siguen por confirmar. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora».",
-        "previous_current": "no_laborales_tfja-a52c4946e09d"
+        "previous_current": "no_laborales_tfja-0057efb95600",
+        "update_2026_12_09_auditoria": "Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919."
       },
       "audit_path": "cierres/2026-11-04_1644.json",
       "presentation": {
@@ -201,11 +204,11 @@
       "id": "cotejo_liverpool",
       "title": "Cotejo Grupo Liverpool",
       "role": "Cotejo físico de expedientes de empresas del Grupo Liverpool (Liverpool, Suburbia, Moda Joven Sfera, IMPCECO, ADCON/ADCONINS) clasificados en vivos, ganados y perdidos. Familia separada: no suma al Concentrado ni a INDEP.",
-      "current_version_id": "cotejo_liverpool-0057efb95600",
+      "current_version_id": "cotejo_liverpool-19513e069826",
       "current_library_url": null,
-      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "fila de expediente en la hoja de cotejo",
         "count": 50,
@@ -226,7 +229,8 @@
           "No consta quién hizo el cotejo físico ni su fecha."
         ],
         "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hoja «Cotejo Liverpool» (50 filas; vistas VIVOS/GANADOS/PERDIDOS sustituidas por el filtro de Estado: 9/33/9). Sin fuentes nuevas. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora».",
-        "previous_current": "cotejo_liverpool-531091b888bb"
+        "previous_current": "cotejo_liverpool-0057efb95600",
+        "update_2026_12_09_auditoria": "Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919."
       },
       "audit_path": "cierres/2026-11-09_1630.json",
       "presentation": {
@@ -239,11 +243,11 @@
       "id": "cotejo_acuses_indep",
       "title": "Cotejo acuses INDEP",
       "role": "Cotejo de acuses de la Oficialía de Partes Común de las Juntas Especiales (JFCA) contra el control INDEP, hoja Junta Especial 2. Evidencia auxiliar vinculada por asunto al maestro INDEP: no suma asuntos ni sustituye al maestro.",
-      "current_version_id": "cotejo_acuses_indep-0057efb95600",
+      "current_version_id": "cotejo_acuses_indep-19513e069826",
       "current_library_url": null,
-      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
-      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "current_snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "acuse fotografiado",
         "by_sheet_literal": {
@@ -260,7 +264,8 @@
           "No se cotejó otra vez contra el maestro INDEP vigente (21); el cotejo original se hizo contra el control de octubre."
         ],
         "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hoja «Cotejo acuses INDEP» (30 acuses de las dos hojas, con la hoja de origen). Folio ligado por número de expediente al maestro INDEP v40 (6562a9d5f2cc), los 30 localizados. Sin fuentes nuevas. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora».",
-        "previous_current": "cotejo_acuses_indep-d1c7da599e51"
+        "previous_current": "cotejo_acuses_indep-0057efb95600",
+        "update_2026_12_09_auditoria": "Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919."
       },
       "audit_path": "cierres/2026-11-09_1610.json",
       "presentation": {
@@ -297,7 +302,7 @@
       "state": "pendiente",
       "detail": "Confirmar si los folios 82701 y 82702 siguen vigentes y quién los lleva: la fuente es un corte del 05/10/2026 y el control INDEP operativo ya no los incluye.",
       "caution": "No inferir estado procesal ni actualizar desde boletines laborales.",
-      "note_2026_12_09": "Número completo, Sala y partes ya constan en el libro único (altas ID 21 y 22 del Concentrado del 13/10/2026). Sigue pendiente confirmar vigencia y quién los lleva."
+      "note_2026_12_09": "Número, Sala, partes y lo que registra el reporte INDEP (asignados_nuevos.json: sentencia del 09/11/2026 en el 2373/25 y dos PDF en el 17432/26, sin leer) ya constan en el libro único 19513e069826. La frase del detalle «el control INDEP operativo ya no los incluye» queda superada: el reporte INDEP sí los lleva como asuntos no laborales. Sigue pendiente confirmar vigencia y quién los lleva."
     },
     {
       "family_id": "tfca",

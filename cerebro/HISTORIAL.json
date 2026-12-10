@@ -4572,8 +4572,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -4587,7 +4587,7 @@
         "Bitácora"
       ],
       "historical_only": false,
-      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hojas «Concentrado», «Concentrado · Visitas» (sustituye las 13 vistas por sede) y «Concentrado · Fuentes». Novedades con fuente en ID 5, 6 y 12. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: 19013131d8dd (Drive 1k6qUKiZqZG9_RWY_s4DHiLBvNbh0W7N0, ahora en Anteriores como «Concentrado de Expedientes (versión del 17-11-2026, 19013131d8dd).xlsx»).",
+      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hojas «Concentrado», «Concentrado · Visitas» (sustituye las 13 vistas por sede) y «Concentrado · Fuentes». Novedades con fuente en ID 5, 6 y 12. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: 19013131d8dd (Drive 1k6qUKiZqZG9_RWY_s4DHiLBvNbh0W7N0, ahora en Anteriores como «Concentrado de Expedientes (versión del 17-11-2026, 19013131d8dd).xlsx»). Sustituida el 09/12/2026 19:56 por 19513e069826 (correcciones de la auditoría).",
       "legal_validation_implied": false,
       "derived_from": "concentrado-19013131d8dd",
       "sources_of_version": [
@@ -4623,8 +4623,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -4638,7 +4638,7 @@
         "Bitácora"
       ],
       "historical_only": false,
-      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hoja «No laborales (TFJA)». Columnas comunes completadas con las altas ID 21 y 22 del Concentrado del 13/10/2026 (4a810a1f82e3): 17432/26-17-09-3, Novena Sala Regional CDMX; Tauroplaza México vs. IMPI, INDEP tercero interesado. Vigencia y responsable siguen por confirmar. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: a52c4946e09d (Drive 1DfP6Y6Uj6pguicn4mgVPWiU2BYbOVm9p, ahora en Anteriores como «No laborales (TFJA) - corte 05-10-2026.xlsx»).",
+      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hoja «No laborales (TFJA)». Columnas comunes completadas con las altas ID 21 y 22 del Concentrado del 13/10/2026 (4a810a1f82e3): 17432/26-17-09-3, Novena Sala Regional CDMX; Tauroplaza México vs. IMPI, INDEP tercero interesado. Vigencia y responsable siguen por confirmar. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: a52c4946e09d (Drive 1DfP6Y6Uj6pguicn4mgVPWiU2BYbOVm9p, ahora en Anteriores como «No laborales (TFJA) - corte 05-10-2026.xlsx»). Sustituida el 09/12/2026 19:56 por 19513e069826 (correcciones de la auditoría).",
       "legal_validation_implied": false,
       "derived_from": "no_laborales_tfja-a52c4946e09d",
       "sources_of_version": [
@@ -4674,8 +4674,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -4689,7 +4689,7 @@
         "Bitácora"
       ],
       "historical_only": false,
-      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hoja «Cotejo Liverpool» (50 filas; vistas VIVOS/GANADOS/PERDIDOS sustituidas por el filtro de Estado: 9/33/9). Sin fuentes nuevas. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: 531091b888bb (Drive 1H2iBvrk6KP_8rBJe2ean8dFH2JQy4I69, ahora en Anteriores como «Cotejo Grupo Liverpool.numbers»).",
+      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hoja «Cotejo Liverpool» (50 filas; vistas VIVOS/GANADOS/PERDIDOS sustituidas por el filtro de Estado: 9/33/9). Sin fuentes nuevas. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: 531091b888bb (Drive 1H2iBvrk6KP_8rBJe2ean8dFH2JQy4I69, ahora en Anteriores como «Cotejo Grupo Liverpool.numbers»). Sustituida el 09/12/2026 19:56 por 19513e069826 (correcciones de la auditoría).",
       "legal_validation_implied": false,
       "derived_from": "cotejo_liverpool-531091b888bb",
       "sources_of_version": [
@@ -4725,8 +4725,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -4740,7 +4740,7 @@
         "Bitácora"
       ],
       "historical_only": false,
-      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hoja «Cotejo acuses INDEP» (30 acuses de las dos hojas, con la hoja de origen). Folio ligado por número de expediente al maestro INDEP v40 (6562a9d5f2cc), los 30 localizados. Sin fuentes nuevas. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: d1c7da599e51 (Drive 13gaD7AQb9CgYcbA3EZVUs8WVA5yHidx1, ahora en Anteriores como «Cotejo acuses INDEP.xlsx»).",
+      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hoja «Cotejo acuses INDEP» (30 acuses de las dos hojas, con la hoja de origen). Folio ligado por número de expediente al maestro INDEP v40 (6562a9d5f2cc), los 30 localizados. Sin fuentes nuevas. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: d1c7da599e51 (Drive 13gaD7AQb9CgYcbA3EZVUs8WVA5yHidx1, ahora en Anteriores como «Cotejo acuses INDEP.xlsx»). Sustituida el 09/12/2026 19:56 por 19513e069826 (correcciones de la auditoría).",
       "legal_validation_implied": false,
       "derived_from": "cotejo_acuses_indep-d1c7da599e51",
       "sources_of_version": [
@@ -4776,6 +4776,57 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hoja «Archivo muerto» (78 registros); «Resumen por caja» y «Pendientes» pasan a la hoja «Resumen». Sin fuentes nuevas desde el 28/09/2026. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: 8305a4b41f43 (Drive 1ZHsaXeVr4o7Wg-K1yXure0MIvcXfRkjv, ahora en Anteriores como «Archivo muerto - Catálogo.xlsx»). Sustituida el 09/12/2026 19:56 por 19513e069826 (correcciones de la auditoría).",
+      "legal_validation_implied": false,
+      "derived_from": "archivo_muerto-8305a4b41f43",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "concentrado-19513e069826",
+      "family_id": "concentrado",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "size_bytes": 95686,
+      "snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-09T19:56:00-06:00",
+            "derived_from": "concentrado-0057efb95600"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1ueDFGnubNRzkaexyNbskcBke603Zp7vN",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
       "role": "current_snapshot",
       "current_for_family": true,
       "sheets": [
@@ -4791,9 +4842,213 @@
         "Bitácora"
       ],
       "historical_only": false,
-      "scope_note": "Libro único de las cinco familias que no son INDEP ni TFCA, pedido por Emi el 09/12/2026. Hoja «Archivo muerto» (78 registros); «Resumen por caja» y «Pendientes» pasan a la hoja «Resumen». Sin fuentes nuevas desde el 28/09/2026. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Tabla anterior: 8305a4b41f43 (Drive 1ZHsaXeVr4o7Wg-K1yXure0MIvcXfRkjv, ahora en Anteriores como «Archivo muerto - Catálogo.xlsx»).",
+      "scope_note": "Segunda versión del libro único. Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919.",
       "legal_validation_implied": false,
-      "derived_from": "archivo_muerto-8305a4b41f43",
+      "derived_from": "concentrado-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "no_laborales_tfja-19513e069826",
+      "family_id": "no_laborales_tfja",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "size_bytes": 95686,
+      "snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-09T19:56:00-06:00",
+            "derived_from": "no_laborales_tfja-0057efb95600"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1ueDFGnubNRzkaexyNbskcBke603Zp7vN",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Segunda versión del libro único. Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919.",
+      "legal_validation_implied": false,
+      "derived_from": "no_laborales_tfja-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_liverpool-19513e069826",
+      "family_id": "cotejo_liverpool",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "size_bytes": 95686,
+      "snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-09T19:56:00-06:00",
+            "derived_from": "cotejo_liverpool-0057efb95600"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1ueDFGnubNRzkaexyNbskcBke603Zp7vN",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Segunda versión del libro único. Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919.",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_liverpool-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_acuses_indep-19513e069826",
+      "family_id": "cotejo_acuses_indep",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "size_bytes": 95686,
+      "snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-09T19:56:00-06:00",
+            "derived_from": "cotejo_acuses_indep-0057efb95600"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1ueDFGnubNRzkaexyNbskcBke603Zp7vN",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Segunda versión del libro único. Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919.",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_acuses_indep-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "archivo_muerto-19513e069826",
+      "family_id": "archivo_muerto",
+      "sha256": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "size_bytes": 95686,
+      "snapshot_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-09T19:56:00-06:00",
+            "derived_from": "archivo_muerto-0057efb95600"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1ueDFGnubNRzkaexyNbskcBke603Zp7vN",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Segunda versión del libro único. Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919.",
+      "legal_validation_implied": false,
+      "derived_from": "archivo_muerto-0057efb95600",
       "sources_of_version": [
         "concentrado-19013131d8dd",
         "no_laborales_tfja-a52c4946e09d",

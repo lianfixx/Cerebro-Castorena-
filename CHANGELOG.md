@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-09 · Libro único del despacho, segunda versión (correcciones de la auditoría)
+
+- Agente: Claude (subagente de la sesión con Emi; claude-fable-5-2)
+- Solicitud: agente principal de la sesión con Emi, 09/12/2026, tras la auditoría independiente del libro 0057efb95600 (encargo de Emi de las 19:27).
+- Cambios: `cerebro/fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx`, vigente para las cinco familias sin INDEP ni TFCA. Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919. Reporte de Drive rehecho y JSON del Panel regenerado; `cerebro/panel/SECCION_ASUNTOS.md` con el criterio de privacidad corregido.
+- Archivos: `cerebro/fuentes/asuntos_despacho/` (uno nuevo), `cerebro/evidencia/asuntos_despacho_2026-12-09_v2/`, `cerebro/panel/SECCION_ASUNTOS.md`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-09_1956.json` y este registro.
+- Verificación: cotejo 2,919/2,919; recalc 288 fórmulas sin errores; libro y JSON descargados de Drive con SHA-256 igual; JSON válido contra el esquema; validar_matriz.py (0 errores), auditar_hashes.py (CORRECTO), ia/test_guard.py (OK), ia/check_skill.py (compatible).
+- Pendiente: decisiones de Emi; leer la sentencia del 2373/25-EPI-01-10 y los PDF del 17432/26; Escritorio e iCloud.
+
 ## 2026-12-09 · Libro único de las tablas del despacho sin INDEP, con reporte y datos del Panel
 
 - Agente: Claude (subagente de la sesión con Emi; claude-opus-5-5)

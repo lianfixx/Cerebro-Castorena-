@@ -1,0 +1,101 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-09T19:56:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "adf7e72c",
+  "Agente": "Claude (subagente de la sesión con Emi; claude-fable-5-2)",
+  "motivo": "Correcciones pedidas por el agente principal de la sesión con Emi tras la auditoría independiente del libro único (09/12/2026), dentro del encargo de Emi de las 19:27.",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "lianfixx/INDEP main (reporte/datos/asignados_nuevos.json y reporte/APERSONAMIENTOS_0812.md, commit 5a48504)",
+      "maestro INDEP v40 (6562a9d5f2cc)",
+      "las cinco tablas anteriores"
+    ],
+    "no_accesibles": [
+      "PDF de la sentencia del 2373/25 y los dos PDF del 17432/26 (Drive del trabajo; no leídos)",
+      "Correo y Drive del despacho",
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-0057efb95600",
+    "no_laborales_tfja": "no_laborales_tfja-0057efb95600",
+    "cotejo_liverpool": "cotejo_liverpool-0057efb95600",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-0057efb95600",
+    "archivo_muerto": "archivo_muerto-0057efb95600"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-19513e069826",
+    "no_laborales_tfja": "no_laborales_tfja-19513e069826",
+    "cotejo_liverpool": "cotejo_liverpool-19513e069826",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-19513e069826",
+    "archivo_muerto": "archivo_muerto-19513e069826"
+  },
+  "hash_checks": {
+    "libro": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+    "drive_descargado": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+    "panel_json_drive": "7899eddf3b7cb1bae5c81f27e207f32cda142552eac3511b8d1a666a003e2552",
+    "cotejo": "2919/2919 celdas iguales",
+    "recalc": "288 fórmulas, 0 errores"
+  },
+  "changes": [
+    "Correcciones de la auditoría independiente del 09/12/2026 sobre el libro 0057efb95600 (sin pérdida de datos): No laborales con lo que registra el reporte INDEP (82701: alegatos con sello del 20/10/2026 y sentencia de la Sala del 09/11/2026, sin leer; 82702: antes CE-40/25-00031, recurso de inconformidad 1121/2026 y sentencia del recurso del IMSS, sin leer); Cotejo acuses con el estado del apersonamiento al 08/12/2026 del maestro INDEP v40 en lugar de «Cotejo concluido», e ID distinto para los dos acuses del 1303/2016; rótulo «Indicaciones del 11/11/2026 (lista de Emi)»; ID 6: los correos para firma se redactaron el 23/11, sin constancia de envío ni presentación; Bitácora con fecha del hecho real o «No consta». Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919.",
+    "Reporte Google Docs rehecho (DOCX con saltos de página, cuantías con formato de moneda, enlaces con el nombre del archivo, Liverpool y Archivo muerto en tablas compactas, «Qué pidió el licenciado» solo con lo atribuido a él).",
+    "JSON del Panel regenerado.",
+    "cerebro/panel/SECCION_ASUNTOS.md: criterio de privacidad coherente con la publicación del libro."
+  ],
+  "sincronizacion": [
+    {
+      "destino": "github",
+      "ruta": "cerebro/fuentes/asuntos_despacho/19513e069826_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "resultado": "sincronizado en este commit"
+    },
+    {
+      "destino": "drive",
+      "file_id": "1ueDFGnubNRzkaexyNbskcBke603Zp7vN",
+      "sha256_despues": "19513e0698260d4f528f15d3151b4ed331d6fca27183597e2a6455af9fb58716",
+      "resultado": "sincronizado (descargado y comparado)"
+    },
+    {
+      "destino": "drive_anteriores",
+      "resultado": "libro 0057efb95600, primer reporte, primer JSON y LÉEME anterior movidos con el conector"
+    },
+    {
+      "destino": "mac_escritorio",
+      "resultado": "pendiente",
+      "motivo": "Mac no enlazada"
+    },
+    {
+      "destino": "icloud",
+      "resultado": "pendiente",
+      "motivo": "Mac no enlazada"
+    }
+  ],
+  "dudas": [
+    "Siguen las del cierre 2026-12-09_1942.",
+    "No se revisó el historial git del reporte INDEP anterior a 115a1af (fichas 55 y 56): se usó asignados_nuevos.json vigente.",
+    "El reporte INDEP escribe «Tauro Plaza México» y la contraparte del 17432/26 como Consejo Consultivo Delegacional del IMSS y Subdelegación 8 San Ángel; se anotó junto a lo que dice el escrito fotografiado."
+  ],
+  "validacion": {
+    "validar_matriz.py": "0 errores",
+    "auditar_hashes.py": "CORRECTO",
+    "ia/test_guard.py": "OK",
+    "ia/check_skill.py": "compatible"
+  },
+  "proximo_paso": "Respuestas de Emi; leer la sentencia del 2373/25 y los PDF del 17432/26 cuando haya acceso; Escritorio e iCloud."
+}
