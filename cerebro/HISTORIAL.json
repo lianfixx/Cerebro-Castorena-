@@ -6867,8 +6867,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -6918,8 +6918,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -6969,8 +6969,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -7020,8 +7020,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -7071,6 +7071,57 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Décima versión del libro único (10/12/2026 14:10). Concentrado ID 16: lista completa del SISE del D.A. 229/2024 (11 acuerdos, último del 11/12/2025, sin sentencia). Cotejo contra efd2172b6b20: 6,624 celdas, 51 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v8/).",
+      "legal_validation_implied": false,
+      "derived_from": "archivo_muerto-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "concentrado-d1c5cb8e9e73",
+      "family_id": "concentrado",
+      "sha256": "d1c5cb8e9e73d673d1ba62d3be0bc1a25b5624b09e150aa761ee19b02904b503",
+      "size_bytes": 113630,
+      "snapshot_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T14:20:00-06:00",
+            "derived_from": "concentrado-af6e5197813c"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1koKK6XgPIhY-b1GMulEImCGI9PQ3ZNEu",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
       "role": "current_snapshot",
       "current_for_family": true,
       "sheets": [
@@ -7086,7 +7137,211 @@
         "Bitácora"
       ],
       "historical_only": false,
-      "scope_note": "Décima versión del libro único (10/12/2026 14:10). Concentrado ID 16: lista completa del SISE del D.A. 229/2024 (11 acuerdos, último del 11/12/2025, sin sentencia). Cotejo contra efd2172b6b20: 6,624 celdas, 51 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v8/).",
+      "scope_note": "Undécima versión del libro único (10/12/2026 14:20). Concentrado ID 16: D.A. 229/2024 turnado el 10/03/2025 a la ponencia de María del Rosario Hernández García con efectos de citación para sentencia; integraciones de 2024-2025; acceso electrónico ordenado el 11/12/2025. Cotejo contra af6e5197813c: 6,681 celdas, 61 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v9/).",
+      "legal_validation_implied": false,
+      "derived_from": "concentrado-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "no_laborales_tfja-d1c5cb8e9e73",
+      "family_id": "no_laborales_tfja",
+      "sha256": "d1c5cb8e9e73d673d1ba62d3be0bc1a25b5624b09e150aa761ee19b02904b503",
+      "size_bytes": 113630,
+      "snapshot_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T14:20:00-06:00",
+            "derived_from": "no_laborales_tfja-af6e5197813c"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1koKK6XgPIhY-b1GMulEImCGI9PQ3ZNEu",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Undécima versión del libro único (10/12/2026 14:20). Concentrado ID 16: D.A. 229/2024 turnado el 10/03/2025 a la ponencia de María del Rosario Hernández García con efectos de citación para sentencia; integraciones de 2024-2025; acceso electrónico ordenado el 11/12/2025. Cotejo contra af6e5197813c: 6,681 celdas, 61 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v9/).",
+      "legal_validation_implied": false,
+      "derived_from": "no_laborales_tfja-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_liverpool-d1c5cb8e9e73",
+      "family_id": "cotejo_liverpool",
+      "sha256": "d1c5cb8e9e73d673d1ba62d3be0bc1a25b5624b09e150aa761ee19b02904b503",
+      "size_bytes": 113630,
+      "snapshot_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T14:20:00-06:00",
+            "derived_from": "cotejo_liverpool-af6e5197813c"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1koKK6XgPIhY-b1GMulEImCGI9PQ3ZNEu",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Undécima versión del libro único (10/12/2026 14:20). Concentrado ID 16: D.A. 229/2024 turnado el 10/03/2025 a la ponencia de María del Rosario Hernández García con efectos de citación para sentencia; integraciones de 2024-2025; acceso electrónico ordenado el 11/12/2025. Cotejo contra af6e5197813c: 6,681 celdas, 61 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v9/).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_liverpool-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_acuses_indep-d1c5cb8e9e73",
+      "family_id": "cotejo_acuses_indep",
+      "sha256": "d1c5cb8e9e73d673d1ba62d3be0bc1a25b5624b09e150aa761ee19b02904b503",
+      "size_bytes": 113630,
+      "snapshot_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T14:20:00-06:00",
+            "derived_from": "cotejo_acuses_indep-af6e5197813c"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1koKK6XgPIhY-b1GMulEImCGI9PQ3ZNEu",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Undécima versión del libro único (10/12/2026 14:20). Concentrado ID 16: D.A. 229/2024 turnado el 10/03/2025 a la ponencia de María del Rosario Hernández García con efectos de citación para sentencia; integraciones de 2024-2025; acceso electrónico ordenado el 11/12/2025. Cotejo contra af6e5197813c: 6,681 celdas, 61 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v9/).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_acuses_indep-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "archivo_muerto-d1c5cb8e9e73",
+      "family_id": "archivo_muerto",
+      "sha256": "d1c5cb8e9e73d673d1ba62d3be0bc1a25b5624b09e150aa761ee19b02904b503",
+      "size_bytes": 113630,
+      "snapshot_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/d1c5cb8e9e73_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T14:20:00-06:00",
+            "derived_from": "archivo_muerto-af6e5197813c"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1koKK6XgPIhY-b1GMulEImCGI9PQ3ZNEu",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Undécima versión del libro único (10/12/2026 14:20). Concentrado ID 16: D.A. 229/2024 turnado el 10/03/2025 a la ponencia de María del Rosario Hernández García con efectos de citación para sentencia; integraciones de 2024-2025; acceso electrónico ordenado el 11/12/2025. Cotejo contra af6e5197813c: 6,681 celdas, 61 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v9/).",
       "legal_validation_implied": false,
       "derived_from": "archivo_muerto-0057efb95600",
       "sources_of_version": [

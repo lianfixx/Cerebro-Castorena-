@@ -1,0 +1,66 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-10T14:20:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "89b8c08",
+  "Agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+  "motivo": "Emi, 10/12/2026 14:10: síntesis completas de los acuerdos 8 a 11 del D.A. 229/2024 y «actualiza por favor».",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "SISE D.A. 229/2024: síntesis 8 a 11"
+    ],
+    "no_accesibles": [
+      "expediente electrónico del D.A. 229/2024",
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-af6e5197813c",
+    "no_laborales_tfja": "no_laborales_tfja-af6e5197813c",
+    "cotejo_liverpool": "cotejo_liverpool-af6e5197813c",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-af6e5197813c",
+    "archivo_muerto": "archivo_muerto-af6e5197813c"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-d1c5cb8e9e73",
+    "no_laborales_tfja": "no_laborales_tfja-d1c5cb8e9e73",
+    "cotejo_liverpool": "cotejo_liverpool-d1c5cb8e9e73",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-d1c5cb8e9e73",
+    "archivo_muerto": "archivo_muerto-d1c5cb8e9e73"
+  },
+  "hash_checks": {
+    "libro": "d1c5cb8e9e73d673d1ba62d3be0bc1a25b5624b09e150aa761ee19b02904b503",
+    "drive_descargado": "d1c5cb8e9e73d673d1ba62d3be0bc1a25b5624b09e150aa761ee19b02904b503",
+    "cotejo": "6,681 celdas; 61 diferencias registradas",
+    "recalc": "0 errores"
+  },
+  "changes": [
+    "ID 16: turno del 10/03/2025 con citación para sentencia, ponencia e integraciones, acceso electrónico del 11/12/2025.",
+    "Reporte Google Docs: párrafo «Síntesis completas» en ID 16."
+  ],
+  "dudas": [
+    "Si el acceso electrónico ya está activo y con qué usuario."
+  ],
+  "sync": {
+    "github": "este commit",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Revisar el expediente electrónico; promoción para que se dicte sentencia, si el Licenciado la aprueba."
+}
