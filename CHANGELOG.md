@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-10 · Libro único af6e5197813c: D.A. 229/2024 de Preferencia en Deportes (ID 16)
+
+- Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+- Solicitud: Emi, 10/12/2026 14:04, captura del SISE del D.A. 229/2024.
+- Cambios: ID 16 (E, F, G, I); una fila en Fuentes y 4 en la Bitácora. Reporte de Google Docs: párrafo del SISE en ID 16. Libro vigente en Drive 19ZRQ3fSWexbCrdgsxikYT-2NKyl_XKLU; el anterior a Anteriores.
+- Archivos: `cerebro/fuentes/asuntos_despacho/`, `cerebro/evidencia/asuntos_despacho_2026-12-10_v8/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-10_1410.json` y este registro.
+- Verificación: cotejo 6,624 celdas (51 diferencias registradas); recalc sin errores; Drive con SHA-256 igual; validadores (ver commit).
+- Pendiente: síntesis 8 a 11; Panel; Escritorio e iCloud.
+
 ## 2026-12-10 · Libro único efd2172b6b20: Preferencia en Deportes (ID 16) y búsqueda del ID 15
 
 - Agente: Claude Code (sesión con Emi; claude-opus-5-5)

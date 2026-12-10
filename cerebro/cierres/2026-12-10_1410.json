@@ -1,0 +1,67 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-10T14:10:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "e319f65",
+  "Agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+  "motivo": "Emi, 10/12/2026 14:04: captura del SISE del D.A. 229/2024 (ID 16).",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "SISE D.A. 229/2024: lista de 11 acuerdos (resúmenes truncados)"
+    ],
+    "no_accesibles": [
+      "síntesis completas de los acuerdos 8 a 11",
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-efd2172b6b20",
+    "no_laborales_tfja": "no_laborales_tfja-efd2172b6b20",
+    "cotejo_liverpool": "cotejo_liverpool-efd2172b6b20",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-efd2172b6b20",
+    "archivo_muerto": "archivo_muerto-efd2172b6b20"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-af6e5197813c",
+    "no_laborales_tfja": "no_laborales_tfja-af6e5197813c",
+    "cotejo_liverpool": "cotejo_liverpool-af6e5197813c",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-af6e5197813c",
+    "archivo_muerto": "archivo_muerto-af6e5197813c"
+  },
+  "hash_checks": {
+    "libro": "af6e5197813c31a7eb560b69ace1ed14c62689df776d7eb9e45ef0a7bf5ceb6a",
+    "drive_descargado": "af6e5197813c31a7eb560b69ace1ed14c62689df776d7eb9e45ef0a7bf5ceb6a",
+    "cotejo": "6,624 celdas; 51 diferencias registradas",
+    "recalc": "0 errores"
+  },
+  "changes": [
+    "ID 16: lista completa del D.A. 229/2024; sin sentencia ni acuerdos en 2026.",
+    "Reporte Google Docs: segundo párrafo en ID 16."
+  ],
+  "dudas": [
+    "Si el asunto está turnado y a qué ponencia.",
+    "Si se concedió el acceso al expediente electrónico."
+  ],
+  "sync": {
+    "github": "este commit",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Leer las síntesis 8 a 11; valorar promoción para que se dicte sentencia."
+}
