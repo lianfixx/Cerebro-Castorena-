@@ -59,11 +59,11 @@
       "folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
       "parent_folder_id": "1ukWtDdOzdtMOaR9cGXkkuh2Ks-Ev-nrq",
       "cuenta": "emilianogarciamilla@gmail.com",
-      "estado": "sincronizado el 09/12/2026 19:14 (TFCA v13 e INDEP v40 subidas con nombre fijo y comprobadas por SHA-256 al descargarlas; las demás, sin cambio)",
-      "last_verified": "2026-12-09T19:14:00-06:00",
+      "estado": "sincronizado el 09/12/2026 19:42 (libro único 0057efb95600 de las cinco familias sin INDEP ni TFCA, comprobado por SHA-256 al descargarlo; TFCA v13 e INDEP v40 sin cambio)",
+      "last_verified": "2026-12-09T19:42:00-06:00",
       "subida": "Subidos los 6 archivos el 09/11/2026 por Muse con el conector de Google Drive; SHA-256 verificado descargando de vuelta de Drive. Falta el LÉEME (no está en GitHub, solo en el Escritorio).",
       "anteriores_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
-      "leeme_file_id": "1cOL7OFkbRR-osdGRm_C_se6i4c_7Ce8w",
+      "leeme_file_id": "1GmnivO-hrDfmH2RzJb0YKyJgOaD_KMak",
       "nota": "Segunda verificación independiente de Claude Code (15:38): descargó cada archivo de Drive y comprobó SHA-256 y tamaño. El LÉEME y la subcarpeta Anteriores los creó Claude con el conector. La carpeta hereda acceso «cualquier persona con el enlace puede ver» de «CASTORENA ABOGADOS »; Emi decidió conservarlo (09/11/2026 16:04).",
       "permisos_observados": {
         "anyoneWithLink": "reader",
@@ -84,7 +84,8 @@
         "16uEjTy1PmlK6GHvhO8eW_r_M5F2GUl98 (08/12/2026 16:56, en Anteriores)",
         "1chgzoEPW9obfGhBoETOMuFrSDvzU8nlu (08/12/2026 18:03, en Anteriores)",
         "1NjlcstNX_1M_qllyyT4G95EWMtqwCW6z (09/12/2026 18:07, en Anteriores)",
-        "1hdayR_QlL_FYSbL7_VMCbdCvMJCtUow3 (09/12/2026 18:10, en Anteriores)"
+        "1hdayR_QlL_FYSbL7_VMCbdCvMJCtUow3 (09/12/2026 18:10, en Anteriores)",
+        "1cOL7OFkbRR-osdGRm_C_se6i4c_7Ce8w (09/12/2026 19:14, en Anteriores)"
       ],
       "concentrado_2026_11_17": "Vigente 1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt (fe4026421a68), comprobado por SHA-256 al descargarlo. En Anteriores: 1CEqqyTQOa79F9L74tpKDsrKRfU4ZC0tX «versión del 03-11-2026» (7cbaad8795b9) y 1GdOYU1hsWzcFw7HQ-jd7GIBIkWRRX2ra «versión del 17-11-2026 17.40» (eca13064f3b1). El LÉEME de Drive no se modificó.",
       "concentrado_2026_11_17_id12": "No escrito en Drive por instrucción de Emi de hacer solo la parte de GitHub. Metadatos leídos con el conector el 17/11/2026 18:50: 1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt sigue con 82271 B (fe4026421a68). Pendiente: mover ese archivo a Anteriores como «Concentrado de Expedientes (versión del 17-11-2026 17.55).xlsx» y subir 19013131d8dd con el nombre fijo.",
@@ -98,7 +99,8 @@
       "nota_2026_12_08_1656": "INDEP v36 897f8c9bcf1c (13qMn--zvgUOd30bzJVKEdEOxurWbr0yN) y TFCA v11 f86f69a92369 (1Jwr8C6NXztBegf3c0VUatliFGFMLIFqB) con nombre fijo, verificadas por descarga; v35 y v10 en Anteriores con fecha y huella; LÉEME nuevo (16uEjTy1PmlK6GHvhO8eW_r_M5F2GUl98, SHA-256 a6e0e93efdf2…, verificado por descarga).",
       "nota_2026_12_08_1803": "INDEP v37 77e1610b3d66 (124nehLAi2RcD46A1x0J0II66cTsMFgHp) con nombre fijo, verificada por descarga; v36 en Anteriores con fecha y huella; LÉEME nuevo (1chgzoEPW9obfGhBoETOMuFrSDvzU8nlu, SHA-256 f79c57448606…, verificado por descarga). La TFCA v11 no cambia.",
       "nota_2026_12_09_1810": "TFCA v12 (11UXFOnEqFmrjngYAJYL1pV33nOQT2R7a) e INDEP v39 (1KR1pudbaDd2zN74JYzJQ0swG0I_sz035) con nombre fijo. A Anteriores: v11, v37, v38 (vigente unos minutos) y una compilación preliminar de la v12 sin las correcciones de la auditoría; LÉEME nuevo (d2ba9ea41e1f…), los dos anteriores a Anteriores. Todo descargado de vuelta con SHA-256 igual.",
-      "nota_2026_12_09_1914": "TFCA v13 (116iCFFQ6MIzvdsK5w_BMiccZ5msjFGeZ) e INDEP v40 (1OUd51mqctVw6JDlHn4wp5eYRbyZq4nW8) con nombre fijo; v12 y v39 a Anteriores; LÉEME nuevo (464d69761095…), el anterior a Anteriores. Todo descargado de vuelta con SHA-256 igual."
+      "nota_2026_12_09_1914": "TFCA v13 (116iCFFQ6MIzvdsK5w_BMiccZ5msjFGeZ) e INDEP v40 (1OUd51mqctVw6JDlHn4wp5eYRbyZq4nW8) con nombre fijo; v12 y v39 a Anteriores; LÉEME nuevo (464d69761095…), el anterior a Anteriores. Todo descargado de vuelta con SHA-256 igual.",
+      "libro_unico_2026_12_09": "Vigente 1toCI06Fpn53YkqGCL9omUIekPOKh5H09 «Castorena · Asuntos del despacho (sin INDEP).xlsx». Los cinco libros anteriores pasaron a Anteriores: el Concentrado con el conector (renombrado «Concentrado de Expedientes (versión del 17-11-2026, 19013131d8dd).xlsx»); No laborales, Cotejo Liverpool, Cotejo acuses INDEP y Archivo muerto desde el Drive web del box con la sesión de Emi (el conector no puede moverlos), con su nombre de siempre. En la misma carpeta: reporte Google Docs «Asuntos del despacho · Estado al 09/12/2026» (1j0PnrpacUej2v2jO6nI_HJYqEN0F_h8V_7jKJK3nwG4) y «Panel · asuntos del despacho (sin INDEP).json» (1VixDgaswPYDufrHaRNVXqud2dUNGld1j, SHA-256 ef48fe65e55d, solo en Drive por contener datos)."
     },
     {
       "id": "carpeta_maestra_indep",
@@ -130,24 +132,21 @@
   "vigentes": [
     {
       "family_id": "concentrado",
-      "nombre_fijo": "Concentrado de Expedientes.xlsx",
-      "sha256": "19013131d8ddfb28e335502d5f35f08511f1aa9a7140bb5111be226430fefcbb",
-      "size_bytes": 83339,
-      "drive_file_id": "1k6qUKiZqZG9_RWY_s4DHiLBvNbh0W7N0",
-      "drive_file_id_anterior": "1FqdCCTb8M96OmQiUD1mTaEXOCndHYBSt (fe4026421a68, ahora en Anteriores como «Concentrado de Expedientes (versión del 17-11-2026 17-55, fe4026421a68).xlsx»)",
+      "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "size_bytes": 93399,
+      "drive_file_id": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09",
+      "drive_file_id_anterior": "1k6qUKiZqZG9_RWY_s4DHiLBvNbh0W7N0 (19013131d8dd, ahora en Anteriores como «Concentrado de Expedientes (versión del 17-11-2026, 19013131d8dd).xlsx»)",
       "pendiente_destinos": {
-        "desde": "2026-11-17T19:05:00-06:00",
-        "sha256_que_aun_tienen": {
-          "mac_escritorio": "7cbaad8795b98452e5bd604fbec64c6eda1dfd8416cd76d2a50a7c29e030e748",
-          "icloud": "7cbaad8795b98452e5bd604fbec64c6eda1dfd8416cd76d2a50a7c29e030e748"
-        },
-        "mac_escritorio": "pendiente: Mac no enlazada (17/11/2026). Comprobar que el archivo siga siendo 7cbaad8795b9, moverlo a «2 · Anteriores» como «Concentrado de Expedientes (versión del 03-11-2026).xlsx» y copiar 19013131d8dd.",
-        "icloud": "pendiente: Mac no enlazada (17/11/2026). Mismo movimiento en «Castorena · Tablas vigentes» y su subcarpeta «Anteriores»."
+        "desde": "2026-12-09T19:42:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Mover la tabla anterior de esta familia a «2 · Anteriores» y copiar el libro único 0057efb95600 (una sola copia para las cinco familias).",
+        "icloud": "pendiente: Mac no enlazada. Mismo movimiento en «Castorena · Tablas vigentes» y «Anteriores»."
       },
       "drive_sincronizado": {
-        "fecha": "2026-12-08T05:43:00-06:00",
-        "sha256_verificado": "19013131d8dd (descargado de vuelta de Drive)"
-      }
+        "fecha": "2026-12-09T19:42:00-06:00",
+        "sha256_verificado": "0057efb95600 (descargado de vuelta de Drive)"
+      },
+      "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi)."
     },
     {
       "family_id": "indep",
@@ -189,37 +188,93 @@
     },
     {
       "family_id": "archivo_muerto",
-      "nombre_fijo": "Archivo muerto - Catálogo.xlsx",
-      "sha256": "8305a4b41f437522594615ff52b98436507b188ae81700b5ec2e71f0e6bb8272",
-      "size_bytes": 19348,
-      "drive_file_id": "1ZHsaXeVr4o7Wg-K1yXure0MIvcXfRkjv"
+      "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "size_bytes": 93399,
+      "drive_file_id": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09",
+      "drive_file_id_anterior": "1ZHsaXeVr4o7Wg-K1yXure0MIvcXfRkjv (8305a4b41f43, ahora en Anteriores como «Archivo muerto - Catálogo.xlsx»)",
+      "drive_sincronizado": {
+        "fecha": "2026-12-09T19:42:00-06:00",
+        "sha256_verificado": "0057efb95600 (descargado de vuelta de Drive)"
+      },
+      "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi).",
+      "pendiente_destinos": {
+        "desde": "2026-12-09T19:42:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Mover la tabla anterior de esta familia a «2 · Anteriores» y copiar el libro único 0057efb95600 (una sola copia para las cinco familias).",
+        "icloud": "pendiente: Mac no enlazada. Mismo movimiento en «Castorena · Tablas vigentes» y «Anteriores»."
+      }
     },
     {
       "family_id": "no_laborales_tfja",
-      "nombre_fijo": "No laborales (TFJA) - corte 05-10-2026.xlsx",
-      "sha256": "a52c4946e09d49ab0857937388d84d384190a83e6ba588592cc7c6f0d7b60ee5",
-      "size_bytes": 14027,
-      "drive_file_id": "1DfP6Y6Uj6pguicn4mgVPWiU2BYbOVm9p",
+      "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "size_bytes": 93399,
+      "drive_file_id": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09",
       "github_path": "cerebro/fuentes/no_laborales_tfja/a52c4946e09d_No_laborales_TFJA_hoja4_de_Control_de_expedientes_Junta_Especial_2_C_1_.xlsx",
-      "nota_2026_11_17": "Mismo archivo y SHA-256 que antes; solo se agregó en GitHub una copia en su propia carpeta. Drive, Escritorio e iCloud no necesitan cambio por esto (el nombre fijo ya es el de TFJA)."
+      "nota_2026_11_17": "Mismo archivo y SHA-256 que antes; solo se agregó en GitHub una copia en su propia carpeta. Drive, Escritorio e iCloud no necesitan cambio por esto (el nombre fijo ya es el de TFJA).",
+      "drive_file_id_anterior": "1DfP6Y6Uj6pguicn4mgVPWiU2BYbOVm9p (a52c4946e09d, ahora en Anteriores como «No laborales (TFJA) - corte 05-10-2026.xlsx»)",
+      "drive_sincronizado": {
+        "fecha": "2026-12-09T19:42:00-06:00",
+        "sha256_verificado": "0057efb95600 (descargado de vuelta de Drive)"
+      },
+      "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi).",
+      "pendiente_destinos": {
+        "desde": "2026-12-09T19:42:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Mover la tabla anterior de esta familia a «2 · Anteriores» y copiar el libro único 0057efb95600 (una sola copia para las cinco familias).",
+        "icloud": "pendiente: Mac no enlazada. Mismo movimiento en «Castorena · Tablas vigentes» y «Anteriores»."
+      }
     },
     {
       "family_id": "cotejo_liverpool",
-      "nombre_fijo": "Cotejo Grupo Liverpool.numbers",
-      "sha256": "531091b888bb89bda7ec7ec8952c7dd4560c134c95494d0faf639e90e652b884",
-      "size_bytes": 662565,
-      "drive_file_id": "1H2iBvrk6KP_8rBJe2ean8dFH2JQy4I69",
-      "drive_file_id_anterior": "1reRFm5xQEh2rkK66Rp2HjGOziaQRf2sk"
+      "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "size_bytes": 93399,
+      "drive_file_id": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09",
+      "drive_file_id_anterior": "1H2iBvrk6KP_8rBJe2ean8dFH2JQy4I69 (531091b888bb, ahora en Anteriores como «Cotejo Grupo Liverpool.numbers»)",
+      "drive_sincronizado": {
+        "fecha": "2026-12-09T19:42:00-06:00",
+        "sha256_verificado": "0057efb95600 (descargado de vuelta de Drive)"
+      },
+      "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi).",
+      "pendiente_destinos": {
+        "desde": "2026-12-09T19:42:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Mover la tabla anterior de esta familia a «2 · Anteriores» y copiar el libro único 0057efb95600 (una sola copia para las cinco familias).",
+        "icloud": "pendiente: Mac no enlazada. Mismo movimiento en «Castorena · Tablas vigentes» y «Anteriores»."
+      }
     },
     {
       "family_id": "cotejo_acuses_indep",
-      "nombre_fijo": "Cotejo acuses INDEP.xlsx",
-      "sha256": "d1c7da599e51c84329536b098531363fc71163fde236e8428c266150c9e1b4e8",
-      "size_bytes": 19925,
-      "drive_file_id": "13gaD7AQb9CgYcbA3EZVUs8WVA5yHidx1"
+      "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "size_bytes": 93399,
+      "drive_file_id": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09",
+      "drive_file_id_anterior": "13gaD7AQb9CgYcbA3EZVUs8WVA5yHidx1 (d1c7da599e51, ahora en Anteriores como «Cotejo acuses INDEP.xlsx»)",
+      "drive_sincronizado": {
+        "fecha": "2026-12-09T19:42:00-06:00",
+        "sha256_verificado": "0057efb95600 (descargado de vuelta de Drive)"
+      },
+      "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi).",
+      "pendiente_destinos": {
+        "desde": "2026-12-09T19:42:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Mover la tabla anterior de esta familia a «2 · Anteriores» y copiar el libro único 0057efb95600 (una sola copia para las cinco familias).",
+        "icloud": "pendiente: Mac no enlazada. Mismo movimiento en «Castorena · Tablas vigentes» y «Anteriores»."
+      }
     }
   ],
-  "fuera_de_familias": [],
+  "fuera_de_familias": [
+    {
+      "archivo": "Panel · asuntos del despacho (sin INDEP).json",
+      "drive_file_id": "1VixDgaswPYDufrHaRNVXqud2dUNGld1j",
+      "sha256": "ef48fe65e55dc932a8c9c51e0ce81cc6b6b1117cd5ecf5e94a8a7998d3dc449a",
+      "size_bytes": 247520,
+      "nota": "Datos del Panel generados del libro 0057efb95600. Solo en Drive (repositorio público); esquema en cerebro/panel/asuntos_despacho.schema.json."
+    },
+    {
+      "archivo": "Asuntos del despacho · Estado al 09/12/2026 (Google Docs)",
+      "drive_file_id": "1j0PnrpacUej2v2jO6nI_HJYqEN0F_h8V_7jKJK3nwG4",
+      "nota": "Reporte por familia y asunto, generado del libro 0057efb95600."
+    }
+  ],
   "anteriores_mac": [
     {
       "archivo": "Concentrado de Expedientes - versión inicial.xlsx",

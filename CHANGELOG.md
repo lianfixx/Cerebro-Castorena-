@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-09 · Libro único de las tablas del despacho sin INDEP, con reporte y datos del Panel
+
+- Agente: Claude (subagente de la sesión con Emi; claude-opus-5-5)
+- Solicitud: Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel».
+- Cambios: `cerebro/fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx`, vigente para Concentrado, No laborales (TFJA), Cotejo Liverpool, Cotejo acuses INDEP y Archivo muerto (versiones `<familia>-0057efb95600`). Diez hojas: Resumen, una por familia con diez columnas comunes y las propias sin cambios al final, «Concentrado · Visitas» (sustituye las 13 vistas por sede), «Concentrado · Fuentes», «Altas por confirmar» y «Bitácora». Novedades con fuente: Concentrado ID 5, 6 y 12; No laborales 82701 y 82702; folio INDEP v40 en el Cotejo acuses. `cerebro/panel/` con el esquema y la especificación de la sección del Panel (los datos, solo en Drive). En Drive: libro, reporte Google Docs, JSON del Panel y LÉEME nuevos; los cinco libros anteriores en Anteriores.
+- Archivos: `cerebro/fuentes/asuntos_despacho/`, `cerebro/evidencia/asuntos_despacho_2026-12-09/`, `cerebro/panel/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-09_1942.json` y este registro.
+- Verificación: cotejo celda por celda 2,919/2,919 iguales; recalc 288 fórmulas sin errores; libro y JSON descargados de Drive con SHA-256 igual; JSON validado contra su esquema; validar_matriz.py (0 errores, 0 avisos), auditar_hashes.py (CORRECTO), ia/test_guard.py (OK) e ia/check_skill.py (compatible).
+- Pendiente: decisiones de Emi (altas, ID 5 y 6, vigencia de No laborales, ID 24 a 34); Escritorio e iCloud; no se localizó un «Prompt Maestro» como documento.
+
 ## 2026-12-09 · TFCA v13 e INDEP v40 vigentes, en GitHub y en Drive
 
 - Agente: Claude (Opus 5.5, subagente de la sesión con Emi)

@@ -1,0 +1,80 @@
+{
+ "libro": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+ "sha256_libro": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+ "fuentes": {
+  "concentrado": "19013131d8ddfb28e335502d5f35f08511f1aa9a7140bb5111be226430fefcbb",
+  "archivo_muerto": "8305a4b41f437522594615ff52b98436507b188ae81700b5ec2e71f0e6bb8272",
+  "no_laborales_tfja": "a52c4946e09d49ab0857937388d84d384190a83e6ba588592cc7c6f0d7b60ee5",
+  "cotejo_acuses_indep": "d1c7da599e51c84329536b098531363fc71163fde236e8428c266150c9e1b4e8",
+  "cotejo_liverpool": "531091b888bb89bda7ec7ec8952c7dd4560c134c95494d0faf639e90e652b884"
+ },
+ "controles": {
+  "concentrado_principal": {
+   "celdas_comparadas": 381,
+   "iguales": 381,
+   "nota": ""
+  },
+  "concentrado_vistas": {
+   "celdas_comparadas": 215,
+   "iguales": 215,
+   "nota": "",
+   "filas_destino": 31
+  },
+  "concentrado_vistas_formulas": {
+   "celdas_comparadas": 155,
+   "iguales": 155,
+   "nota": "Fórmulas INDEX/MATCH de las vistas: se comprobó que su valor guardado es igual a la celda de Principal que leen; ese valor está en las columnas propias del Concentrado."
+  },
+  "concentrado_fuentes": {
+   "celdas_comparadas": 679,
+   "iguales": 679,
+   "nota": ""
+  },
+  "no_laborales_tfja": {
+   "celdas_comparadas": 32,
+   "iguales": 32,
+   "nota": ""
+  },
+  "cotejo_liverpool": {
+   "celdas_comparadas": 256,
+   "iguales": 256,
+   "nota": ""
+  },
+  "cotejo_liverpool_vistas": {
+   "celdas_comparadas": 6,
+   "iguales": 6,
+   "nota": "",
+   "VIVOS": 9,
+   "GANADOS": 33,
+   "PERDIDOS": 9
+  },
+  "cotejo_acuses_indep": {
+   "celdas_comparadas": 358,
+   "iguales": 358,
+   "nota": ""
+  },
+  "archivo_muerto": {
+   "celdas_comparadas": 792,
+   "iguales": 792,
+   "nota": ""
+  },
+  "archivo_muerto_resumen": {
+   "celdas_comparadas": 39,
+   "iguales": 39,
+   "nota": ""
+  },
+  "archivo_muerto_pendientes": {
+   "celdas_comparadas": 6,
+   "iguales": 6,
+   "nota": ""
+  }
+ },
+ "diferencias": [],
+ "resumen": {
+  "celdas_comparadas": 2919,
+  "iguales": 2919,
+  "diferencias": 0,
+  "resultado": "CORRECTO"
+ },
+ "generado": "2026-12-09T19:38:08-06:00"
+}

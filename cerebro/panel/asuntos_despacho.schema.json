@@ -1,0 +1,196 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "castorena-asuntos-despacho-panel-v1",
+ "title": "Panel · asuntos del despacho (sin INDEP)",
+ "description": "Datos para la sección «Asuntos del despacho» del Panel. El archivo con datos vive solo en Drive («Castorena · Tablas vigentes», «Panel · asuntos del despacho (sin INDEP).json»); este repositorio público guarda solo el esquema. Se genera del libro único con el script salidas.py; el Panel lo lee, no lo edita.",
+ "type": "object",
+ "required": [
+  "esquema",
+  "estado_al",
+  "fuente",
+  "familias",
+  "asuntos",
+  "altas_por_confirmar",
+  "bitacora",
+  "reglas"
+ ],
+ "properties": {
+  "esquema": {
+   "const": "castorena-asuntos-despacho-panel-v1"
+  },
+  "estado_al": {
+   "type": "string",
+   "format": "date"
+  },
+  "generado": {
+   "type": "string",
+   "description": "ISO 8601 con zona de Ciudad de México"
+  },
+  "fuente": {
+   "type": "object",
+   "required": [
+    "libro",
+    "sha256",
+    "drive_file_id"
+   ],
+   "properties": {
+    "libro": {
+     "type": "string"
+    },
+    "sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "drive_file_id": {
+     "type": "string"
+    },
+    "drive_url": {
+     "type": "string"
+    }
+   }
+  },
+  "familias": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "titulo",
+     "hoja",
+     "registros"
+    ],
+    "properties": {
+     "id": {
+      "enum": [
+       "concentrado",
+       "no_laborales_tfja",
+       "cotejo_liverpool",
+       "cotejo_acuses_indep",
+       "archivo_muerto",
+       "altas"
+      ]
+     },
+     "titulo": {
+      "type": "string"
+     },
+     "hoja": {
+      "type": "string"
+     },
+     "registros": {
+      "type": "integer"
+     },
+     "con_novedades": {
+      "type": "integer"
+     },
+     "con_pendiente": {
+      "type": "integer"
+     }
+    }
+   }
+  },
+  "asuntos": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/asunto"
+   }
+  },
+  "altas_por_confirmar": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/asunto"
+   }
+  },
+  "bitacora": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "fecha_captura": {},
+     "familia": {},
+     "id": {},
+     "campo": {},
+     "valor_anterior": {},
+     "valor_nuevo": {},
+     "fecha_hecho": {},
+     "fuente": {},
+     "nivel_evidencia": {},
+     "nota": {}
+    }
+   }
+  },
+  "reglas": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "$defs": {
+  "asunto": {
+   "type": "object",
+   "required": [
+    "id",
+    "expediente",
+    "partes",
+    "organo_sede",
+    "estado",
+    "ultimo_movimiento",
+    "proximo_paso",
+    "pendiente",
+    "fuente",
+    "enlace",
+    "propias",
+    "actualizado"
+   ],
+   "properties": {
+    "familia": {
+     "type": "string"
+    },
+    "id": {
+     "type": [
+      "string",
+      "integer"
+     ],
+     "description": "Concentrado: ID numérico con saltos; No laborales: folio; Liverpool: L01..L50; Acuses: «Orden n · folio»; Archivo muerto: caja-número; Altas: A1.."
+    },
+    "expediente": {
+     "type": "string",
+     "description": "Siempre texto; nunca convertir a número"
+    },
+    "partes": {
+     "type": "string"
+    },
+    "organo_sede": {
+     "type": "string"
+    },
+    "estado": {
+     "type": "string"
+    },
+    "ultimo_movimiento": {
+     "type": "string",
+     "description": "Fecha y hecho tal como constan; no es plazo"
+    },
+    "proximo_paso": {
+     "type": "string"
+    },
+    "pendiente": {
+     "type": "string"
+    },
+    "fuente": {
+     "type": "string"
+    },
+    "enlace": {
+     "type": "string"
+    },
+    "actualizado": {
+     "type": "boolean",
+     "description": "Tiene novedades registradas en la bitácora"
+    },
+    "propias": {
+     "type": "object",
+     "description": "Columnas propias de la tabla anterior, con su encabezado literal"
+    }
+   }
+  }
+ }
+}

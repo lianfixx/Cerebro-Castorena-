@@ -6,11 +6,11 @@
       "id": "archivo_muerto",
       "title": "Archivo muerto",
       "role": "Inventario físico; no cartera activa por inferencia",
-      "current_version_id": "archivo_muerto-8305a4b41f43",
+      "current_version_id": "archivo_muerto-0057efb95600",
       "current_library_url": "https://chatgpt.com/library?file_id=libfile_cd92ec8392c48191a35ec4c885982ead&account_id=personal",
-      "sha256": "8305a4b41f437522594615ff52b98436507b188ae81700b5ec2e71f0e6bb8272",
-      "current_sha256": "8305a4b41f437522594615ff52b98436507b188ae81700b5ec2e71f0e6bb8272",
-      "current_snapshot_path": "fuentes/archivo_muerto/8305a4b41f43_Catalogo_Archivo_Muerto.xlsx",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "registro de folder",
         "count": 78,
@@ -26,19 +26,26 @@
           "No se pudo contrastar con conversaciones anteriores: Personal Context informó que no está disponible.",
           "La fecha de carga del 3 de octubre no prueba actualización de los datos posterior al 28 de septiembre.",
           "No se obtuvo historial interno de versiones; los resultados mostraron version_id nulo."
-        ]
+        ],
+        "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hoja «Archivo muerto» (78 registros); «Resumen por caja» y «Pendientes» pasan a la hoja «Resumen». Sin fuentes nuevas desde el 28/09/2026. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora».",
+        "previous_current": "archivo_muerto-8305a4b41f43"
       },
-      "audit_path": "evidencia/archivo_muerto.json"
+      "audit_path": "evidencia/archivo_muerto.json",
+      "presentation": {
+        "libro": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+        "desde": "2026-12-09",
+        "hoja": "Archivo muerto"
+      }
     },
     {
       "id": "concentrado",
       "title": "Concentrado de expedientes",
       "role": "Tabla de control de 26 registros y vistas por sede; conservar ID y saltos.",
-      "current_version_id": "concentrado-19013131d8dd",
+      "current_version_id": "concentrado-0057efb95600",
       "current_library_url": null,
-      "sha256": "19013131d8ddfb28e335502d5f35f08511f1aa9a7140bb5111be226430fefcbb",
-      "current_sha256": "19013131d8ddfb28e335502d5f35f08511f1aa9a7140bb5111be226430fefcbb",
-      "current_snapshot_path": "fuentes/concentrado/19013131d8dd_Concentrado_de_Expedientes_2026-11-17_ID12.xlsx",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "registro de control",
         "count": 26,
@@ -80,11 +87,17 @@
         "newer_source": "Drive laboral 1YtT78mIRVDr_oZvkEVDyqBl0howya5R8, modificado 2026-11-03T20:10:28.721Z; revisión actual modificada 20:10:36.774Z por gcastorena.",
         "caution": "Mayor fecha del archivo Drive no vuelve superiores todos sus campos: conserva 19 registros y asociaciones históricas que el adjunto corrigió. Hay al menos una nota nueva relevante en ID12; requiere reconciliación posterior autorizada.",
         "update_2026_11_17": "Emi, 17/11/2026, sesión de Claude: pidió agregar al Concentrado más actualizado sus indicaciones numeradas 2 a 20, que coinciden uno a uno con los ID 2 a 20. Base verificada: 7cbaad8795b9 (vigente en GitHub y Drive). Columna N «INDICACIONES 17/11/2026» en Principal con las indicaciones de Emi para los ID 2 a 20 (texto literal; solo acentos y ortografía). Los ID 24 a 34 quedan vacíos. Columna I «Indicaciones 17/11/2026» en las 13 vistas por sede (INDEX/MATCH por ID a Principal!N). Fila 100 en «Fuentes y cotejo» con la procedencia. Nota de versión en Principal!A4. Ningún otro valor cambió (cotejo celda por celda contra 7cbaad8795b9). La hoja del despacho en Drive (1YtT78…) sigue idéntica a d527520672b8; su reconciliación (ID 12) continúa pendiente.",
-        "previous_current": "concentrado-fe4026421a68",
+        "previous_current": "concentrado-19013131d8dd",
         "update_2026_11_17_auditoria": "Auditoría por sede pedida por Emi (17/11/2026). Celdas de Principal: N6 (encabezado «INDICACIONES 11/11/2026»: la lista la escribió Emi el 11/11, correo a sí mismo), A4, G14 y K14 (ID 9: la audiencia del 13/11 ya pasó), G16, K16 y L16 (ID 11: instrucción cerrada por acuerdo de 06/03/2026, leído en fotografía), G17, K17 y L17 (ID 12: sesión del 13/11/2026, modifica y ampara; engrose pendiente), K31 (ID 33: nota de control, sin cambio de etapa). Vistas: I6 en las 13; TJACDMX D9 y E9; Colegiados 2321 E8; Juzgados 1950 E7. Fuentes y cotejo: fila 100 corregida y filas 101 a 104 nuevas. Niveles de evidencia: ID 11, documento leído; ID 12, video de la sesión y captura de Emi (no engrose); ID 33, pendiente de confirmar.",
-        "update_2026_11_17_id12": "ID 12 conciliado (Emi, 17/11/2026 18:48): sesión del 13/11/2026 del Décimo Tribunal Colegiado en Materia Administrativa del Primer Circuito, Magistrado Alfredo Enrique Báez López; por unanimidad modifica la sentencia y mantiene el amparo; en espera del engrose para conocer los efectos y el monto a devolver. La nota de Drive (Hoja1!Q17, «viernes 6» y «Penmdiente memorando») y la de la base (regreso 29 o 30/10) quedan como antecedente superado, citadas literalmente. Se retiró de K17 la frase «el memorándum fechado el 06/11 se preparó antes de la sesión» y se sustituyó por lo que consta: el memorándum se preparó el 05/11/2026 y lleva fecha 6 de noviembre de 2026; no consta su entrega. No se afirma qué fecha era el «viernes 6» de la nota. Celdas: Principal: A4 (nota de versión), G17 (etapa) y K17 (comentarios) del ID 12; vista Colegiados 2321: E8 (qué confirmar); Fuentes y cotejo: filas 105 (conciliación de notas) y 106 (memorándum) nuevas, tabla EvidenciaCLSR extendida a A6:G106. Ningún otro valor ni estilo cambió (cotejo celda por celda contra fe4026421a68); valores en caché de las vistas recalculados."
+        "update_2026_11_17_id12": "ID 12 conciliado (Emi, 17/11/2026 18:48): sesión del 13/11/2026 del Décimo Tribunal Colegiado en Materia Administrativa del Primer Circuito, Magistrado Alfredo Enrique Báez López; por unanimidad modifica la sentencia y mantiene el amparo; en espera del engrose para conocer los efectos y el monto a devolver. La nota de Drive (Hoja1!Q17, «viernes 6» y «Penmdiente memorando») y la de la base (regreso 29 o 30/10) quedan como antecedente superado, citadas literalmente. Se retiró de K17 la frase «el memorándum fechado el 06/11 se preparó antes de la sesión» y se sustituyó por lo que consta: el memorándum se preparó el 05/11/2026 y lleva fecha 6 de noviembre de 2026; no consta su entrega. No se afirma qué fecha era el «viernes 6» de la nota. Celdas: Principal: A4 (nota de versión), G17 (etapa) y K17 (comentarios) del ID 12; vista Colegiados 2321: E8 (qué confirmar); Fuentes y cotejo: filas 105 (conciliación de notas) y 106 (memorándum) nuevas, tabla EvidenciaCLSR extendida a A6:G106. Ningún otro valor ni estilo cambió (cotejo celda por celda contra fe4026421a68); valores en caché de las vistas recalculados.",
+        "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hojas «Concentrado», «Concentrado · Visitas» (sustituye las 13 vistas por sede) y «Concentrado · Fuentes». Novedades con fuente en ID 5, 6 y 12. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora»."
       },
-      "audit_path": "evidencia/concentrado.json"
+      "audit_path": "evidencia/concentrado.json",
+      "presentation": {
+        "libro": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+        "desde": "2026-12-09",
+        "hoja": "Concentrado"
+      }
     },
     {
       "id": "indep",
@@ -154,11 +167,11 @@
       "id": "no_laborales_tfja",
       "title": "No laborales (TFJA)",
       "role": "Asuntos no laborales de INDEP ante el TFJA; tabla separada que no suma a los 45 laborales ni los sustituye.",
-      "current_version_id": "no_laborales_tfja-a52c4946e09d",
+      "current_version_id": "no_laborales_tfja-0057efb95600",
       "current_library_url": null,
-      "sha256": "a52c4946e09d49ab0857937388d84d384190a83e6ba588592cc7c6f0d7b60ee5",
-      "current_sha256": "a52c4946e09d49ab0857937388d84d384190a83e6ba588592cc7c6f0d7b60ee5",
-      "current_snapshot_path": "fuentes/no_laborales_tfja/a52c4946e09d_No_laborales_TFJA_hoja4_de_Control_de_expedientes_Junta_Especial_2_C_1_.xlsx",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "folio no laboral",
         "count": 2,
@@ -173,19 +186,26 @@
         "authorization": "Emi, 04/11/2026, sesión de Claude Code: «Sí por favor» a incorporar «No laborales (TFJA)» como categoría.",
         "scope_decision": "Decisión de implementación del agente: familia separada con la hoja del 05/10/2026 como fuente; sin importar datos nuevos ni mezclarla con Concentrado o INDEP.",
         "overlap_check": "Ninguno de sus expedientes aparece en el Concentrado vigente; los folios no están en el maestro INDEP v21.",
-        "fuente_inequivoca_2026_11_17": "La fuente se copió byte a byte a fuentes/no_laborales_tfja/a52c4946e09d_No_laborales_TFJA_hoja4_de_Control_de_expedientes_Junta_Especial_2_C_1_.xlsx (mismo SHA-256 a52c4946e09d…, 14027 B). Solo cuenta la hoja «No laborales (TFJA)», A1:J6. El original fuentes/indep/a52c4946e09d_Control_de_expedientes_Junta_Especial_2_C_1_.xlsx sigue en su lugar, sin cambios, como antecedente INDEP (Junta Especial 2, Salas TFCA y Poder Judicial)."
+        "fuente_inequivoca_2026_11_17": "La fuente se copió byte a byte a fuentes/no_laborales_tfja/a52c4946e09d_No_laborales_TFJA_hoja4_de_Control_de_expedientes_Junta_Especial_2_C_1_.xlsx (mismo SHA-256 a52c4946e09d…, 14027 B). Solo cuenta la hoja «No laborales (TFJA)», A1:J6. El original fuentes/indep/a52c4946e09d_Control_de_expedientes_Junta_Especial_2_C_1_.xlsx sigue en su lugar, sin cambios, como antecedente INDEP (Junta Especial 2, Salas TFCA y Poder Judicial).",
+        "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hoja «No laborales (TFJA)». Columnas comunes completadas con las altas ID 21 y 22 del Concentrado del 13/10/2026 (4a810a1f82e3): 17432/26-17-09-3, Novena Sala Regional CDMX; Tauroplaza México vs. IMPI, INDEP tercero interesado. Vigencia y responsable siguen por confirmar. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora».",
+        "previous_current": "no_laborales_tfja-a52c4946e09d"
       },
-      "audit_path": "cierres/2026-11-04_1644.json"
+      "audit_path": "cierres/2026-11-04_1644.json",
+      "presentation": {
+        "libro": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+        "desde": "2026-12-09",
+        "hoja": "No laborales (TFJA)"
+      }
     },
     {
       "id": "cotejo_liverpool",
       "title": "Cotejo Grupo Liverpool",
       "role": "Cotejo físico de expedientes de empresas del Grupo Liverpool (Liverpool, Suburbia, Moda Joven Sfera, IMPCECO, ADCON/ADCONINS) clasificados en vivos, ganados y perdidos. Familia separada: no suma al Concentrado ni a INDEP.",
-      "current_version_id": "cotejo_liverpool-531091b888bb",
+      "current_version_id": "cotejo_liverpool-0057efb95600",
       "current_library_url": null,
-      "sha256": "531091b888bb89bda7ec7ec8952c7dd4560c134c95494d0faf639e90e652b884",
-      "current_sha256": "531091b888bb89bda7ec7ec8952c7dd4560c134c95494d0faf639e90e652b884",
-      "current_snapshot_path": "fuentes/cotejo_liverpool/531091b888bb_Cotejo_Grupo_Liverpool.numbers",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "fila de expediente en la hoja de cotejo",
         "count": 50,
@@ -204,19 +224,26 @@
         "not_proven": [
           "No consta si existe una versión posterior en otro lugar.",
           "No consta quién hizo el cotejo físico ni su fecha."
-        ]
+        ],
+        "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hoja «Cotejo Liverpool» (50 filas; vistas VIVOS/GANADOS/PERDIDOS sustituidas por el filtro de Estado: 9/33/9). Sin fuentes nuevas. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora».",
+        "previous_current": "cotejo_liverpool-531091b888bb"
       },
-      "audit_path": "cierres/2026-11-09_1630.json"
+      "audit_path": "cierres/2026-11-09_1630.json",
+      "presentation": {
+        "libro": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+        "desde": "2026-12-09",
+        "hoja": "Cotejo Liverpool"
+      }
     },
     {
       "id": "cotejo_acuses_indep",
       "title": "Cotejo acuses INDEP",
       "role": "Cotejo de acuses de la Oficialía de Partes Común de las Juntas Especiales (JFCA) contra el control INDEP, hoja Junta Especial 2. Evidencia auxiliar vinculada por asunto al maestro INDEP: no suma asuntos ni sustituye al maestro.",
-      "current_version_id": "cotejo_acuses_indep-d1c7da599e51",
+      "current_version_id": "cotejo_acuses_indep-0057efb95600",
       "current_library_url": null,
-      "sha256": "d1c7da599e51c84329536b098531363fc71163fde236e8428c266150c9e1b4e8",
-      "current_sha256": "d1c7da599e51c84329536b098531363fc71163fde236e8428c266150c9e1b4e8",
-      "current_snapshot_path": "fuentes/cotejo_acuses_indep/d1c7da599e51_Cotejo_acuses_INDEP_2026-10-15.xlsx",
+      "sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_sha256": "0057efb95600357a7654600f37345861607ebef14a73c56e17840fe8361bc621",
+      "current_snapshot_path": "fuentes/asuntos_despacho/0057efb95600_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
       "universo": {
         "unit": "acuse fotografiado",
         "by_sheet_literal": {
@@ -231,9 +258,16 @@
         "basis": "Única versión localizada: «Cotejo_acuses_INDEP_2026-10-15.xlsx» del Escritorio de Emi (modificado 22/10/2026 10:35); idéntica a la copia de iCloud Drive del mismo nombre.",
         "not_proven": [
           "No se cotejó otra vez contra el maestro INDEP vigente (21); el cotejo original se hizo contra el control de octubre."
-        ]
+        ],
+        "update_2026_12_09_libro_unico": "Emi, 09/12/2026 19:27: «Actualicemos las demás tablas, de los asuntos que tenemos aparte […] actualizar mis tablas que ya habíamos hecho, además de simplificarlas, porque es muy tedioso tener varios libros […] su reporte aparte […] agrega su sección correspondiente en el Panel». Hoja «Cotejo acuses INDEP» (30 acuses de las dos hojas, con la hoja de origen). Folio ligado por número de expediente al maestro INDEP v40 (6562a9d5f2cc), los 30 localizados. Sin fuentes nuevas. Cotejo celda por celda contra las cinco tablas anteriores: 2,919 de 2,919 celdas iguales (evidencia/asuntos_despacho_2026-12-09/cotejo_celda_por_celda.json). Las columnas propias de la tabla anterior se copiaron sin cambios al final de cada hoja; las novedades van en las columnas comunes y en «Bitácora».",
+        "previous_current": "cotejo_acuses_indep-d1c7da599e51"
       },
-      "audit_path": "cierres/2026-11-09_1610.json"
+      "audit_path": "cierres/2026-11-09_1610.json",
+      "presentation": {
+        "libro": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+        "desde": "2026-12-09",
+        "hoja": "Cotejo acuses INDEP"
+      }
     }
   ],
   "pending_categories": [],
@@ -262,7 +296,8 @@
       "family_id": "no_laborales_tfja",
       "state": "pendiente",
       "detail": "Confirmar si los folios 82701 y 82702 siguen vigentes y quién los lleva: la fuente es un corte del 05/10/2026 y el control INDEP operativo ya no los incluye.",
-      "caution": "No inferir estado procesal ni actualizar desde boletines laborales."
+      "caution": "No inferir estado procesal ni actualizar desde boletines laborales.",
+      "note_2026_12_09": "Número completo, Sala y partes ya constan en el libro único (altas ID 21 y 22 del Concentrado del 13/10/2026). Sigue pendiente confirmar vigencia y quién los lleva."
     },
     {
       "family_id": "tfca",
@@ -289,6 +324,13 @@
       },
       "resolved_at": "2026-12-01T22:00:00-06:00",
       "decision": "Emi decidió el 01/12/2026 que se publique todo en el Cerebro («sí o sí, hazme caso»). La copia quedó en fuentes/tfca/4cbae1e5e265_Expedientes_TFCA_y_San_Lazaro.xlsx y es la vigente de la familia."
+    },
+    {
+      "id": "altas_por_confirmar_2026_12_09",
+      "state": "pendiente",
+      "registered_at": "2026-12-09T19:42:00-06:00",
+      "detail": "Cinco posibles altas en la hoja «Altas por confirmar» del libro 0057efb95600: juicio en línea TFJA 0134-2024-02-C-09-12-01-02-L (Décimo Segunda Sala); TJ/I-113803/2026 (TJACDMX, Distribuidora Liverpool); COPRED/CAyE/Q-79-2026 (retirada del Concentrado tras el 13/10); carpeta «FICTA 2.0» (¿ID 33?); tabla STATUS_LIVERPOOL_21_septiembre_2026.xlsx como fuente candidata.",
+      "caution": "No incorporar sin decisión de Emi. Los nombres de personas físicas nuevas solo constan en el reporte de Drive."
     }
   ],
   "identity_rules": {
