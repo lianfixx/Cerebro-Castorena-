@@ -1,0 +1,67 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-10T12:25:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "1f93d33",
+  "Agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+  "motivo": "Emi, 10/12/2026 12:21: foto del acuse del escrito de firmeza (Sala 11) con «actualiza […] ten link del acuse en drive (súbelo) en reporte».",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "fotografía del acuse, pág. 1",
+      "Boletín Jurisdiccional TFJA por expediente 4865/24-17-11-5 (10/12/2026)"
+    ],
+    "no_accesibles": [
+      "páginas siguientes del escrito",
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-1c44364af3ca",
+    "no_laborales_tfja": "no_laborales_tfja-1c44364af3ca",
+    "cotejo_liverpool": "cotejo_liverpool-1c44364af3ca",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-1c44364af3ca",
+    "archivo_muerto": "archivo_muerto-1c44364af3ca"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-76d494c81404",
+    "no_laborales_tfja": "no_laborales_tfja-76d494c81404",
+    "cotejo_liverpool": "cotejo_liverpool-76d494c81404",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-76d494c81404",
+    "archivo_muerto": "archivo_muerto-76d494c81404"
+  },
+  "hash_checks": {
+    "libro": "76d494c81404888468396213b55b5e329fd8f4dc226dcff1a04044bcee2890b8",
+    "drive_descargado": "76d494c81404888468396213b55b5e329fd8f4dc226dcff1a04044bcee2890b8",
+    "acuse_jpg": "0036941072b1327439b8b1152c15309fc85b5d0c56eec4aad541d149c5c7567e",
+    "cotejo": "6,282 celdas; 53 diferencias registradas",
+    "recalc": "0 errores"
+  },
+  "changes": [
+    "ID 6: escrito de firmeza presentado el 30/11/2026 12:32; sin acuerdo al 10/12; promoción al Colegiado pendiente; acuse en Drive y enlazado en el libro (J12, Fuentes) y en el reporte de Google Docs (novedad y Enlaces)."
+  ],
+  "dudas": [
+    "Solo se fotografió la primera página del escrito."
+  ],
+  "sync": {
+    "github": "este commit",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Revisar el Boletín TFJA hasta el acuerdo; presentar la promoción al Sexto Colegiado."
+}

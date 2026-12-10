@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-10 · Libro único 76d494c81404: acuse de firmeza de Visión Comercial (ID 6)
+
+- Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+- Solicitud: Emi, 10/12/2026 12:21, con la foto del acuse: «actualiza y faltaría meter el del colegiado […] ten link del acuse en drive (súbelo) en reporte».
+- Cambios: ID 6 (F, G, I, J); una fila en Fuentes y 4 en la Bitácora. Acuse subido a la carpeta del asunto en Drive (1Pe1wwequT0K5Adq5mQ0QU8ZygmhpCDcJ) y copia en evidencia. Reporte de Google Docs: novedad del 10/12 y enlace al acuse en ID 6. Libro vigente en Drive 1-BckdtoU73IdxWHuQij7cALafMyaZfV8; el anterior a Anteriores.
+- Archivos: `cerebro/fuentes/asuntos_despacho/`, `cerebro/evidencia/asuntos_despacho_2026-12-10_v3/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-10_1225.json` y este registro.
+- Verificación: cotejo 6,282 celdas (53 diferencias registradas); recalc sin errores; Drive con SHA-256 igual; validadores (ver commit).
+- Pendiente: promoción al Sexto Colegiado; regenerar el resto del reporte y el Panel; Escritorio e iCloud.
+
 ## 2026-12-10 · Libro único 1c44364af3ca: ADR 6989/2026 desechado (ID 3)
 
 - Agente: Claude Code (sesión con Emi; claude-opus-5-5)
