@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-10 · Libro único e71e121e2cfb: Alamillo (D.A. 564/2026) y Farmacias Moga
+
+- Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+- Solicitud: Emi, 10/12/2026 11:43: «actualiza por favor», con dos capturas del SISE del D.A. 564/2026 y la confirmación de las 11:25 («Sí se entregó el memorándum fechado 11/11»).
+- Cambios: `cerebro/fuentes/asuntos_despacho/e71e121e2cfb_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx`, vigente para las cinco familias. ID 10: turno al magistrado presidente el 25/11/2026 (art. 183 Ley de Amparo) y alegatos de la tercero interesada el 17/11/2026; próximo paso, esperar el listado para sesión. ID 11: memorándum entregado (fecha no indicada). 7 cambios en la Bitácora y 2 filas en «Concentrado · Fuentes». Drive: vigente 1r368fpx85L8eeM4fTsGWcXX9QNRc_fgw; el anterior a Anteriores.
+- Archivos: `cerebro/fuentes/asuntos_despacho/` (uno nuevo), `cerebro/evidencia/asuntos_despacho_2026-12-10/` (capturas, script, bitácora y cotejo), `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-10_1145.json` y este registro.
+- Verificación: cotejo 6,158 celdas (88 diferencias, todas registradas); recalc 288 fórmulas sin errores; libro descargado de Drive con SHA-256 igual; validar_matriz.py (0 errores, 0 avisos), auditar_hashes.py (CORRECTO), ia/test_guard.py (OK).
+- Pendiente: quejoso y acto reclamado del D.A. 564/2026; fecha de entrega del memorándum; regenerar reporte y Panel; Escritorio e iCloud.
+
 ## 2026-12-09 · Libro único del despacho, segunda versión (correcciones de la auditoría)
 
 - Agente: Claude (subagente de la sesión con Emi; claude-fable-5-2)

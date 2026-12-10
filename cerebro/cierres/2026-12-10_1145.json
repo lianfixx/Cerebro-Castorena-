@@ -1,0 +1,72 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-10T11:45:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "20292261",
+  "Agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+  "motivo": "Emi, 10/12/2026 11:43: «actualiza por favor», tras compartir dos capturas del SISE del D.A. 564/2026 y confirmar a las 11:25 «Sí se entregó el memorándum fechado 11/11» (Farmacias Moga).",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "libro único 19513e069826 (GitHub main 20292261)",
+      "capturas del SISE del D.A. 564/2026 enviadas por Emi (autos 17/11 y 25/11/2026)",
+      "conversaciones previas de Claude sobre el Concentrado (búsqueda)"
+    ],
+    "no_accesibles": [
+      "demanda de amparo del D.A. 564/2026 (quejoso y acto reclamado no constan)",
+      "sentencia o proyecto del TJ/II-116305/2025",
+      "Escritorio e iCloud (Mac no enlazada)"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-19513e069826",
+    "no_laborales_tfja": "no_laborales_tfja-19513e069826",
+    "cotejo_liverpool": "cotejo_liverpool-19513e069826",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-19513e069826",
+    "archivo_muerto": "archivo_muerto-19513e069826"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-e71e121e2cfb",
+    "no_laborales_tfja": "no_laborales_tfja-e71e121e2cfb",
+    "cotejo_liverpool": "cotejo_liverpool-e71e121e2cfb",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-e71e121e2cfb",
+    "archivo_muerto": "archivo_muerto-e71e121e2cfb"
+  },
+  "hash_checks": {
+    "libro": "e71e121e2cfb247ecefbaad210a37526745cb6c52e93d81b337ad37f7c17ce1e",
+    "drive_descargado": "e71e121e2cfb247ecefbaad210a37526745cb6c52e93d81b337ad37f7c17ce1e",
+    "cotejo": "6,158 celdas comparadas; 88 diferencias, todas en celdas registradas (Concentrado E16, F16, G16, I16, G17; Visitas I13, I20; filas nuevas de Fuentes y Bitácora; rangos de fórmula y nota de fecha del Resumen)",
+    "recalc": "288 fórmulas, 0 errores"
+  },
+  "changes": [
+    "ID 10 (TJ/V-108513/2025, Juan Alamillo Ayala): D.A. 564/2026 turnado al magistrado presidente el 25/11/2026 (art. 183 Ley de Amparo); alegatos de la tercero interesada tenidos por formulados el 17/11/2026. Próximo paso: esperar listado para sesión.",
+    "ID 11 (Farmacias Moga): memorándum del 11/11/2026 entregado, según Emi; fecha de entrega no indicada.",
+    "Drive: libro vigente 1r368fpx85L8eeM4fTsGWcXX9QNRc_fgw; el anterior 1ueDFGnubNRzkaexyNbskcBke603Zp7vN pasó a Anteriores."
+  ],
+  "dudas": [
+    "Quién promovió el D.A. 564/2026 y qué resolución reclama (por los acuerdos, la tercero interesada es la Tesorería: indica que el quejoso es Alamillo; no consta).",
+    "Fecha exacta de entrega del memorándum de Farmacias Moga.",
+    "Reporte de Google Docs, JSON del Panel y LÉEME siguen generados de 19513e069826."
+  ],
+  "sync": {
+    "github": "este commit",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente: Mac no enlazada",
+    "icloud": "pendiente: Mac no enlazada"
+  },
+  "proximo_paso": "Revisar el SISE del D.A. 564/2026 hasta que se liste; preguntar a la Ponencia Cinco del TJACDMX por sentencia en el TJ/II-116305/2025; regenerar reporte y Panel en la próxima actualización."
+}
