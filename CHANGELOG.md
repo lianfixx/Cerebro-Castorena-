@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-09 · Cierre diario sin cambios
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: tarea programada diaria de la matriz Castorena.
+- Cambios: ninguno en las fuentes. INDEP v39, TFCA v12 y Concentrado 19013131d8dd siguen vigentes; la entrega 78 de INDEP sigue en ACTUAL.json y Drive coincide en tamaño y fecha con lo registrado.
+- Archivos: `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-09_1844.json` y este registro.
+- Pendiente: Escritorio e iCloud, al final.
+
 ## 2026-12-09 · TFCA v12 e INDEP v39 vigentes, en GitHub y en Drive
 
 - Agente: Claude (Opus 5.5, subagente de la sesión con Emi)
