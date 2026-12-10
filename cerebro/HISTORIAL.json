@@ -5592,8 +5592,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -5643,8 +5643,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -5694,8 +5694,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -5745,8 +5745,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -5796,6 +5796,57 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Quinta versión del libro único (10/12/2026 12:25). Concentrado ID 6 (Visión Comercial Deportiva, 4865/24-17-11-5): escrito de firmeza presentado en la Sala 11 del TFJA el 30/11/2026 12:32 (acuse, pág. 1, en Drive 1Pe1wwequT0K5Adq5mQ0QU8ZygmhpCDcJ); sin acuerdo publicado en el Boletín al 10/12/2026; promoción al Sexto Colegiado pendiente. Cotejo contra 1c44364af3ca: 6,282 celdas, 53 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v3/).",
+      "legal_validation_implied": false,
+      "derived_from": "archivo_muerto-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "concentrado-3126408f617d",
+      "family_id": "concentrado",
+      "sha256": "3126408f617d974cbb6682c33ee30dccadb80c3a34db48660eb87492c25693e4",
+      "size_bytes": 104601,
+      "snapshot_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:55:00-06:00",
+            "derived_from": "concentrado-76d494c81404"
+          },
+          {
+            "provider": "google_drive",
+            "id": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
       "role": "current_snapshot",
       "current_for_family": true,
       "sheets": [
@@ -5811,7 +5862,211 @@
         "Bitácora"
       ],
       "historical_only": false,
-      "scope_note": "Quinta versión del libro único (10/12/2026 12:25). Concentrado ID 6 (Visión Comercial Deportiva, 4865/24-17-11-5): escrito de firmeza presentado en la Sala 11 del TFJA el 30/11/2026 12:32 (acuse, pág. 1, en Drive 1Pe1wwequT0K5Adq5mQ0QU8ZygmhpCDcJ); sin acuerdo publicado en el Boletín al 10/12/2026; promoción al Sexto Colegiado pendiente. Cotejo contra 1c44364af3ca: 6,282 celdas, 53 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v3/).",
+      "scope_note": "Sexta versión del libro único (10/12/2026 12:55). Concentrado ID 9 (amparo indirecto 1189/2026, Luis Felipe de la Vega Keever): lista completa del SISE; audiencia del 13/11/2026 no celebrada; suspensión definitiva negada el 14/07/2026 y revisión del 05/08/2026; queja Q.A. (I-B) 316/2026 del 4.º TCC; remisión al Centro Auxiliar de la Primera Región el 08/12/2026 (AG-POAJ-032/2026). Cotejo contra 76d494c81404: 6,359 celdas, 82 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v4/).",
+      "legal_validation_implied": false,
+      "derived_from": "concentrado-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "no_laborales_tfja-3126408f617d",
+      "family_id": "no_laborales_tfja",
+      "sha256": "3126408f617d974cbb6682c33ee30dccadb80c3a34db48660eb87492c25693e4",
+      "size_bytes": 104601,
+      "snapshot_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:55:00-06:00",
+            "derived_from": "no_laborales_tfja-76d494c81404"
+          },
+          {
+            "provider": "google_drive",
+            "id": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Sexta versión del libro único (10/12/2026 12:55). Concentrado ID 9 (amparo indirecto 1189/2026, Luis Felipe de la Vega Keever): lista completa del SISE; audiencia del 13/11/2026 no celebrada; suspensión definitiva negada el 14/07/2026 y revisión del 05/08/2026; queja Q.A. (I-B) 316/2026 del 4.º TCC; remisión al Centro Auxiliar de la Primera Región el 08/12/2026 (AG-POAJ-032/2026). Cotejo contra 76d494c81404: 6,359 celdas, 82 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v4/).",
+      "legal_validation_implied": false,
+      "derived_from": "no_laborales_tfja-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_liverpool-3126408f617d",
+      "family_id": "cotejo_liverpool",
+      "sha256": "3126408f617d974cbb6682c33ee30dccadb80c3a34db48660eb87492c25693e4",
+      "size_bytes": 104601,
+      "snapshot_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:55:00-06:00",
+            "derived_from": "cotejo_liverpool-76d494c81404"
+          },
+          {
+            "provider": "google_drive",
+            "id": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Sexta versión del libro único (10/12/2026 12:55). Concentrado ID 9 (amparo indirecto 1189/2026, Luis Felipe de la Vega Keever): lista completa del SISE; audiencia del 13/11/2026 no celebrada; suspensión definitiva negada el 14/07/2026 y revisión del 05/08/2026; queja Q.A. (I-B) 316/2026 del 4.º TCC; remisión al Centro Auxiliar de la Primera Región el 08/12/2026 (AG-POAJ-032/2026). Cotejo contra 76d494c81404: 6,359 celdas, 82 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v4/).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_liverpool-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_acuses_indep-3126408f617d",
+      "family_id": "cotejo_acuses_indep",
+      "sha256": "3126408f617d974cbb6682c33ee30dccadb80c3a34db48660eb87492c25693e4",
+      "size_bytes": 104601,
+      "snapshot_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:55:00-06:00",
+            "derived_from": "cotejo_acuses_indep-76d494c81404"
+          },
+          {
+            "provider": "google_drive",
+            "id": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Sexta versión del libro único (10/12/2026 12:55). Concentrado ID 9 (amparo indirecto 1189/2026, Luis Felipe de la Vega Keever): lista completa del SISE; audiencia del 13/11/2026 no celebrada; suspensión definitiva negada el 14/07/2026 y revisión del 05/08/2026; queja Q.A. (I-B) 316/2026 del 4.º TCC; remisión al Centro Auxiliar de la Primera Región el 08/12/2026 (AG-POAJ-032/2026). Cotejo contra 76d494c81404: 6,359 celdas, 82 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v4/).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_acuses_indep-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "archivo_muerto-3126408f617d",
+      "family_id": "archivo_muerto",
+      "sha256": "3126408f617d974cbb6682c33ee30dccadb80c3a34db48660eb87492c25693e4",
+      "size_bytes": 104601,
+      "snapshot_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/3126408f617d_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:55:00-06:00",
+            "derived_from": "archivo_muerto-76d494c81404"
+          },
+          {
+            "provider": "google_drive",
+            "id": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Sexta versión del libro único (10/12/2026 12:55). Concentrado ID 9 (amparo indirecto 1189/2026, Luis Felipe de la Vega Keever): lista completa del SISE; audiencia del 13/11/2026 no celebrada; suspensión definitiva negada el 14/07/2026 y revisión del 05/08/2026; queja Q.A. (I-B) 316/2026 del 4.º TCC; remisión al Centro Auxiliar de la Primera Región el 08/12/2026 (AG-POAJ-032/2026). Cotejo contra 76d494c81404: 6,359 celdas, 82 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v4/).",
       "legal_validation_implied": false,
       "derived_from": "archivo_muerto-0057efb95600",
       "sources_of_version": [

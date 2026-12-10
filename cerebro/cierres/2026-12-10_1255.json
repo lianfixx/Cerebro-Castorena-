@@ -1,0 +1,70 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-10T12:55:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "3e6dda4",
+  "Agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+  "motivo": "Emi, 10/12/2026 12:51: «Actualiza por favor. Lee todo, analiza y razona», con la lista completa de acuerdos del SISE del amparo 1189/2026 y síntesis de los autos del 05/08, 19/08, 08/09 y 08/12/2026.",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "SISE 1189/2026: lista de 20 acuerdos y 4 síntesis (6 capturas)"
+    ],
+    "no_accesibles": [
+      "síntesis del acuerdo 4 (testimonio de la queja Q.A. (I-B) 316/2026)",
+      "número de la revisión incidental",
+      "juzgado auxiliar asignado",
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-76d494c81404",
+    "no_laborales_tfja": "no_laborales_tfja-76d494c81404",
+    "cotejo_liverpool": "cotejo_liverpool-76d494c81404",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-76d494c81404",
+    "archivo_muerto": "archivo_muerto-76d494c81404"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-3126408f617d",
+    "no_laborales_tfja": "no_laborales_tfja-3126408f617d",
+    "cotejo_liverpool": "cotejo_liverpool-3126408f617d",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-3126408f617d",
+    "archivo_muerto": "archivo_muerto-3126408f617d"
+  },
+  "hash_checks": {
+    "libro": "3126408f617d974cbb6682c33ee30dccadb80c3a34db48660eb87492c25693e4",
+    "drive_descargado": "3126408f617d974cbb6682c33ee30dccadb80c3a34db48660eb87492c25693e4",
+    "cotejo": "6,359 celdas; 82 diferencias registradas",
+    "recalc": "0 errores"
+  },
+  "changes": [
+    "ID 9: queja Q.A. (I-B) 316/2026; suspensión definitiva negada 14/07 y revisión 05/08; audiencia del 13/11 no celebrada; remisión al Centro Auxiliar el 08/12/2026.",
+    "Reporte Google Docs: novedades del 10/12 en ID 3, 9, 10 y 11 (ID 6 antes) y título con la nota."
+  ],
+  "dudas": [
+    "Sentido de la queja Q.A. (I-B) 316/2026.",
+    "Colegiado y número de la revisión incidental (probable 4.º TCC, no consta).",
+    "Por qué la Secretaría de Turismo rindió informe previo el 19/08, después de la suspensión definitiva (puede ser una ampliación o una autoridad nueva; no consta)."
+  ],
+  "sync": {
+    "github": "este commit",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Identificar el juzgado auxiliar; leer el acuerdo 4; identificar la revisión."
+}

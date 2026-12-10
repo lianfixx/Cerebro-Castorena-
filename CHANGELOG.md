@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-10 · Libro único 3126408f617d: amparo 1189/2026 (ID 9) y novedades en el reporte
+
+- Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+- Solicitud: Emi, 10/12/2026 12:51: «Actualiza por favor. Lee todo, analiza y razona», con la lista completa del SISE del 1189/2026.
+- Cambios: ID 9 (B, D, E, F, G, I) y Visitas I18; una fila en Fuentes y 7 en la Bitácora. Reporte de Google Docs: párrafos «Novedad 10/12/2026» en ID 3, 9, 10 y 11, y nota en el título. Libro vigente en Drive 193ATRuP_2QZh3uLhK7fVck3r_xP7aa25; el anterior a Anteriores.
+- Archivos: `cerebro/fuentes/asuntos_despacho/`, `cerebro/evidencia/asuntos_despacho_2026-12-10_v4/` (6 capturas, script, bitácora y cotejo), `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-10_1255.json` y este registro.
+- Verificación: cotejo 6,359 celdas (82 diferencias registradas); recalc sin errores; Drive con SHA-256 igual; validadores (ver commit).
+- Pendiente: juzgado auxiliar, sentido de la queja y número de la revisión; Panel; Escritorio e iCloud.
+
 ## 2026-12-10 · Libro único 76d494c81404: acuse de firmeza de Visión Comercial (ID 6)
 
 - Agente: Claude Code (sesión con Emi; claude-opus-5-5)
