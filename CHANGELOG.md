@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-09 · TFCA v13 e INDEP v40 vigentes, en GitHub y en Drive
+
+- Agente: Claude (Opus 5.5, subagente de la sesión con Emi)
+- Solicitud: agente principal de la sesión con Emi, 09/12/2026: tabla TFCA v13 con las aclaraciones de Emi de las 19:09 (1028/15 y 2638/16) e integración del maestro INDEP v40 de la entrega 79.
+- Cambios: `cerebro/fuentes/tfca/34862889b853_Expedientes_TFCA_y_San_Lazaro.xlsx` (v13: 30 celdas registradas con fuente, 2 filas nuevas en la Bitácora, sin cambios de estilo; ningún plazo calculado) y `cerebro/fuentes/indep/6562a9d5f2cc_Control_de_expedientes_Junta_Especial_2-4.xlsx` (v40, copia idéntica; sin dichos). Evidencia en `cerebro/evidencia/tfca_v13_2026-12-09/`. Drive «Castorena · Tablas vigentes»: TFCA v13 (116iCFFQ6MIzvdsK5w_BMiccZ5msjFGeZ) e INDEP v40 (1OUd51mqctVw6JDlHn4wp5eYRbyZq4nW8) con nombre fijo; v12 y v39 a Anteriores; LÉEME nuevo (1cOL7OFkbRR-osdGRm_C_se6i4c_7Ce8w). Carpeta maestra: 00 · TFCA v13 (1Abs5WrpAqQxPVVrU1uPYcxC7a_jl2XKh) y 02 · JFCA control v40 (1lRo7uqG1-lFp44gJX6X_4w9StacyuGCv); las anteriores, a la papelera.
+- Archivos: `cerebro/fuentes/tfca/` y `cerebro/fuentes/indep/` (uno nuevo en cada una), `cerebro/evidencia/tfca_v13_2026-12-09/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-09_1914.json` y este registro.
+- Verificación: v12 contra v13 celda por celda (0 diferencias sin registrar), PDF con encabezado «v13, 09/12/2026»; manifiesto de la entrega 79 verificado; `comparar_excel.py` (ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA, 4 celdas); archivos de Drive descargados de vuelta con SHA-256 igual; `validar_matriz.py` → aprobado; `auditar_hashes.py` → CORRECTO; `ia/test_guard.py` → aprobado.
+- Pendiente: que Emi confirme el 2638/16; Escritorio e iCloud, al final.
+
 ## 2026-12-09 · Cierre diario sin cambios
 
 - Agente: Claude Code (ejecución programada)

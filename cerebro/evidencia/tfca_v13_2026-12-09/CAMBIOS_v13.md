@@ -1,0 +1,129 @@
+# Cambios de la v12 (cd6060f3ca95) a la v13 · 09/12/2026
+
+Fuente: aclaraciones de Emi del 09/12/2026, 19:09 (FUENTE_dichos_Emi_2026-12-09_v2.md, entrega 79 de INDEP; maestro v40) y encargo del agente principal sobre el evento del calendario. Ningún plazo calculado.
+
+Misma estructura; ningún estilo cambiado. Encabezado y pie «v13, 09/12/2026». 30 celdas, todas registradas (incluye 2 filas nuevas de la Bitácora, 16 celdas con el estilo de la fila anterior; filtro A4:H50 → A4:H52). Hojas «Expedientes» y «San Lázaro» sin cambios.
+
+- 1028/15: la promoción que está en la Mesa 5 de Audiencias es nuestro escrito de apersonamiento; el presentado que consta es el del 14/10/2026 y el preparado el 01/12/2026 no consta presentado. El motivo de que el 2.º cuaderno esté en el área de amparos sigue sin conocerse.
+- 2638/16: se asienta por razonamiento (único 2638 de la cartera, ya en digitalización desde el 19/11/2026); Emi lo confirmará. El 11/01/2027 es la fecha del evento en su calendario, elegida por Claude; la Sala dijo «enero» sin día.
+
+- **Estado por expediente!G11**
+  - Antes: Tercera Sala. El 09/12/2026 el 2.º cuaderno lo tiene el área de amparos y la promoción pendiente está en la Mesa 5 de Audiencias (Emi: «El 2do cuaderno lo tiene el área de amparos / La promoción lo tiene la Mesa 5 de Audiencias»; no dijo cuál promoción). Antes, Archivo de Sala (20/10/2026). Audiencias en la mesa de la Lic. Alejandra Ortiz Castro (Boletín 7814).
+  - Después: Tercera Sala. El 09/12/2026 el 2.º cuaderno lo tiene el área de amparos y la promoción pendiente, que es nuestro escrito de apersonamiento (aclaración de Emi, 19:09: «La de nuestro escrito de apersonamiento»), está en la Mesa 5 de Audiencias (Emi: «El 2do cuaderno lo tiene el área de amparos / La promoción lo tiene la Mesa 5 de Audiencias»). El escrito presentado que consta es el del 14/10/2026. Antes, Archivo de Sala (20/10/2026). Audiencias en la mesa de la Lic. Alejandra Ortiz Castro (Boletín 7814).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Estado por expediente!K11**
+  - Antes: 20/10: «se solicitará para que se turne acuerdo; 4 semanas para acordar». 19/11: pasar en semana y media para ver si ya fue acordado. Hay otro apersonamiento preparado el 01/12/2026; su presentación está por confirmar.
+  - Después: 20/10: «se solicitará para que se turne acuerdo; 4 semanas para acordar». 19/11: pasar en semana y media para ver si ya fue acordado. Hay otro apersonamiento preparado el 01/12/2026; su presentación está por confirmar. El 09/12/2026 el escrito de apersonamiento estaba en la Mesa 5 de Audiencias, sin acuerdo conocido (aclaración de Emi, 19:09); el presentado que consta es el del 14/10/2026 y el preparado el 01/12/2026 no consta presentado.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Estado por expediente!O11**
+  - Antes: En la Mesa 5 de Audiencias: cuál es la promoción pendiente y si ya se acordó. En el área de amparos: por qué tiene el 2.º cuaderno. Acta de la audiencia de 19/11/2026; si se presentó la testigo; si se declaró desierta alguna prueba; nueva fecha; actuaciones posteriores al 08/07/2024; si ya se acordó el escrito. El licenciado pidió el acuerdo en la Sala (07/12).
+  - Después: En la Mesa 5 de Audiencias: pedir el acuerdo de nuestro escrito de apersonamiento. En el área de amparos: por qué tiene el 2.º cuaderno (motivo desconocido). Acta de la audiencia de 19/11/2026; si se presentó la testigo; si se declaró desierta alguna prueba; nueva fecha; actuaciones posteriores al 08/07/2024; si ya se acordó el escrito. El licenciado pidió el acuerdo en la Sala (07/12).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Estado por expediente!Q11**
+  - Antes: Informe del licenciado (30/11/2026); tabla de visitas 20/10; apuntes 19/11; Boletín TFCA. Control del licenciado (revisado el 07/12/2026). Emi, visita del 09/12/2026.
+  - Después: Informe del licenciado (30/11/2026); tabla de visitas 20/10; apuntes 19/11; Boletín TFCA. Control del licenciado (revisado el 07/12/2026). Emi, visita del 09/12/2026. Aclaración de Emi del 09/12/2026, 19:09.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Hoy · pendientes!E10**
+  - Antes: Mesa 5 de Audiencias: pedir el acuerdo de la promoción pendiente (Emi no dijo cuál). Área de amparos: preguntar por qué tiene el 2.º cuaderno. Pedir el acta de la audiencia del 19/11/2026: si se presentó la testigo y cuál es la nueva fecha. Pedir que se acuerde el apersonamiento presentado sin acuerdo (escrito del 14/10/2026; el licenciado preparó otro el 01/12).
+  - Después: Mesa 5 de Audiencias: pedir el acuerdo de nuestro escrito de apersonamiento (el presentado que consta es el del 14/10/2026). Área de amparos: preguntar por qué tiene el 2.º cuaderno. Pedir el acta de la audiencia del 19/11/2026: si se presentó la testigo y cuál es la nueva fecha.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Hoy · pendientes!G10**
+  - Antes: Visita del 19/11; Boletín 7814 y 7816; Control del licenciado (revisado el 07/12/2026); Emi, 09/12/2026
+  - Después: Visita del 19/11; Boletín 7814 y 7816; Control del licenciado (revisado el 07/12/2026); Emi, 09/12/2026 (aclaración de las 19:09)
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Estado por expediente!O18**
+  - Antes: ¿Ya salió de digitalización? Última actuación; si se acordó el escrito. Número del amparo terminado en 2021 y materia del juicio. Emi lo anotó como «2638/15» (sic); se asienta en el 2638/16 por ser el que estaba en digitalización, pero en la Octava Sala existe un 2638/15 ajeno (Granados Lince contra Nacional Financiera): confirmar con Emi.
+  - Después: ¿Ya salió de digitalización? Última actuación; si se acordó el escrito. Número del amparo terminado en 2021 y materia del juicio. Emi lo anotó como «2638/15» (sic); se asienta en el 2638/16 por razonamiento: es el único 2638 de la cartera y ya estaba en digitalización desde el 19/11/2026; el 2638/15 de la Octava Sala (Granados Lince contra Nacional Financiera) es ajeno. Emi lo confirmará después («Preguntaré después», 09/12/2026, 19:09).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Hoy · pendientes!E17**
+  - Antes: ¿Ya salió de digitalización? Última actuación. Número del amparo terminado en 2021 y materia del juicio. Emi lo anotó como «2638/15» (sic); se asienta en el 2638/16 por ser el que estaba en digitalización, pero en la Octava Sala existe un 2638/15 ajeno (Granados Lince contra Nacional Financiera): confirmar con Emi.
+  - Después: ¿Ya salió de digitalización? Última actuación. Número del amparo terminado en 2021 y materia del juicio. Emi lo anotó como «2638/15» (sic); se asienta en el 2638/16 por razonamiento: es el único 2638 de la cartera y ya estaba en digitalización desde el 19/11/2026; el 2638/15 de la Octava Sala (Granados Lince contra Nacional Financiera) es ajeno. Emi lo confirmará después («Preguntaré después», 09/12/2026, 19:09).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Estado por expediente!N18**
+  - Antes: Enero de 2027, sin día (Emi, 09/12: «Sigue en digitalización, dejé mis datos y volver en Enero.»). La indicación anterior, del 19/11, era antes de la 2.ª semana de diciembre.
+  - Después: Enero de 2027, sin día (Emi, 09/12: «Sigue en digitalización, dejé mis datos y volver en Enero.»). La indicación anterior, del 19/11, era antes de la 2.ª semana de diciembre. Evento en el calendario de Emi para volver el 11/01/2027: fecha elegida por Claude, no dicha por la Sala.
+  - Fuente: Encargo del agente principal (09/12/2026): evento en el calendario de Emi el 11/01/2027, fecha elegida por Claude
+- **Hoy · pendientes!F17**
+  - Antes: Enero de 2027, sin día (dicho el 09/12).
+  - Después: Enero de 2027, sin día (dicho el 09/12). Evento en el calendario de Emi el 11/01/2027 (fecha elegida por Claude).
+  - Fuente: Encargo del agente principal (09/12/2026): evento en el calendario de Emi el 11/01/2027, fecha elegida por Claude
+- **Estado por expediente!Q18**
+  - Antes: Apuntes 19/11. Emi, visita del 09/12/2026 (anotado «2638/15»).
+  - Después: Apuntes 19/11. Emi, visita del 09/12/2026 (anotado «2638/15»). Aclaración de Emi del 09/12/2026, 19:09.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Hoy · pendientes!G17**
+  - Antes: Visita del 19/11; Emi, 09/12/2026
+  - Después: Visita del 19/11; Emi, 09/12/2026 (aclaración de las 19:09)
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!A51**
+  - Antes: (vacía)
+  - Después: 09/12/2026
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!B51**
+  - Antes: (vacía)
+  - Después: TFCA · informado por Emi en el chat el 09/12 (19:09); no es visita
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!C51**
+  - Antes: (vacía)
+  - Después: Tercera Sala
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!D51**
+  - Antes: (vacía)
+  - Después: 1028/15
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!E51**
+  - Antes: (vacía)
+  - Después: Emi aclaró cuál es la promoción que está en la Mesa 5 de Audiencias: «La de nuestro escrito de apersonamiento».
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!F51**
+  - Antes: (vacía)
+  - Después: Es nuestro escrito de apersonamiento; el presentado que consta es el del 14/10/2026.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!G51**
+  - Antes: (vacía)
+  - Después: Pedir su acuerdo en la Mesa 5; por qué el 2.º cuaderno está en el área de amparos.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!H51**
+  - Antes: (vacía)
+  - Después: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!A52**
+  - Antes: (vacía)
+  - Después: 09/12/2026
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!B52**
+  - Antes: (vacía)
+  - Después: TFCA · informado por Emi en el chat el 09/12 (19:09); no es visita
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!C52**
+  - Antes: (vacía)
+  - Después: Octava Sala
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!D52**
+  - Antes: (vacía)
+  - Después: 2638/16 (Emi anotó «2638/15»)
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!E52**
+  - Antes: (vacía)
+  - Después: Sobre el número: «Preguntaré después, pero razona tú cuál es y no alucines.»
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!F52**
+  - Antes: (vacía)
+  - Después: Se asienta en el 2638/16: único 2638 de la cartera, ya en digitalización desde el 19/11/2026.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!G52**
+  - Antes: (vacía)
+  - Después: Emi lo confirmará. Volver en enero de 2027; evento en su calendario el 11/01/2027 (fecha elegida por Claude).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Bitácora de visitas!H52**
+  - Antes: (vacía)
+  - Después: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+  - Fuente: FUENTE_dichos_Emi_2026-12-09_v2.md (entrega 79 de INDEP): aclaraciones de Emi del 09/12/2026, 19:09, cita literal; maestro INDEP v40
+- **Estado por expediente!A2**
+  - Antes: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026); si el apersonamiento es electrónico y está acordado, también cuenta (Emi, 08/12/2026 11:54). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 09/12/2026 (v12): visitas del 02, 03 y 09/12, fotos del cuaderno del DT 1151/2025 y de la demanda del 4903/14 (09/12), lo que Emi informó por chat el 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.
+  - Después: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026); si el apersonamiento es electrónico y está acordado, también cuenta (Emi, 08/12/2026 11:54). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 09/12/2026 (v13): visitas del 02, 03 y 09/12, aclaraciones de Emi del 09/12 (19:09), fotos del cuaderno del DT 1151/2025 y de la demanda del 4903/14 (09/12), lo que Emi informó por chat el 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.
+  - Fuente: Versión de la tabla (v13, 09/12/2026)
+- **Hoy · pendientes!A2**
+  - Antes: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v12: 09/12/2026, con la visita de ese día y la compilación de apersonamientos del 08/12. «N.º» es el número del expediente en el reporte maestro.
+  - Después: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v13: 09/12/2026, con la visita de ese día, las aclaraciones de Emi de las 19:09 y la compilación de apersonamientos del 08/12. «N.º» es el número del expediente en el reporte maestro.
+  - Fuente: Versión de la tabla (v13, 09/12/2026)

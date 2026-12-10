@@ -1,0 +1,127 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-09T19:14:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "a2c3818",
+  "Agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
+  "motivo": "Encargo del 09/12/2026 (agente principal de la sesión con Emi): tabla TFCA v13 con las aclaraciones de Emi de las 19:09 e integración del maestro INDEP v40 (entrega 79).",
+  "scope": {
+    "families_reviewed": 2,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false,
+    "drive_modified_by_this_agent": true
+  },
+  "coverage": {
+    "github_matriz": "origin/main a2c3818",
+    "github_indep": "copia local main 5a29914 (entrega 79); solo lectura",
+    "drive": "conector de Google Drive con la cuenta personal (emilianogarciamilla@gmail.com)",
+    "no_accesibles": [
+      "Escritorio e iCloud: quedan para el final por indicación de Emi («al final va lo de iCloud»)",
+      "Library de ChatGPT"
+    ]
+  },
+  "versions_before": {
+    "indep": "indep-990447030618 (v39)",
+    "tfca": "tfca-cd6060f3ca95 (v12)"
+  },
+  "versions_after": {
+    "indep": "indep-6562a9d5f2cc (v40)",
+    "tfca": "tfca-34862889b853 (v13)",
+    "concentrado": "concentrado-19013131d8dd"
+  },
+  "hash_checks": {
+    "tfca": "34862889b85387100aa774176706a843c30ff0ae4f6c34d4ceefbbbef863b5ff, 78174 B: Drive vigentes (116iCFFQ6MIzvdsK5w_BMiccZ5msjFGeZ) y 00 (1Abs5WrpAqQxPVVrU1uPYcxC7a_jl2XKh), descargados de vuelta; v12 contra v13 celda por celda: 30 celdas registradas, 0 sin registrar, sin cambios de estilo",
+    "indep": "6562a9d5f2cc7184d2298eeedcaf608cf76adf48c35a9f38bbd852d96a73d9e9, 30408 B: igual a versiones/79_2026-12-09 de lianfixx/INDEP, en Drive vigentes (1OUd51mqctVw6JDlHn4wp5eYRbyZq4nW8) y en 02 · JFCA (1lRo7uqG1-lFp44gJX6X_4w9StacyuGCv), descargados de vuelta; manifiesto.py: MANIFIESTO_VERIFICADO (7 archivos); comparar_excel.py: ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA (4 celdas)",
+    "leeme": "1cOL7OFkbRR-osdGRm_C_se6i4c_7Ce8w, 464d697610955130280dd089ec189412c6ee0d885df4a5fbbccd313a16f7600c, descargado de vuelta"
+  },
+  "changes": [
+    {
+      "familia": "tfca",
+      "operacion": "nueva versión v13",
+      "antes": "cd6060f3ca95 (v12)",
+      "despues": "34862889b853 (v13)",
+      "detalle": "Aclaraciones de Emi de las 19:09 (1028/15 y 2638/16); 2 filas nuevas en la Bitácora. Evidencia en evidencia/tfca_v13_2026-12-09/."
+    },
+    {
+      "familia": "indep",
+      "operacion": "copia e índice del maestro v40",
+      "antes": "990447030618 (v39)",
+      "despues": "6562a9d5f2cc (v40)",
+      "detalle": "Copia idéntica por bytes de la entrega 79. Sin dichos."
+    }
+  ],
+  "sincronizacion": [
+    {
+      "destino": "github",
+      "archivo": "fuentes/tfca/34862889b853_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "github",
+      "archivo": "fuentes/indep/6562a9d5f2cc_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "drive",
+      "familia": "tfca",
+      "id": "116iCFFQ6MIzvdsK5w_BMiccZ5msjFGeZ",
+      "antes": "cd6060f3ca95 (11UXFOnEqFmrjngYAJYL1pV33nOQT2R7a, ahora en Anteriores)",
+      "despues": "34862889b853",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "drive",
+      "familia": "indep",
+      "id": "1OUd51mqctVw6JDlHn4wp5eYRbyZq4nW8",
+      "antes": "990447030618 (1KR1pudbaDd2zN74JYzJQ0swG0I_sz035, ahora en Anteriores)",
+      "despues": "6562a9d5f2cc",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "drive",
+      "archivo": "LÉEME - versiones vigentes.txt",
+      "id": "1cOL7OFkbRR-osdGRm_C_se6i4c_7Ce8w",
+      "antes": "1hdayR_QlL_FYSbL7_VMCbdCvMJCtUow3 (ahora en Anteriores)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "archivo": "00 · TFCA v13",
+      "id": "1Abs5WrpAqQxPVVrU1uPYcxC7a_jl2XKh",
+      "antes": "1G0tOKH6ShTTUdvsPFYkzucJkv96zljjA (v12, a la papelera)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "archivo": "02 · JFCA control v40",
+      "id": "1lRo7uqG1-lFp44gJX6X_4w9StacyuGCv",
+      "antes": "183cUxY3T_RP2opslp2qwgw16c14NTj4O (v39, a la papelera)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "mac_escritorio",
+      "resultado": "pendiente",
+      "motivo": "Emi, 08/12/2026: «al final va lo de iCloud»"
+    },
+    {
+      "destino": "icloud",
+      "resultado": "pendiente",
+      "motivo": "Emi, 08/12/2026: «al final va lo de iCloud»"
+    }
+  ],
+  "dudas": [
+    "2638/16: asentado por razonamiento; Emi lo confirmará.",
+    "11/01/2027 es la fecha del evento del calendario elegida por Claude; la Sala dijo «enero» sin día. Este agente no creó ni comprobó el evento.",
+    "1028/15: sigue sin conocerse por qué el 2.º cuaderno está en el área de amparos."
+  ],
+  "validacion": "validar_matriz.py, auditar_hashes.py e ia/test_guard.py antes del commit; resultado en CHANGELOG",
+  "proximo_paso": "Escritorio e iCloud al final; cierre diario."
+}
