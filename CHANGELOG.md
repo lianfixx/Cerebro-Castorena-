@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-10 · Libro único 864873bee124: amparo 1143/2024-I en cumplimiento (ID 14)
+
+- Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+- Solicitud: Emi, 10/12/2026 13:23: «qué hay en ese y podemos revisar en línea si hay novedades», con capturas del SISE.
+- Cambios: ID 14 (E, F, G, I) y Visitas I19; una fila en Fuentes y 5 en la Bitácora. Reporte de Google Docs: novedad en ID 14. Libro vigente en Drive 1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL; el anterior a Anteriores.
+- Archivos: `cerebro/fuentes/asuntos_despacho/`, `cerebro/evidencia/asuntos_despacho_2026-12-10_v6/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-10_1335.json` y este registro.
+- Verificación: cotejo 6,493 celdas (62 diferencias registradas); recalc sin errores; Drive con SHA-256 igual; validadores (ver commit).
+- Pendiente: respuesta de la autoridad; acuerdo 58; Panel; Escritorio e iCloud.
+
 ## 2026-12-10 · Libro único f2fe0fe73f05: Grupo Editorial FA-C (ID 13)
 
 - Agente: Claude Code (sesión con Emi; claude-opus-5-5)

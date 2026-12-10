@@ -6102,8 +6102,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -6153,8 +6153,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -6204,8 +6204,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -6255,8 +6255,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -6306,6 +6306,57 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Séptima versión del libro único (10/12/2026 13:05). Concentrado ID 13 (Grupo Editorial FA-C, 4805/23-17-01-1 y acumulado 2503/24-17-03-6): sentencia del 30/04/2025 firme desde el 13/06/2025 según el Boletín Jurisdiccional del TFJA; sin publicaciones posteriores. Cotejo contra 3126408f617d: 6,436 celdas, 83 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v5/).",
+      "legal_validation_implied": false,
+      "derived_from": "archivo_muerto-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "concentrado-864873bee124",
+      "family_id": "concentrado",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "snapshot_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T13:35:00-06:00",
+            "derived_from": "concentrado-f2fe0fe73f05"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
       "role": "current_snapshot",
       "current_for_family": true,
       "sheets": [
@@ -6321,7 +6372,211 @@
         "Bitácora"
       ],
       "historical_only": false,
-      "scope_note": "Séptima versión del libro único (10/12/2026 13:05). Concentrado ID 13 (Grupo Editorial FA-C, 4805/23-17-01-1 y acumulado 2503/24-17-03-6): sentencia del 30/04/2025 firme desde el 13/06/2025 según el Boletín Jurisdiccional del TFJA; sin publicaciones posteriores. Cotejo contra 3126408f617d: 6,436 celdas, 83 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v5/).",
+      "scope_note": "Octava versión del libro único (10/12/2026 13:35). Concentrado ID 14 (amparo 1143/2024-I, López Morales / Tirzo Medina): nuevo requerimiento previo a multa del 03/12/2026; quejas declaradas infundadas el 19/08/2026; manifestaciones del 09/09/2026. Cotejo contra f2fe0fe73f05: 6,493 celdas, 62 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v6/).",
+      "legal_validation_implied": false,
+      "derived_from": "concentrado-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "no_laborales_tfja-864873bee124",
+      "family_id": "no_laborales_tfja",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "snapshot_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T13:35:00-06:00",
+            "derived_from": "no_laborales_tfja-f2fe0fe73f05"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Octava versión del libro único (10/12/2026 13:35). Concentrado ID 14 (amparo 1143/2024-I, López Morales / Tirzo Medina): nuevo requerimiento previo a multa del 03/12/2026; quejas declaradas infundadas el 19/08/2026; manifestaciones del 09/09/2026. Cotejo contra f2fe0fe73f05: 6,493 celdas, 62 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v6/).",
+      "legal_validation_implied": false,
+      "derived_from": "no_laborales_tfja-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_liverpool-864873bee124",
+      "family_id": "cotejo_liverpool",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "snapshot_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T13:35:00-06:00",
+            "derived_from": "cotejo_liverpool-f2fe0fe73f05"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Octava versión del libro único (10/12/2026 13:35). Concentrado ID 14 (amparo 1143/2024-I, López Morales / Tirzo Medina): nuevo requerimiento previo a multa del 03/12/2026; quejas declaradas infundadas el 19/08/2026; manifestaciones del 09/09/2026. Cotejo contra f2fe0fe73f05: 6,493 celdas, 62 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v6/).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_liverpool-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_acuses_indep-864873bee124",
+      "family_id": "cotejo_acuses_indep",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "snapshot_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T13:35:00-06:00",
+            "derived_from": "cotejo_acuses_indep-f2fe0fe73f05"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Octava versión del libro único (10/12/2026 13:35). Concentrado ID 14 (amparo 1143/2024-I, López Morales / Tirzo Medina): nuevo requerimiento previo a multa del 03/12/2026; quejas declaradas infundadas el 19/08/2026; manifestaciones del 09/09/2026. Cotejo contra f2fe0fe73f05: 6,493 celdas, 62 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v6/).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_acuses_indep-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "archivo_muerto-864873bee124",
+      "family_id": "archivo_muerto",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "snapshot_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/864873bee124_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T13:35:00-06:00",
+            "derived_from": "archivo_muerto-f2fe0fe73f05"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Octava versión del libro único (10/12/2026 13:35). Concentrado ID 14 (amparo 1143/2024-I, López Morales / Tirzo Medina): nuevo requerimiento previo a multa del 03/12/2026; quejas declaradas infundadas el 19/08/2026; manifestaciones del 09/09/2026. Cotejo contra f2fe0fe73f05: 6,493 celdas, 62 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v6/).",
       "legal_validation_implied": false,
       "derived_from": "archivo_muerto-0057efb95600",
       "sources_of_version": [

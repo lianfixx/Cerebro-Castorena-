@@ -59,8 +59,8 @@
       "folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
       "parent_folder_id": "1ukWtDdOzdtMOaR9cGXkkuh2Ks-Ev-nrq",
       "cuenta": "emilianogarciamilla@gmail.com",
-      "estado": "sincronizado el 10/12/2026 13:05 (libro único f2fe0fe73f05, comprobado por SHA-256 al descargarlo). Reporte de Google Docs con novedades del 10/12 en ID 3, 6, 9, 10, 11 y 13; el resto del reporte y el JSON del Panel siguen generados de 19513e069826",
-      "last_verified": "2026-12-10T13:05:00-06:00",
+      "estado": "sincronizado el 10/12/2026 13:35 (libro único 864873bee124, comprobado por SHA-256 al descargarlo). Reporte de Google Docs con novedades del 10/12 en ID 3, 6, 9, 10, 11, 13 y 14; el resto del reporte y el JSON del Panel siguen generados de 19513e069826",
+      "last_verified": "2026-12-10T13:35:00-06:00",
       "subida": "Subidos los 6 archivos el 09/11/2026 por Muse con el conector de Google Drive; SHA-256 verificado descargando de vuelta de Drive. Falta el LÉEME (no está en GitHub, solo en el Escritorio).",
       "anteriores_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
       "leeme_file_id": "1lGjpwDxCM-6um1t4MvU0jfJkiNOgSxT5",
@@ -107,7 +107,8 @@
       "libro_unico_2026_12_10_id3": "Vigente 1CvU0QZYB6zO3D52l_Mpu8HSYU9J5qM7o (1c44364af3ca). A Anteriores: e71e121e2cfb (1r368fpx85L8eeM4fTsGWcXX9QNRc_fgw).",
       "libro_unico_2026_12_10_id6": "Vigente 1-BckdtoU73IdxWHuQij7cALafMyaZfV8 (76d494c81404). A Anteriores: 1c44364af3ca. Acuse 1Pe1wwequT0K5Adq5mQ0QU8ZygmhpCDcJ en la carpeta del asunto 1Htvv6g0rfSJYY4RkySWnbxD8kMB4S37P.",
       "libro_unico_2026_12_10_id9": "Vigente 193ATRuP_2QZh3uLhK7fVck3r_xP7aa25 (3126408f617d). A Anteriores: 76d494c81404.",
-      "libro_unico_2026_12_10_id13": "Vigente 1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g (f2fe0fe73f05). A Anteriores: 3126408f617d."
+      "libro_unico_2026_12_10_id13": "Vigente 1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g (f2fe0fe73f05). A Anteriores: 3126408f617d.",
+      "libro_unico_2026_12_10_id14": "Vigente 1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL (864873bee124). A Anteriores: f2fe0fe73f05."
     },
     {
       "id": "carpeta_maestra_indep",
@@ -140,18 +141,18 @@
     {
       "family_id": "concentrado",
       "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
-      "sha256": "f2fe0fe73f05a351b76a8aa47899b304cc005308ec54a39e0fa7d256d9c143d5",
-      "size_bytes": 107028,
-      "drive_file_id": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g",
-      "drive_file_id_anterior": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25 (3126408f617d, en Anteriores)",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "drive_file_id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
+      "drive_file_id_anterior": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g (f2fe0fe73f05, en Anteriores)",
       "pendiente_destinos": {
-        "desde": "2026-12-10T13:05:00-06:00",
-        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único f2fe0fe73f05.",
+        "desde": "2026-12-10T13:35:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único 864873bee124.",
         "icloud": "pendiente: Mac no enlazada."
       },
       "drive_sincronizado": {
-        "fecha": "2026-12-10T13:05:00-06:00",
-        "sha256_verificado": "f2fe0fe73f05 (descargado de vuelta de Drive)"
+        "fecha": "2026-12-10T13:35:00-06:00",
+        "sha256_verificado": "864873bee124 (descargado de vuelta de Drive)"
       },
       "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi).",
       "libro_unico_version_anterior": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09 (0057efb95600, en Anteriores como «Castorena · Asuntos del despacho (sin INDEP) (versión del 09-12-2026 19-42, 0057efb95600).xlsx»)"
@@ -197,18 +198,18 @@
     {
       "family_id": "archivo_muerto",
       "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
-      "sha256": "f2fe0fe73f05a351b76a8aa47899b304cc005308ec54a39e0fa7d256d9c143d5",
-      "size_bytes": 107028,
-      "drive_file_id": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g",
-      "drive_file_id_anterior": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25 (3126408f617d, en Anteriores)",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "drive_file_id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
+      "drive_file_id_anterior": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g (f2fe0fe73f05, en Anteriores)",
       "drive_sincronizado": {
-        "fecha": "2026-12-10T13:05:00-06:00",
-        "sha256_verificado": "f2fe0fe73f05 (descargado de vuelta de Drive)"
+        "fecha": "2026-12-10T13:35:00-06:00",
+        "sha256_verificado": "864873bee124 (descargado de vuelta de Drive)"
       },
       "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi).",
       "pendiente_destinos": {
-        "desde": "2026-12-10T13:05:00-06:00",
-        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único f2fe0fe73f05.",
+        "desde": "2026-12-10T13:35:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único 864873bee124.",
         "icloud": "pendiente: Mac no enlazada."
       },
       "libro_unico_version_anterior": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09 (0057efb95600, en Anteriores como «Castorena · Asuntos del despacho (sin INDEP) (versión del 09-12-2026 19-42, 0057efb95600).xlsx»)"
@@ -216,20 +217,20 @@
     {
       "family_id": "no_laborales_tfja",
       "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
-      "sha256": "f2fe0fe73f05a351b76a8aa47899b304cc005308ec54a39e0fa7d256d9c143d5",
-      "size_bytes": 107028,
-      "drive_file_id": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "drive_file_id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
       "github_path": "cerebro/fuentes/no_laborales_tfja/a52c4946e09d_No_laborales_TFJA_hoja4_de_Control_de_expedientes_Junta_Especial_2_C_1_.xlsx",
       "nota_2026_11_17": "Mismo archivo y SHA-256 que antes; solo se agregó en GitHub una copia en su propia carpeta. Drive, Escritorio e iCloud no necesitan cambio por esto (el nombre fijo ya es el de TFJA).",
-      "drive_file_id_anterior": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25 (3126408f617d, en Anteriores)",
+      "drive_file_id_anterior": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g (f2fe0fe73f05, en Anteriores)",
       "drive_sincronizado": {
-        "fecha": "2026-12-10T13:05:00-06:00",
-        "sha256_verificado": "f2fe0fe73f05 (descargado de vuelta de Drive)"
+        "fecha": "2026-12-10T13:35:00-06:00",
+        "sha256_verificado": "864873bee124 (descargado de vuelta de Drive)"
       },
       "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi).",
       "pendiente_destinos": {
-        "desde": "2026-12-10T13:05:00-06:00",
-        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único f2fe0fe73f05.",
+        "desde": "2026-12-10T13:35:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único 864873bee124.",
         "icloud": "pendiente: Mac no enlazada."
       },
       "libro_unico_version_anterior": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09 (0057efb95600, en Anteriores como «Castorena · Asuntos del despacho (sin INDEP) (versión del 09-12-2026 19-42, 0057efb95600).xlsx»)"
@@ -237,18 +238,18 @@
     {
       "family_id": "cotejo_liverpool",
       "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
-      "sha256": "f2fe0fe73f05a351b76a8aa47899b304cc005308ec54a39e0fa7d256d9c143d5",
-      "size_bytes": 107028,
-      "drive_file_id": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g",
-      "drive_file_id_anterior": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25 (3126408f617d, en Anteriores)",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "drive_file_id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
+      "drive_file_id_anterior": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g (f2fe0fe73f05, en Anteriores)",
       "drive_sincronizado": {
-        "fecha": "2026-12-10T13:05:00-06:00",
-        "sha256_verificado": "f2fe0fe73f05 (descargado de vuelta de Drive)"
+        "fecha": "2026-12-10T13:35:00-06:00",
+        "sha256_verificado": "864873bee124 (descargado de vuelta de Drive)"
       },
       "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi).",
       "pendiente_destinos": {
-        "desde": "2026-12-10T13:05:00-06:00",
-        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único f2fe0fe73f05.",
+        "desde": "2026-12-10T13:35:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único 864873bee124.",
         "icloud": "pendiente: Mac no enlazada."
       },
       "libro_unico_version_anterior": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09 (0057efb95600, en Anteriores como «Castorena · Asuntos del despacho (sin INDEP) (versión del 09-12-2026 19-42, 0057efb95600).xlsx»)"
@@ -256,18 +257,18 @@
     {
       "family_id": "cotejo_acuses_indep",
       "nombre_fijo": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
-      "sha256": "f2fe0fe73f05a351b76a8aa47899b304cc005308ec54a39e0fa7d256d9c143d5",
-      "size_bytes": 107028,
-      "drive_file_id": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g",
-      "drive_file_id_anterior": "193ATRuP_2QZh3uLhK7fVck3r_xP7aa25 (3126408f617d, en Anteriores)",
+      "sha256": "864873bee124d42bf281157260d959e4e85e8653d0b4616b21fa57443f3f94b2",
+      "size_bytes": 109017,
+      "drive_file_id": "1cMBUO_Cun8I_2Bkj5JFvbLrDsYlBPpsL",
+      "drive_file_id_anterior": "1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g (f2fe0fe73f05, en Anteriores)",
       "drive_sincronizado": {
-        "fecha": "2026-12-10T13:05:00-06:00",
-        "sha256_verificado": "f2fe0fe73f05 (descargado de vuelta de Drive)"
+        "fecha": "2026-12-10T13:35:00-06:00",
+        "sha256_verificado": "864873bee124 (descargado de vuelta de Drive)"
       },
       "libro_unico": "Desde el 09/12/2026 las cinco familias sin INDEP ni TFCA comparten este libro (pedido de Emi).",
       "pendiente_destinos": {
-        "desde": "2026-12-10T13:05:00-06:00",
-        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único f2fe0fe73f05.",
+        "desde": "2026-12-10T13:35:00-06:00",
+        "mac_escritorio": "pendiente: Mac no enlazada. Copiar el libro único 864873bee124.",
         "icloud": "pendiente: Mac no enlazada."
       },
       "libro_unico_version_anterior": "1toCI06Fpn53YkqGCL9omUIekPOKh5H09 (0057efb95600, en Anteriores como «Castorena · Asuntos del despacho (sin INDEP) (versión del 09-12-2026 19-42, 0057efb95600).xlsx»)"
