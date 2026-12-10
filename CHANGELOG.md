@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-10 · Libro único 1c44364af3ca: ADR 6989/2026 desechado (ID 3)
+
+- Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+- Solicitud: Emi, 10/12/2026 12:01: «Actualiza», con el acuerdo de desechamiento del ADR 6989/2026.
+- Cambios: `cerebro/fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx`. ID 3: expediente, sede, estado (concluido, sin medio de impugnación), último movimiento, próximo paso y fuente; Visitas I25; una fila en Fuentes y 7 en la Bitácora. Drive: vigente 1CvU0QZYB6zO3D52l_Mpu8HSYU9J5qM7o; el anterior a Anteriores.
+- Archivos: `cerebro/fuentes/asuntos_despacho/`, `cerebro/evidencia/asuntos_despacho_2026-12-10_v2/` (acuerdo PDF, texto, script, bitácora y cotejo), `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-10_1205.json` y este registro.
+- Verificación: cotejo 6,235 celdas (83 diferencias registradas); recalc sin errores; Drive con SHA-256 igual; validar_matriz.py, auditar_hashes.py e ia/test_guard.py (ver commit).
+- Pendiente: originales en la SCJN; regenerar reporte y Panel; Escritorio e iCloud.
+
 ## 2026-12-10 · Libro único e71e121e2cfb: Alamillo (D.A. 564/2026) y Farmacias Moga
 
 - Agente: Claude Code (sesión con Emi; claude-opus-5-5)

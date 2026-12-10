@@ -5082,8 +5082,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -5133,8 +5133,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -5184,8 +5184,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -5235,8 +5235,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -5286,6 +5286,57 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Tercera versión del libro único (10/12/2026). Concentrado ID 10 (TJ/V-108513/2025, Juan Alamillo Ayala): D.A. 564/2026 turnado al magistrado presidente como ponente el 25/11/2026 (art. 183 Ley de Amparo) y alegatos de la tercero interesada tenidos por formulados el 17/11/2026, según síntesis del SISE en capturas de Emi. ID 11 (Farmacias Moga): Emi confirmó la entrega del memorándum del 11/11/2026 (fecha de entrega no indicada). Cotejo celda por celda contra 19513e069826: 6,158 celdas, 88 diferencias, todas registradas (evidencia/asuntos_despacho_2026-12-10/). Las otras cuatro familias no cambiaron de contenido.",
+      "legal_validation_implied": false,
+      "derived_from": "archivo_muerto-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "concentrado-1c44364af3ca",
+      "family_id": "concentrado",
+      "sha256": "1c44364af3cac07572c040c7426db14a7798f349c6ad1b8538064d62febd2ed4",
+      "size_bytes": 100613,
+      "snapshot_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:05:00-06:00",
+            "derived_from": "concentrado-e71e121e2cfb"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1CvU0QZYB6zO3D52l_Mpu8HSYU9J5qM7o",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
       "role": "current_snapshot",
       "current_for_family": true,
       "sheets": [
@@ -5301,7 +5352,211 @@
         "Bitácora"
       ],
       "historical_only": false,
-      "scope_note": "Tercera versión del libro único (10/12/2026). Concentrado ID 10 (TJ/V-108513/2025, Juan Alamillo Ayala): D.A. 564/2026 turnado al magistrado presidente como ponente el 25/11/2026 (art. 183 Ley de Amparo) y alegatos de la tercero interesada tenidos por formulados el 17/11/2026, según síntesis del SISE en capturas de Emi. ID 11 (Farmacias Moga): Emi confirmó la entrega del memorándum del 11/11/2026 (fecha de entrega no indicada). Cotejo celda por celda contra 19513e069826: 6,158 celdas, 88 diferencias, todas registradas (evidencia/asuntos_despacho_2026-12-10/). Las otras cuatro familias no cambiaron de contenido.",
+      "scope_note": "Cuarta versión del libro único (10/12/2026 12:05). Concentrado ID 3 (Guillermo Castorena Álvarez): ADR 6989/2026 desechado por la Presidencia de la SCJN (acuerdo del 11/09/2026, firmado el 13/10, notificado el 14/10/2026) por ausencia de cuestión propiamente constitucional; sin medio de impugnación; asunto concluido. Juicio de origen identificado: R.A.J. 10705/2025 y acumulado 13302/2025 (Primera Sala Ordinaria TJACDMX). Cotejo contra e71e121e2cfb: 6,235 celdas, 83 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v2/).",
+      "legal_validation_implied": false,
+      "derived_from": "concentrado-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "no_laborales_tfja-1c44364af3ca",
+      "family_id": "no_laborales_tfja",
+      "sha256": "1c44364af3cac07572c040c7426db14a7798f349c6ad1b8538064d62febd2ed4",
+      "size_bytes": 100613,
+      "snapshot_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:05:00-06:00",
+            "derived_from": "no_laborales_tfja-e71e121e2cfb"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1CvU0QZYB6zO3D52l_Mpu8HSYU9J5qM7o",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Cuarta versión del libro único (10/12/2026 12:05). Concentrado ID 3 (Guillermo Castorena Álvarez): ADR 6989/2026 desechado por la Presidencia de la SCJN (acuerdo del 11/09/2026, firmado el 13/10, notificado el 14/10/2026) por ausencia de cuestión propiamente constitucional; sin medio de impugnación; asunto concluido. Juicio de origen identificado: R.A.J. 10705/2025 y acumulado 13302/2025 (Primera Sala Ordinaria TJACDMX). Cotejo contra e71e121e2cfb: 6,235 celdas, 83 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v2/).",
+      "legal_validation_implied": false,
+      "derived_from": "no_laborales_tfja-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_liverpool-1c44364af3ca",
+      "family_id": "cotejo_liverpool",
+      "sha256": "1c44364af3cac07572c040c7426db14a7798f349c6ad1b8538064d62febd2ed4",
+      "size_bytes": 100613,
+      "snapshot_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:05:00-06:00",
+            "derived_from": "cotejo_liverpool-e71e121e2cfb"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1CvU0QZYB6zO3D52l_Mpu8HSYU9J5qM7o",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Cuarta versión del libro único (10/12/2026 12:05). Concentrado ID 3 (Guillermo Castorena Álvarez): ADR 6989/2026 desechado por la Presidencia de la SCJN (acuerdo del 11/09/2026, firmado el 13/10, notificado el 14/10/2026) por ausencia de cuestión propiamente constitucional; sin medio de impugnación; asunto concluido. Juicio de origen identificado: R.A.J. 10705/2025 y acumulado 13302/2025 (Primera Sala Ordinaria TJACDMX). Cotejo contra e71e121e2cfb: 6,235 celdas, 83 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v2/).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_liverpool-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_acuses_indep-1c44364af3ca",
+      "family_id": "cotejo_acuses_indep",
+      "sha256": "1c44364af3cac07572c040c7426db14a7798f349c6ad1b8538064d62febd2ed4",
+      "size_bytes": 100613,
+      "snapshot_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:05:00-06:00",
+            "derived_from": "cotejo_acuses_indep-e71e121e2cfb"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1CvU0QZYB6zO3D52l_Mpu8HSYU9J5qM7o",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Cuarta versión del libro único (10/12/2026 12:05). Concentrado ID 3 (Guillermo Castorena Álvarez): ADR 6989/2026 desechado por la Presidencia de la SCJN (acuerdo del 11/09/2026, firmado el 13/10, notificado el 14/10/2026) por ausencia de cuestión propiamente constitucional; sin medio de impugnación; asunto concluido. Juicio de origen identificado: R.A.J. 10705/2025 y acumulado 13302/2025 (Primera Sala Ordinaria TJACDMX). Cotejo contra e71e121e2cfb: 6,235 celdas, 83 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v2/).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_acuses_indep-0057efb95600",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "archivo_muerto-1c44364af3ca",
+      "family_id": "archivo_muerto",
+      "sha256": "1c44364af3cac07572c040c7426db14a7798f349c6ad1b8538064d62febd2ed4",
+      "size_bytes": 100613,
+      "snapshot_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/1c44364af3ca_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-10T12:05:00-06:00",
+            "derived_from": "archivo_muerto-e71e121e2cfb"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1CvU0QZYB6zO3D52l_Mpu8HSYU9J5qM7o",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Cuarta versión del libro único (10/12/2026 12:05). Concentrado ID 3 (Guillermo Castorena Álvarez): ADR 6989/2026 desechado por la Presidencia de la SCJN (acuerdo del 11/09/2026, firmado el 13/10, notificado el 14/10/2026) por ausencia de cuestión propiamente constitucional; sin medio de impugnación; asunto concluido. Juicio de origen identificado: R.A.J. 10705/2025 y acumulado 13302/2025 (Primera Sala Ordinaria TJACDMX). Cotejo contra e71e121e2cfb: 6,235 celdas, 83 diferencias registradas (evidencia/asuntos_despacho_2026-12-10_v2/).",
       "legal_validation_implied": false,
       "derived_from": "archivo_muerto-0057efb95600",
       "sources_of_version": [

@@ -1,0 +1,68 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-10T12:05:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "4ad8bc0",
+  "Agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+  "motivo": "Emi, 10/12/2026 12:01: «Actualiza», tras enviar el acuerdo de desechamiento del ADR 6989/2026 (PDF y texto de la notificación).",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "acuerdo ADR 6989/2026, 14 páginas, con firma electrónica",
+      "texto de la notificación (REG. 68197-MINTER)",
+      "consulta pública SCJN detalle 373780"
+    ],
+    "no_accesibles": [
+      "sentencia del 24.º Colegiado del D.A. 156/2026",
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-e71e121e2cfb",
+    "no_laborales_tfja": "no_laborales_tfja-e71e121e2cfb",
+    "cotejo_liverpool": "cotejo_liverpool-e71e121e2cfb",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-e71e121e2cfb",
+    "archivo_muerto": "archivo_muerto-e71e121e2cfb"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-1c44364af3ca",
+    "no_laborales_tfja": "no_laborales_tfja-1c44364af3ca",
+    "cotejo_liverpool": "cotejo_liverpool-1c44364af3ca",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-1c44364af3ca",
+    "archivo_muerto": "archivo_muerto-1c44364af3ca"
+  },
+  "hash_checks": {
+    "libro": "1c44364af3cac07572c040c7426db14a7798f349c6ad1b8538064d62febd2ed4",
+    "drive_descargado": "1c44364af3cac07572c040c7426db14a7798f349c6ad1b8538064d62febd2ed4",
+    "cotejo": "6,235 celdas; 83 diferencias registradas",
+    "recalc": "288 fórmulas, 0 errores"
+  },
+  "changes": [
+    "ID 3: ADR 6989/2026 desechado (11/09/2026, notificado 14/10/2026), sin medio de impugnación; asunto concluido; origen R.A.J. 10705/2025 y acumulado 13302/2025."
+  ],
+  "dudas": [
+    "Si se aportaron originales a la SCJN y si ya se enviaron al Archivo (30 días naturales).",
+    "Decisión del Licenciado sobre otras vías."
+  ],
+  "sync": {
+    "github": "este commit",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Informar al Licenciado; regenerar reporte y Panel."
+}
