@@ -1,0 +1,71 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-10T14:00:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "1b11300",
+  "Agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+  "motivo": "Emi, 10/12/2026 13:49 y 13:54: consultas del ID 15 (17949/24-17-03-4) y del ID 16 (1173/22-12-01-7-OT); actualización dentro de la rutina autorizada.",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "Boletín Jurisdiccional TFJA 1173/22-12-01-7 (40,000 de 118,255 caracteres)",
+      "Boletines Jurisdiccional y SJL V2 con 17949/24-17-03-4: sin resultados"
+    ],
+    "no_accesibles": [
+      "SISE del D.A. 229/2024 (el formulario no carga en el navegador de la sesión)",
+      "resto del Boletín del 1173/22",
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-864873bee124",
+    "no_laborales_tfja": "no_laborales_tfja-864873bee124",
+    "cotejo_liverpool": "cotejo_liverpool-864873bee124",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-864873bee124",
+    "archivo_muerto": "archivo_muerto-864873bee124"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-efd2172b6b20",
+    "no_laborales_tfja": "no_laborales_tfja-efd2172b6b20",
+    "cotejo_liverpool": "cotejo_liverpool-efd2172b6b20",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-efd2172b6b20",
+    "archivo_muerto": "archivo_muerto-efd2172b6b20"
+  },
+  "hash_checks": {
+    "libro": "efd2172b6b203de677e6544e0b3982d8df45bb85eeef2275eabf504b7de6e08d",
+    "drive_descargado": "efd2172b6b203de677e6544e0b3982d8df45bb85eeef2275eabf504b7de6e08d",
+    "cotejo": "6,577 celdas; 89 diferencias registradas",
+    "recalc": "0 errores"
+  },
+  "changes": [
+    "ID 16: Sala, magistrada, cronología 2024 y amparo D.A. 229/2024.",
+    "ID 15: búsqueda sin resultados; conseguir número correcto.",
+    "Reporte Google Docs: novedades en ID 15 y 16."
+  ],
+  "dudas": [
+    "Fecha de la sentencia del 1173/22 (aclaración dice 20/05/2024; cierre de instrucción 04/06/2024).",
+    "El Boletín publica como demandada a una autoridad del Estado de México; verificar contra la demanda.",
+    "Número correcto del ID 15."
+  ],
+  "sync": {
+    "github": "este commit",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Revisar el SISE del D.A. 229/2024; conseguir el número del ID 15."
+}
