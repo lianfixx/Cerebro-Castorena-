@@ -1,0 +1,135 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-09T18:11:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "b4ad4ff",
+  "Agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
+  "motivo": "Encargo del 09/12/2026 (agente principal de la sesión con Emi): tabla TFCA v12 con la visita del 09/12 y la lectura íntegra del DT 1151/2025, e integración del maestro INDEP en GitHub y en Drive. A mitad del trabajo el agente principal informó la entrega 78 (maestro v39, correcciones de la auditoría), que sustituye a la v38 y se aplicó también a la v12.",
+  "scope": {
+    "families_reviewed": 2,
+    "emails_sent": false,
+    "drafts_created": false,
+    "indep_modified": false,
+    "drive_modified_by_this_agent": true
+  },
+  "coverage": {
+    "github_matriz": "origin/main b4ad4ff",
+    "github_indep": "copia local main bedbbec (entregas 77 y 78); solo lectura",
+    "drive": "conector de Google Drive con la cuenta personal (emilianogarciamilla@gmail.com)",
+    "no_accesibles": [
+      "Escritorio e iCloud: quedan para el final por indicación de Emi («al final va lo de iCloud»)",
+      "Library de ChatGPT"
+    ]
+  },
+  "versions_before": {
+    "indep": "indep-77e1610b3d66 (v37)",
+    "tfca": "tfca-f86f69a92369 (v11)"
+  },
+  "versions_after": {
+    "indep": "indep-990447030618 (v39)",
+    "tfca": "tfca-cd6060f3ca95 (v12)",
+    "concentrado": "concentrado-19013131d8dd"
+  },
+  "hash_checks": {
+    "tfca": "cd6060f3ca95e84fa84e41a0208f620395809b8852322c6e41c4f3d23c4d890f, 77579 B: Drive vigentes (11UXFOnEqFmrjngYAJYL1pV33nOQT2R7a) y 00 (1G0tOKH6ShTTUdvsPFYkzucJkv96zljjA), descargados de vuelta; v11 contra v12 celda por celda: 75 celdas registradas, 0 sin registrar, 2 estilos registrados",
+    "indep": "990447030618e005d73903c32dfa914f3cd4fba4bf66ed7c2395d1bddc9cbdd2, 30317 B: igual a versiones/78_2026-12-09 de lianfixx/INDEP, en Drive vigentes (1KR1pudbaDd2zN74JYzJQ0swG0I_sz035) y en 02 · JFCA (183cUxY3T_RP2opslp2qwgw16c14NTj4O), descargados de vuelta; manifiesto.py: MANIFIESTO_VERIFICADO (8 archivos); comparar_excel.py: ESTRUCTURA_BASE_VALIDADA y PRESERVACION_VALIDADA (v38→v39, 2 celdas). Entrega 77: manifiesto sin errores (10 archivos) y v37→v38 PRESERVACION_VALIDADA (12 celdas)",
+    "leeme": "1hdayR_QlL_FYSbL7_VMCbdCvMJCtUow3, d2ba9ea41e1ffd7c233e8c9e9715f5cb1d3c4ac3af742e8b8b6336553238adb6, descargado de vuelta"
+  },
+  "changes": [
+    {
+      "familia": "tfca",
+      "operacion": "nueva versión v12",
+      "antes": "f86f69a92369 (v11)",
+      "despues": "cd6060f3ca95 (v12)",
+      "detalle": "Visita del 09/12 y DT 1151/2025 leído íntegro, con las correcciones de la auditoría; 4 filas nuevas en la Bitácora. Evidencia en evidencia/tfca_v12_2026-12-09/."
+    },
+    {
+      "familia": "indep",
+      "operacion": "copia e índice de los maestros v38 y v39",
+      "antes": "77e1610b3d66 (v37)",
+      "despues": "990447030618 (v39); 7c37c89129a5 (v38) como anterior",
+      "detalle": "Copias idénticas por bytes de las entregas 77 y 78. Sin PDF ni dichos."
+    }
+  ],
+  "sincronizacion": [
+    {
+      "destino": "github",
+      "archivo": "fuentes/tfca/cd6060f3ca95_Expedientes_TFCA_y_San_Lazaro.xlsx",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "github",
+      "archivo": "fuentes/indep/990447030618_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "resultado": "sincronizado",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "github",
+      "archivo": "fuentes/indep/7c37c89129a5_Control_de_expedientes_Junta_Especial_2-4.xlsx",
+      "resultado": "sincronizado (anterior)",
+      "verificacion": "SHA-256 releído"
+    },
+    {
+      "destino": "drive",
+      "familia": "tfca",
+      "id": "11UXFOnEqFmrjngYAJYL1pV33nOQT2R7a",
+      "antes": "f86f69a92369 (1Jwr8C6NXztBegf3c0VUatliFGFMLIFqB, ahora en Anteriores); la compilación preliminar 2bf71e8df26d (1ehTnUE0knsd4oi-xnRas21_QmzH9bkwu) también en Anteriores",
+      "despues": "cd6060f3ca95",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "drive",
+      "familia": "indep",
+      "id": "1KR1pudbaDd2zN74JYzJQ0swG0I_sz035",
+      "antes": "77e1610b3d66 (124nehLAi2RcD46A1x0J0II66cTsMFgHp) y 7c37c89129a5 (1mfiOtnJ_sJtG0rFqZVHq1ho-ZJRBEytw), ahora en Anteriores",
+      "despues": "990447030618",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "drive",
+      "archivo": "LÉEME - versiones vigentes.txt",
+      "id": "1hdayR_QlL_FYSbL7_VMCbdCvMJCtUow3",
+      "antes": "1chgzoEPW9obfGhBoETOMuFrSDvzU8nlu y 1NjlcstNX_1M_qllyyT4G95EWMtqwCW6z (ahora en Anteriores)",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "archivo": "00 · TFCA v12",
+      "id": "1G0tOKH6ShTTUdvsPFYkzucJkv96zljjA",
+      "antes": "1V9PhwMlvZu2LizfKZXyZlyrpkhImglfu (v11) y 19zJJI7AG_Kz6aswOIPl_r_vYpo3BtqhP (v12 preliminar), a la papelera",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "carpeta_maestra_indep",
+      "archivo": "02 · JFCA control v39",
+      "id": "183cUxY3T_RP2opslp2qwgw16c14NTj4O",
+      "antes": "1G4MeBb-2OXau9U3PXXeARvm5a635dtpi (v37) y 1dB7awyIHAGaDqJ8jMGoWkoecg2mwRPdb (v38), a la papelera",
+      "resultado": "sincronizado",
+      "verificacion": "descargado, SHA-256 igual"
+    },
+    {
+      "destino": "mac_escritorio",
+      "resultado": "pendiente",
+      "motivo": "Emi, 08/12/2026: «al final va lo de iCloud»; además la Mac no está enlazada"
+    },
+    {
+      "destino": "icloud",
+      "resultado": "pendiente",
+      "motivo": "Emi, 08/12/2026: «al final va lo de iCloud»; además la Mac no está enlazada"
+    }
+  ],
+  "dudas": [
+    "DT 1151/2025: magistrado presidente Omar Clemente Delgado García (cuaderno) y ponente de la ponencia B Mgdo. Gustavo Sánchez Fierros (según el control, por verificar); son funciones distintas y se conservan ambas.",
+    "La ficha SISE dice «nivelación de pensión»; la demanda es por pensión vitalicia de retiro (art. 52, fr. III, de las CGT de Banrural).",
+    "La v11 atribuía el escrito glosado el 26/11/2025 al «apoderado del tercero interesado»; eran los alegatos del INDEP (Lic. Arroyo Estrada). La columna «Apersonado» del 4903/14 sigue en «Presentado sin acuerdo» (escrito del 07/12/2026).",
+    "Emi anotó «2638/15»; se asienta en el 2638/16, por confirmar (hay un 2638/15 ajeno en la Octava Sala).",
+    "«Volver en Enero» sin día; la promoción de la Mesa 5 (1028/15) no está identificada; los 41 asuntos del DT 346/2026 son dicho de Emi sin decir quién se lo informó."
+  ],
+  "validacion": "validar_matriz.py, auditar_hashes.py e ia/test_guard.py antes del commit; resultado en CHANGELOG",
+  "proximo_paso": "Confirmar con Emi el «2638/15»; Escritorio e iCloud al final; cierre diario."
+}

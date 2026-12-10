@@ -1,0 +1,316 @@
+# Cambios de la v11 (f86f69a92369) a la v12 · 09/12/2026
+
+Fuente: visita de Emi del 09/12/2026 (FUENTE_dichos_Emi_2026-12-09.md, entrega 77 de INDEP) y lectura íntegra de las fotos del cuaderno del DT 1151/2025 (fojas 2 a 32) y de la demanda laboral inicial del 4903/14 (PDF en la entrega 77), con las correcciones de la auditoría independiente del 09/12/2026 (maestro INDEP v39, entrega 78). Hechos verificados por el agente principal. Ningún plazo calculado: el plazo del 27/10 al 18/11/2025 es el que dice el cuaderno.
+
+Misma estructura, mismas hojas, filtros, paneles y combinaciones. Encabezado y pie «v12, 09/12/2026». 75 celdas, todas registradas (incluye 4 filas nuevas de la Bitácora, 32 celdas con el estilo de la fila anterior; filtro A4:H46 → A4:H50). Hojas «Expedientes» y «San Lázaro» sin cambios.
+
+Cambios de estilo registrados:
+- **Estado por expediente!H6**: relleno amarillo FFF2CC (dato faltante) → sin relleno (dato conseguido)
+- **Amparos!F6**: relleno amarillo FFF2CC (dato faltante) → sin relleno (dato conseguido)
+
+Correcciones de la auditoría aplicadas antes de cerrar la v12: la cédula 9693/2025 es la de notificación del amparo 10970/25 (no hay nada que aclarar); «sin amparo adhesivo» solo respecto de las fojas 2 a 32 fotografiadas; ponencia B según el control y SISE; los 41 asuntos del DT 346/2026 son un dicho de Emi, sin decir quién se lo informó.
+
+Puntos por confirmar que quedan anotados: el ponente de la ponencia B (Mgdo. Gustavo Sánchez Fierros, según el control, por verificar) es distinto del magistrado presidente (Omar Clemente Delgado García, según el cuaderno); «2638/15» de Emi asentado en el 2638/16; «volver en Enero» sin día; promoción de la Mesa 5 sin identificar. La columna «Apersonado» del 4903/14 no cambia: el reconocimiento de 26/11/2025 fue del Lic. Arroyo, no del escrito del 07/12/2026.
+
+- **Estado por expediente!G6**
+  - Antes: Expediente en el Tercer Tribunal Colegiado en Materia de Trabajo (San Lázaro), DT 1151/2025, ponencia B. Lo tiene el Lic. Enrique, secretario proyectista (dicho el 03/12/2026). En la Sala: Secretaría General Auxiliar.
+  - Después: Expediente en el Tercer Tribunal Colegiado en Materia de Trabajo (San Lázaro), DT 1151/2025 (magistrado presidente Omar Clemente Delgado García, según el cuaderno), ponencia B (según el control y SISE). Lo tiene el Lic. Enrique, secretario proyectista (dicho el 03/12/2026). En la Sala: Secretaría General Auxiliar; cuaderno de amparo 10970/2025.
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Estado por expediente!H6**
+  - Antes: Nivelación de pensión (materia del laudo de 11/02/2025, según la ficha SISE del DT 1151/2025). Prestaciones y hechos: [EN BLANCO — falta conseguirlo]
+  - Después: Pensión vitalicia de retiro del art. 52, fracción III, de las Condiciones Generales de Trabajo de Banrural, aumento de un nivel (art. 53) y diferencias de prestaciones (demanda de 14/02/2014 contra Banrural en liquidación, como patrón sustituto); la actora calcula la pensión en $10,971.15 mensuales. La ficha SISE del DT 1151/2025 lo resume como «nivelación de pensión».
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Estado por expediente!I6**
+  - Antes: En Tribunal Colegiado desde 2025. DT 1151/2025, Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, ponencia B, turnado el 25/11/2025; el 21/10/2026 tenía 19 asuntos antes. El 03/12/2026 seguía en la ponencia, sin listar.
+  - Después: Laudo absolutorio de la Primera Sala de 11/02/2025, notificado a la actora el 23/06/2025. Amparo directo de la actora presentado el 14/07/2025 y admitido el 21/10/2025: DT 1151/2025, Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, ponencia B, turnado el 25/11/2025; el 21/10/2026 tenía 19 asuntos antes. El 03/12/2026 seguía en la ponencia, sin listar.
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Estado por expediente!K6**
+  - Antes: En el Colegiado (DT 1151/2025): apersonamiento del INDEP presentado el 07/12/2026, según el control del licenciado; no tenemos el acuse y no se conoce acuerdo. Antes, el licenciado pidió (26/11) firmar el escrito pendiente y tratar de comparecer por vía electrónica; el escrito lo firma él. En la Sala: sin dato.
+  - Después: En el Colegiado (DT 1151/2025): apersonamiento del INDEP presentado el 07/12/2026, según el control del licenciado; no tenemos el acuse y no se conoce acuerdo. Antes, el licenciado pidió (26/11) firmar el escrito pendiente y tratar de comparecer por vía electrónica; el escrito lo firma él. En la Sala: sin dato. Antecedente en el cuaderno: el 26/11/2025 el Colegiado reconoció la personalidad del Lic. Juan Antonio Arroyo Estrada por el INDEP (poder 73035) y glosó por extemporáneos sus alegatos del 25/11/2025 (promoción 4517); el domicilio registrado del INDEP en el DT es Vito Alessio Robles 147, del Lic. Arroyo.
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Estado por expediente!L6**
+  - Antes: SISE 02/12/2026: DT 1151/2025 del Tercer TCC del Trabajo; reclama el laudo de 11/02/2025 (nivelación de pensión); admitido 21/10/2025; turnado 25/11/2025 a la ponencia B (Mgdo. Gustavo Sánchez Fierros, según el control, por verificar); 26/11/2025 el apoderado del tercero interesado se apersonó y sus manifestaciones solo se glosaron por extemporáneas; sin sentencia.
+DT 1151/2025, 3.er TCC Trabajo, ponencia B.
+  - Después: SISE 02/12/2026: DT 1151/2025 del Tercer TCC del Trabajo; reclama el laudo absolutorio de 11/02/2025 (SISE dice «nivelación de pensión»; la demanda es por pensión vitalicia de retiro); presentado 14/07/2025; admitido 21/10/2025 y notificado al INDEP por oficio 7840/2025, vía correo electrónico, el 24/10/2025; turnado 25/11/2025 a la ponencia B (ponente: Mgdo. Gustavo Sánchez Fierros, según el control, por verificar; magistrado presidente: Omar Clemente Delgado García, según el cuaderno); 25/11/2025 alegatos del INDEP (Lic. Arroyo Estrada), glosados por extemporáneos el 26/11/2025; en las fojas 2 a 32 fotografiadas no hay amparo adhesivo, y el oficio 2326/2025 de la Sala informa que el INDEP no promovió amparo propio; sin sentencia.
+DT 1151/2025, 3.er TCC Trabajo, ponencia B.
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Estado por expediente!O6**
+  - Antes: En San Lázaro: si ya se listó y si se acordó el apersonamiento del 07/12. Revisar en el portal las partes del amparo (encargo del licenciado, 07/12). Falta conseguir: el laudo de 11/02/2025, de qué trata el juicio y quién presentó el escrito que se glosó por extemporáneo en 2025.
+  - Después: En San Lázaro: si ya se listó y si se acordó el apersonamiento del 07/12. Revisar en el portal las partes del amparo (encargo del licenciado, 07/12). Falta conseguir el laudo de 11/02/2025 completo. Ver si el apersonamiento del 07/12 trae el domicilio y los autorizados del despacho (el registrado es el del Lic. Arroyo).
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Estado por expediente!P6**
+  - Antes: Carpeta en Drive: solo carátula. Sin fotos del expediente.
+  - Después: Carpeta en Drive: carátula; PDF del cuaderno del DT 1151/2025 (43 págs.) y de la demanda laboral inicial (33 págs.), fotos de Emi del 09/12/2026.
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Estado por expediente!Q6**
+  - Antes: Tabla de visitas 20 y 21/10; tabla del licenciado; SISE (02/12/2026). Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026).
+  - Después: Tabla de visitas 20 y 21/10; tabla del licenciado; SISE (02/12/2026). Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026). Fotos del cuaderno del DT 1151/2025 y de la demanda laboral inicial (09/12/2026), leídas íntegras; maestro INDEP v38 (entrega 77).
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Amparos!F6**
+  - Antes: [EN BLANCO]
+  - Después: 10970/2025 (la Sala notificó la demanda de amparo al INDEP el 13/08/2025 con la cédula 9693/2025 de este amparo)
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Amparos!G6**
+  - Antes: Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito, ponencia B
+  - Después: Tercer Tribunal Colegiado en Materia de Trabajo del Primer Circuito (magistrado presidente Omar Clemente Delgado García), ponencia B (según el control y SISE)
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Amparos!J6**
+  - Antes: Laudo de 11/02/2025 de la Primera Sala (nivelación de pensión)
+  - Después: Laudo absolutorio de 11/02/2025 de la Primera Sala, notificado a la actora el 23/06/2025. La demanda (14/02/2014) reclama la pensión vitalicia de retiro del art. 52, fr. III, de las Condiciones Generales de Trabajo de Banrural; SISE lo resume como «nivelación de pensión».
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Amparos!K6**
+  - Antes: En ponencia B (Mgdo. Gustavo Sánchez Fierros, según el control, por verificar) desde 25/11/2025; sin sentencia al 02/12/2026. El 03/12/2026 seguía en ponencia, sin listar; lo tiene el Lic. Enrique, secretario proyectista. Apersonamiento del INDEP presentado el 07/12/2026 según el control del licenciado (acuse por agregar).
+  - Después: En ponencia B (ponente: Mgdo. Gustavo Sánchez Fierros, según el control, por verificar; magistrado presidente: Omar Clemente Delgado García, según el cuaderno) desde 25/11/2025; sin sentencia al 02/12/2026. El 03/12/2026 seguía en ponencia, sin listar; lo tiene el Lic. Enrique, secretario proyectista. Apersonamiento del INDEP presentado el 07/12/2026 según el control del licenciado (acuse por agregar).
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Amparos!L6**
+  - Antes: Admitido 21/10/2025; turnado 25/11/2025; 26/11/2025 se glosó por extemporáneo el apersonamiento del tercero interesado.
+  - Después: 14/07/2025: demanda de amparo de la actora. 13/08/2025: la Primera Sala la notifica al INDEP en Insurgentes 1931 (cédula 9693/2025 del amparo 10970/25; recibió la Lic. Cinthia Aidé López Gutiérrez). 21/10/2025: admitido; notificado al INDEP por oficio 7840/2025, vía correo electrónico, el 24/10/2025; plazo para alegatos o amparo adhesivo del 27/10 al 18/11/2025, según el cuaderno. 25/11/2025: alegatos del INDEP (Lic. Juan Antonio Arroyo Estrada, poder 73035), turnado a ponencia el mismo día (SISE). 26/11/2025: se reconoce la personalidad del Lic. Arroyo y los alegatos se glosan por extemporáneos (promoción 4517). En las fojas 2 a 32 fotografiadas no hay amparo adhesivo; el oficio 2326/2025 de la Sala informa que el INDEP no promovió amparo propio.
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Amparos!M6**
+  - Antes: MEDIO (valoración de la v4, cuando el escrito estaba pendiente de firma). El apersonamiento se presentó el 07/12/2026 según el control del licenciado.
+  - Después: MEDIO (valoración de la v4, cuando el escrito estaba pendiente de firma). El apersonamiento se presentó el 07/12/2026 según el control del licenciado. Según el cuaderno, los alegatos del INDEP fueron extemporáneos y en las fojas 2 a 32 fotografiadas no hay adhesivo; el auto admisorio advierte que la falta de promoción hará que precluya el derecho de quien obtuvo sentencia favorable para alegar posteriormente las violaciones procesales cometidas en su contra, siempre que haya estado en posibilidad de hacerlas valer.
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Amparos!P6**
+  - Antes: Hoja «San Lázaro»; SISE (02/12/2026); Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+  - Después: Hoja «San Lázaro»; SISE (02/12/2026); Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026); Fotos del cuaderno del DT 1151/2025 y de la demanda laboral inicial (09/12/2026), leídas íntegras
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Hoy · pendientes!G18**
+  - Antes: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026)
+  - Después: Reporte de Emi de la visita del 03/12/2026; Control del licenciado (revisado el 07/12/2026); Fotos del cuaderno del DT 1151/2025 (09/12/2026)
+  - Fuente: Cuaderno del DT 1151/2025 (fojas 2 a 32) y demanda laboral inicial del 4903/14, fotos de Emi del 09/12/2026 leídas íntegras (PDF en la entrega 77 de INDEP); maestro INDEP v39 (entrega 78, correcciones de la auditoría), Salas TFCA fila 74734
+- **Estado por expediente!I13**
+  - Antes: Laudo de 09/02/2026 de la Quinta Sala, por unanimidad: el actor no acreditó su acción y se absuelve de todas las prestaciones (resolutivos PRIMERO y SEGUNDO). Amparo directo del actor DT 346/2026 del Primer TCC del Trabajo: demanda presentada en la Sala el 09/03/2026 (SISE registra 25/03/2026), admitido el 30/03/2026 (oficio 2681/2026), turnado el 12/05/2026 a la ponencia de la Mgda. Susana Casado García; sin sentencia.
+  - Después: Laudo de 09/02/2026 de la Quinta Sala, por unanimidad: el actor no acreditó su acción y se absuelve de todas las prestaciones (resolutivos PRIMERO y SEGUNDO). Amparo directo del actor DT 346/2026 del Primer TCC del Trabajo: demanda presentada en la Sala el 09/03/2026 (SISE registra 25/03/2026), admitido el 30/03/2026 (oficio 2681/2026), turnado el 12/05/2026 a la ponencia de la Mgda. Susana Casado García; sin sentencia. Emi informó el 09/12/2026 que faltan 41 asuntos antes de listarlo («41 asuntos más antes de listarlo.»; no dijo quién se lo informó).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!Q13**
+  - Antes: Tabla de visitas 20 y 21/10; Boletín TFCA; SISE (02/12/2026). Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026). Emi, 08/12/2026 (copia certificada del poder).
+  - Después: Tabla de visitas 20 y 21/10; Boletín TFCA; SISE (02/12/2026). Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Control del licenciado (revisado el 07/12/2026). Emi, 08/12/2026 (copia certificada del poder). Emi, visita del 09/12/2026 (DT 346/2026).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Amparos!K8**
+  - Antes: Admitido 30/03/2026; en ponencia desde 12/05/2026; sin sentencia al 02/12/2026. En la Sala, el INDEP está apersonado (acuerdo de 26/11/2026 y Emi ya tiene la copia certificada del poder).
+  - Después: Admitido 30/03/2026; en ponencia desde 12/05/2026; sin sentencia al 02/12/2026. En la Sala, el INDEP está apersonado (acuerdo de 26/11/2026 y Emi ya tiene la copia certificada del poder). Emi informó el 09/12/2026 que faltan 41 asuntos antes de listarlo («41 asuntos más antes de listarlo.»; no dijo quién se lo informó).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Amparos!P8**
+  - Antes: Hoja «San Lázaro»; Boletín TFCA 7822; Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+  - Después: Hoja «San Lázaro»; Boletín TFCA 7822; Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Emi, visita del 09/12/2026
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Hoy · pendientes!E20**
+  - Antes: Confirmar apersonamiento en el Colegiado (DT 346/2026). Fecha de sesión.
+  - Después: Confirmar apersonamiento en el Colegiado (DT 346/2026). Fecha de sesión. Según Emi (09/12), faltan 41 asuntos antes de listarlo; no dijo quién se lo informó.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Hoy · pendientes!G20**
+  - Antes: Visita del 21/10; Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026
+  - Después: Visita del 21/10; Fotos del cuaderno 50286/26 del 02/12/2026 (112), ordenadas e inventariadas el 07/12/2026; Emi, 09/12/2026
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!G11**
+  - Antes: Tercera Sala, Archivo de Sala (20/10/2026). Audiencias en la mesa de la Lic. Alejandra Ortiz Castro (Boletín 7814).
+  - Después: Tercera Sala. El 09/12/2026 el 2.º cuaderno lo tiene el área de amparos y la promoción pendiente está en la Mesa 5 de Audiencias (Emi: «El 2do cuaderno lo tiene el área de amparos / La promoción lo tiene la Mesa 5 de Audiencias»; no dijo cuál promoción). Antes, Archivo de Sala (20/10/2026). Audiencias en la mesa de la Lic. Alejandra Ortiz Castro (Boletín 7814).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!I11**
+  - Antes: Sin laudo y sin amparo. En desahogo de pruebas de la actora (testimonial, cotejos en el Fondo de Pensiones y ratificación de una testigo). El 08/07/2024 se dejó a cargo de la actora presentar a su testigo, con apercibimiento de deserción. Audiencia el 19/11/2026 a las 12:30 (mesa de la Lic. Alejandra Ortiz Castro).
+  - Después: Sin laudo y sin amparo conocido (el 09/12/2026 el 2.º cuaderno estaba en el área de amparos; el motivo, sin dato). En desahogo de pruebas de la actora (testimonial, cotejos en el Fondo de Pensiones y ratificación de una testigo). El 08/07/2024 se dejó a cargo de la actora presentar a su testigo, con apercibimiento de deserción. Audiencia el 19/11/2026 a las 12:30 (mesa de la Lic. Alejandra Ortiz Castro).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!L11**
+  - Antes: Ninguno.
+  - Después: Ninguno conocido. El 09/12/2026 el 2.º cuaderno estaba en el área de amparos de la Tercera Sala; el motivo, sin dato.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!N11**
+  - Antes: Ya venció la «semana y media» del 19/11. Visita pendiente (Tercera Sala).
+  - Después: Visitado el 09/12/2026 (Tercera Sala); no se dijo nueva fecha.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!O11**
+  - Antes: Acta de la audiencia de 19/11/2026; si se presentó la testigo; si se declaró desierta alguna prueba; nueva fecha; actuaciones posteriores al 08/07/2024; si ya se acordó el escrito. El licenciado pidió el acuerdo en la Sala (07/12).
+  - Después: En la Mesa 5 de Audiencias: cuál es la promoción pendiente y si ya se acordó. En el área de amparos: por qué tiene el 2.º cuaderno. Acta de la audiencia de 19/11/2026; si se presentó la testigo; si se declaró desierta alguna prueba; nueva fecha; actuaciones posteriores al 08/07/2024; si ya se acordó el escrito. El licenciado pidió el acuerdo en la Sala (07/12).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!Q11**
+  - Antes: Informe del licenciado (30/11/2026); tabla de visitas 20/10; apuntes 19/11; Boletín TFCA. Control del licenciado (revisado el 07/12/2026).
+  - Después: Informe del licenciado (30/11/2026); tabla de visitas 20/10; apuntes 19/11; Boletín TFCA. Control del licenciado (revisado el 07/12/2026). Emi, visita del 09/12/2026.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Hoy · pendientes!B10**
+  - Antes: 3.ª Sala · piso 5 · Archivo de Sala
+  - Después: 3.ª Sala · piso 5 · Mesa 5 de Audiencias y área de amparos
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Hoy · pendientes!E10**
+  - Antes: Pedir el acta de la audiencia del 19/11/2026: si se presentó la testigo y cuál es la nueva fecha. Pedir que se acuerde el apersonamiento presentado sin acuerdo (escrito del 14/10/2026; el licenciado preparó otro el 01/12).
+  - Después: Mesa 5 de Audiencias: pedir el acuerdo de la promoción pendiente (Emi no dijo cuál). Área de amparos: preguntar por qué tiene el 2.º cuaderno. Pedir el acta de la audiencia del 19/11/2026: si se presentó la testigo y cuál es la nueva fecha. Pedir que se acuerde el apersonamiento presentado sin acuerdo (escrito del 14/10/2026; el licenciado preparó otro el 01/12).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Hoy · pendientes!F10**
+  - Antes: La «semana y media» dicha el 19/11 ya pasó.
+  - Después: Visitado el 09/12; no se dijo nueva fecha.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Hoy · pendientes!G10**
+  - Antes: Visita del 19/11; Boletín 7814 y 7816; Control del licenciado (revisado el 07/12/2026)
+  - Después: Visita del 19/11; Boletín 7814 y 7816; Control del licenciado (revisado el 07/12/2026); Emi, 09/12/2026
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!G18**
+  - Antes: Octava Sala, Mesa 8 de amparos (referencia de 10/10/2022). En digitalización (dicho el 19/11/2026).
+  - Después: Octava Sala, en digitalización (19/11 y 09/12/2026); el 09/12/2026 Emi dejó sus datos. Antes, Mesa 8 de amparos (referencia de 10/10/2022).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!I18**
+  - Antes: Amparo terminado en 2021; expediente en digitalización (19/11/2026).
+  - Después: Amparo terminado en 2021; expediente en digitalización (19/11 y 09/12/2026).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!N18**
+  - Antes: Antes de la 2.ª semana de diciembre (indicación del 19/11).
+  - Después: Enero de 2027, sin día (Emi, 09/12: «Sigue en digitalización, dejé mis datos y volver en Enero.»). La indicación anterior, del 19/11, era antes de la 2.ª semana de diciembre.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!O18**
+  - Antes: ¿Ya salió de digitalización? Última actuación; si se acordó el escrito. Número del amparo terminado en 2021 y materia del juicio.
+  - Después: ¿Ya salió de digitalización? Última actuación; si se acordó el escrito. Número del amparo terminado en 2021 y materia del juicio. Emi lo anotó como «2638/15» (sic); se asienta en el 2638/16 por ser el que estaba en digitalización, pero en la Octava Sala existe un 2638/15 ajeno (Granados Lince contra Nacional Financiera): confirmar con Emi.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!Q18**
+  - Antes: Apuntes 19/11.
+  - Después: Apuntes 19/11. Emi, visita del 09/12/2026 (anotado «2638/15»).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Hoy · pendientes!E17**
+  - Antes: ¿Ya salió de digitalización? Última actuación. Número del amparo terminado en 2021 y materia del juicio.
+  - Después: ¿Ya salió de digitalización? Última actuación. Número del amparo terminado en 2021 y materia del juicio. Emi lo anotó como «2638/15» (sic); se asienta en el 2638/16 por ser el que estaba en digitalización, pero en la Octava Sala existe un 2638/15 ajeno (Granados Lince contra Nacional Financiera): confirmar con Emi.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Hoy · pendientes!F17**
+  - Antes: Antes de la 2.ª semana de diciembre (dicho el 19/11).
+  - Después: Enero de 2027, sin día (dicho el 09/12).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Hoy · pendientes!G17**
+  - Antes: Visita del 19/11
+  - Después: Visita del 19/11; Emi, 09/12/2026
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!A47**
+  - Antes: (vacía)
+  - Después: 09/12/2026
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!B47**
+  - Antes: (vacía)
+  - Después: TFCA
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!C47**
+  - Antes: (vacía)
+  - Después: Tercera Sala
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!D47**
+  - Antes: (vacía)
+  - Después: 1028/15
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!E47**
+  - Antes: (vacía)
+  - Después: Emi preguntó por el expediente: «El 2do cuaderno lo tiene el área de amparos / La promoción lo tiene la Mesa 5 de Audiencias».
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!F47**
+  - Antes: (vacía)
+  - Después: 2.º cuaderno en el área de amparos; promoción pendiente en la Mesa 5 de Audiencias (no dijo cuál).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!G47**
+  - Antes: (vacía)
+  - Después: Acuerdo de la promoción en la Mesa 5; por qué el 2.º cuaderno está en el área de amparos.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!H47**
+  - Antes: (vacía)
+  - Después: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!A48**
+  - Antes: (vacía)
+  - Después: 09/12/2026
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!B48**
+  - Antes: (vacía)
+  - Después: TFCA
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!C48**
+  - Antes: (vacía)
+  - Después: Octava Sala
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!D48**
+  - Antes: (vacía)
+  - Después: 2638/16 (Emi anotó «2638/15»)
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!E48**
+  - Antes: (vacía)
+  - Después: «Sigue en digitalización, dejé mis datos y volver en Enero.»
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!F48**
+  - Antes: (vacía)
+  - Después: Sigue en digitalización; Emi dejó sus datos.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!G48**
+  - Antes: (vacía)
+  - Después: Volver en enero de 2027 (sin día). Confirmar con Emi que es el 2638/16.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!H48**
+  - Antes: (vacía)
+  - Después: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!A49**
+  - Antes: (vacía)
+  - Después: 09/12/2026
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!B49**
+  - Antes: (vacía)
+  - Después: San Lázaro
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!C49**
+  - Antes: (vacía)
+  - Después: 1.er TCC Trabajo, 1.er Circuito
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!D49**
+  - Antes: (vacía)
+  - Después: 929/17
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!E49**
+  - Antes: (vacía)
+  - Después: DT 346/2026: «41 asuntos más antes de listarlo.»
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!F49**
+  - Antes: (vacía)
+  - Después: Sin listar; según Emi, 41 asuntos antes (no dijo quién se lo informó).
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!G49**
+  - Antes: (vacía)
+  - Después: Fecha de sesión; si el INDEP está reconocido como tercero interesado.
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!H49**
+  - Antes: (vacía)
+  - Después: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+  - Fuente: FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!A50**
+  - Antes: (vacía)
+  - Después: 09/12/2026
+  - Fuente: Fotos de Emi del 09/12/2026 (PDF en la entrega 77 de INDEP); FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!B50**
+  - Antes: (vacía)
+  - Después: San Lázaro
+  - Fuente: Fotos de Emi del 09/12/2026 (PDF en la entrega 77 de INDEP); FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!C50**
+  - Antes: (vacía)
+  - Después: 3.er TCC Trabajo, 1.er Circuito
+  - Fuente: Fotos de Emi del 09/12/2026 (PDF en la entrega 77 de INDEP); FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!D50**
+  - Antes: (vacía)
+  - Después: 4903/14
+  - Fuente: Fotos de Emi del 09/12/2026 (PDF en la entrega 77 de INDEP); FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!E50**
+  - Antes: (vacía)
+  - Después: Emi fotografió el cuaderno del DT 1151/2025 (fojas 2 a 32, 43 fotos) y la demanda laboral inicial (33 fotos); leídos íntegros el 09/12/2026.
+  - Fuente: Fotos de Emi del 09/12/2026 (PDF en la entrega 77 de INDEP); FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!F50**
+  - Antes: (vacía)
+  - Después: Laudo absolutorio de 11/02/2025; alegatos del INDEP de 2025 extemporáneos; sin adhesivo en las fojas fotografiadas y sin amparo propio (oficio 2326/2025). Detalle en «Amparos».
+  - Fuente: Fotos de Emi del 09/12/2026 (PDF en la entrega 77 de INDEP); FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!G50**
+  - Antes: (vacía)
+  - Después: Si ya se listó y si se acordó el apersonamiento del 07/12 (tercera semana de enero de 2027).
+  - Fuente: Fotos de Emi del 09/12/2026 (PDF en la entrega 77 de INDEP); FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Bitácora de visitas!H50**
+  - Antes: (vacía)
+  - Después: Fotos de Emi del 09/12/2026 (PDF en la entrega 77 de INDEP); FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+  - Fuente: Fotos de Emi del 09/12/2026 (PDF en la entrega 77 de INDEP); FUENTE_dichos_Emi_2026-12-09.md (entrega 77 de INDEP): visita del 09/12/2026, cita literal
+- **Estado por expediente!A2**
+  - Antes: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026); si el apersonamiento es electrónico y está acordado, también cuenta (Emi, 08/12/2026 11:54). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 08/12/2026 (v11): visitas del 02 y 03/12, lo que Emi informó por chat el 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.
+  - Después: Una fila por expediente (14 asuntos), en el orden del edificio: de la Primera Sala (piso 3) a la Octava (piso 10). «Apersonado» quiere decir que ya acordaron el apersonamiento y devolvieron el poder (definición de Emi del 08/12/2026); si el apersonamiento es electrónico y está acordado, también cuenta (Emi, 08/12/2026 11:54). Verde, apersonado; ámbar, acordado o poder devuelto pero falta lo otro; rojo claro, presentado sin acuerdo, no apersonado o sin dato. «N.º» es el número del expediente en el reporte maestro, para cruzarlo con el reporte impreso. Amarillo: dato que falta conseguir. Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Ninguna fecha de esta hoja es un plazo calculado: son fechas de actuaciones o las que dijo la Sala, el Colegiado o el licenciado. Corte del 09/12/2026 (v12): visitas del 02, 03 y 09/12, fotos del cuaderno del DT 1151/2025 y de la demanda del 4903/14 (09/12), lo que Emi informó por chat el 08/12, fotos ordenadas el 07/12, control del licenciado del 07/12, compilación de apersonamientos del 08/12 y Boletín TFCA hasta el 07/12.
+  - Fuente: Versión de la tabla (v12, 09/12/2026)
+- **Hoy · pendientes!A2**
+  - Antes: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v11: 08/12/2026, con la compilación de apersonamientos actualizada ese día. «N.º» es el número del expediente en el reporte maestro.
+  - Después: Guía corta para el recorrido, en el orden del edificio (piso 3 al 10) y después San Lázaro. El detalle de cada asunto está en «Estado por expediente»; lo ya visitado, en «Bitácora de visitas»; los amparos, en «Amparos». Las Salas salen de vacaciones el 15/12/2026 (dicho en la Sexta Sala el 19/11; no hay acuerdo publicado). Las fechas de la columna «Cuándo» son las que dijo la Sala, el Colegiado o el licenciado: ninguna es un plazo calculado. Las hojas «Expedientes» y «San Lázaro», al final, son la guía original de las visitas del 20 y 21/10/2026 y se conservan sin cambios. Corte de la v12: 09/12/2026, con la visita de ese día y la compilación de apersonamientos del 08/12. «N.º» es el número del expediente en el reporte maestro.
+  - Fuente: Versión de la tabla (v12, 09/12/2026)
+- **Amparos!A2**
+  - Antes: Cada amparo ligado a su expediente laboral. Orden: vivos, por presentar, sin identificar y concluidos; dentro de cada grupo, por Sala. Ningún plazo se computa sin constancia de notificación: las fechas de vencimiento que aparecen son las que dio la fuente citada, no un cálculo de esta tabla. El número que la Sala da al cuaderno de amparo no es el del Colegiado. Actualizado el 08/12/2026.
+  - Después: Cada amparo ligado a su expediente laboral. Orden: vivos, por presentar, sin identificar y concluidos; dentro de cada grupo, por Sala. Ningún plazo se computa sin constancia de notificación: las fechas de vencimiento que aparecen son las que dio la fuente citada, no un cálculo de esta tabla. El número que la Sala da al cuaderno de amparo no es el del Colegiado. Actualizado el 09/12/2026.
+  - Fuente: Versión de la tabla (v12, 09/12/2026)

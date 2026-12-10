@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-09 · TFCA v12 e INDEP v39 vigentes, en GitHub y en Drive
+
+- Agente: Claude (Opus 5.5, subagente de la sesión con Emi)
+- Solicitud: agente principal de la sesión con Emi, 09/12/2026: tabla TFCA v12 con la visita del 09/12 y la lectura íntegra del cuaderno del DT 1151/2025 y de la demanda del 4903/14; integrar el maestro INDEP de la entrega 77 (v38) y, por el ajuste posterior, el de la entrega 78 (v39, correcciones de la auditoría), que también se aplicaron a la v12.
+- Cambios: `cerebro/fuentes/tfca/cd6060f3ca95_Expedientes_TFCA_y_San_Lazaro.xlsx` (v12: 75 celdas registradas con fuente, 4 filas nuevas en la Bitácora, 2 estilos registrados; ningún plazo calculado); `cerebro/fuentes/indep/990447030618_…xlsx` (v39, vigente) y `cerebro/fuentes/indep/7c37c89129a5_…xlsx` (v38, anterior), copias idénticas sin PDF ni dichos. Evidencia en `cerebro/evidencia/tfca_v12_2026-12-09/`. Drive «Castorena · Tablas vigentes»: TFCA v12 (11UXFOnEqFmrjngYAJYL1pV33nOQT2R7a) e INDEP v39 (1KR1pudbaDd2zN74JYzJQ0swG0I_sz035) con nombre fijo; v11, v37, v38 y una compilación preliminar de la v12 sin las correcciones (2bf71e8df26d) a Anteriores; LÉEME nuevo (1hdayR_QlL_FYSbL7_VMCbdCvMJCtUow3). Carpeta maestra: 00 · TFCA v12 (1G0tOKH6ShTTUdvsPFYkzucJkv96zljjA) y 02 · JFCA control v39 (183cUxY3T_RP2opslp2qwgw16c14NTj4O); las anteriores, a la papelera.
+- Archivos: `cerebro/fuentes/tfca/` (uno nuevo), `cerebro/fuentes/indep/` (dos nuevos), `cerebro/evidencia/tfca_v12_2026-12-09/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-09_1811.json` y este registro.
+- Verificación: v11 contra v12 celda por celda (0 diferencias sin registrar), PDF con encabezado «v12, 09/12/2026»; manifiestos de las entregas 77 y 78 verificados; `comparar_excel.py` (ESTRUCTURA_BASE_VALIDADA; PRESERVACION_VALIDADA v37→v38, 12 celdas, y v38→v39, 2 celdas); los archivos subidos a Drive, descargados de vuelta con SHA-256 igual; `validar_matriz.py` → aprobado; `auditar_hashes.py` → CORRECTO; `ia/test_guard.py` → aprobado.
+- Pendiente: confirmar con Emi el «2638/15»; Escritorio e iCloud, al final.
+
 ## 2026-12-08 · Cierre diario sin cambios
 
 - Agente: Claude Code (ejecución programada)
