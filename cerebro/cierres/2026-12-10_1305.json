@@ -1,0 +1,68 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-10T13:05:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "df3fd9e",
+  "Agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+  "motivo": "Emi, 10/12/2026 12:57: «el de Grupo Editorial Fac ese que onda, el del acumulado». Consulta del Boletín Jurisdiccional y actualización del ID 13 dentro de la rutina autorizada.",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "Boletín Jurisdiccional TFJA: 4805/23-17-01-1 y 2503/24-17-03-6"
+    ],
+    "no_accesibles": [
+      "texto completo de la sentencia del 30/04/2025 (efectos)",
+      "constancias de cumplimiento",
+      "Escritorio e iCloud"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-3126408f617d",
+    "no_laborales_tfja": "no_laborales_tfja-3126408f617d",
+    "cotejo_liverpool": "cotejo_liverpool-3126408f617d",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-3126408f617d",
+    "archivo_muerto": "archivo_muerto-3126408f617d"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-f2fe0fe73f05",
+    "no_laborales_tfja": "no_laborales_tfja-f2fe0fe73f05",
+    "cotejo_liverpool": "cotejo_liverpool-f2fe0fe73f05",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-f2fe0fe73f05",
+    "archivo_muerto": "archivo_muerto-f2fe0fe73f05"
+  },
+  "hash_checks": {
+    "libro": "f2fe0fe73f05a351b76a8aa47899b304cc005308ec54a39e0fa7d256d9c143d5",
+    "drive_descargado": "f2fe0fe73f05a351b76a8aa47899b304cc005308ec54a39e0fa7d256d9c143d5",
+    "cotejo": "6,436 celdas; 83 diferencias registradas",
+    "recalc": "0 errores"
+  },
+  "changes": [
+    "ID 13: sentencia del 30/04/2025 firme desde el 13/06/2025; acumulación del 2503/24-17-03-6; sin publicaciones posteriores al 11/07/2025.",
+    "Reporte Google Docs: novedad en ID 13."
+  ],
+  "dudas": [
+    "A qué demanda corresponde el oficio SAT sobreseído.",
+    "Efectos de la nulidad y su cumplimiento."
+  ],
+  "sync": {
+    "github": "este commit",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Revisar con el Licenciado el cumplimiento; leer la sentencia."
+}

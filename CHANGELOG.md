@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-10 · Libro único f2fe0fe73f05: Grupo Editorial FA-C (ID 13)
+
+- Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+- Solicitud: Emi, 10/12/2026 12:57: «el de Grupo Editorial Fac ese que onda, el del acumulado».
+- Cambios: ID 13 (B, D, E, F, G, I) y Visitas I5 con el Boletín Jurisdiccional del TFJA; una fila en Fuentes y 7 en la Bitácora. Reporte de Google Docs: novedad en ID 13. Libro vigente en Drive 1k_iU3TAKRA83EMT6fXvB-lRsXCpa6c4g; el anterior a Anteriores.
+- Archivos: `cerebro/fuentes/asuntos_despacho/`, `cerebro/evidencia/asuntos_despacho_2026-12-10_v5/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-10_1305.json` y este registro.
+- Verificación: cotejo 6,436 celdas (83 diferencias registradas); recalc sin errores; Drive con SHA-256 igual; validadores (ver commit).
+- Pendiente: efectos y cumplimiento de la sentencia; Panel; Escritorio e iCloud.
+
 ## 2026-12-10 · Libro único 3126408f617d: amparo 1189/2026 (ID 9) y novedades en el reporte
 
 - Agente: Claude Code (sesión con Emi; claude-opus-5-5)
