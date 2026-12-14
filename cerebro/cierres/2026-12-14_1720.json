@@ -1,0 +1,75 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-14T17:20:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "0f1f838",
+  "Agente": "Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)",
+  "motivo": "Emi, 14/12/2026 16:51: respuestas a las 18 dudas del 10/12/2026; investigar y decidir las dudas 1, 4, 7, 9, 12, 13, 14 y 15; actualizar el Excel con formato para el Licenciado y las otras dos copias «bajo las estrictas reglas y parámetros» y entregar también en PDF. 17:08: «solo quita los que no me corresponde el 5, 19 y 20 creo». 17:26: sobre los ID 19 y 20, «Sí, quítalos».",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "Respuestas de Emi del 14/12/2026 en el hilo de la tarea",
+      "Formato «REPORTE CONCENTRADO EXPEDIENTES» (2026_ordenado) de Emi",
+      "Carpeta FICTA 2.0 en Drive",
+      "Boletín Jurisdiccional del TFJA (ID 16, 24 y 25)",
+      "Libro único 33cfac730f4e, reporte del 10/12/2026 y Excel del Licenciado del 09/12/2026"
+    ],
+    "no_accesibles": [
+      "Escritorio e iCloud (Mac no enlazada)"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-33cfac730f4e",
+    "no_laborales_tfja": "no_laborales_tfja-33cfac730f4e",
+    "cotejo_liverpool": "cotejo_liverpool-33cfac730f4e",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-33cfac730f4e",
+    "archivo_muerto": "archivo_muerto-33cfac730f4e"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-a01ef77ab5bf",
+    "no_laborales_tfja": "no_laborales_tfja-a01ef77ab5bf",
+    "cotejo_liverpool": "cotejo_liverpool-a01ef77ab5bf",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-a01ef77ab5bf",
+    "archivo_muerto": "archivo_muerto-a01ef77ab5bf"
+  },
+  "hash_checks": {
+    "libro": "a01ef77ab5bf59273d25c1c57cf80f4db09033f9083d2bd90eb067cbc491ad96",
+    "drive_descargado": "a01ef77ab5bf59273d25c1c57cf80f4db09033f9083d2bd90eb067cbc491ad96",
+    "cotejo": "5,598 celdas; 502 diferencias registradas",
+    "recalc": "0 errores; 296 fórmulas",
+    "excel_licenciado": "83630a5cf3fdd7fb1e4527d7c5c47119d2c3a4b355bbf4517ae60c5489b828d0 (Drive, dos copias, descargado de vuelta)",
+    "pdf_reporte": "648ed532bf12daad6b1b3dfcc73f14a52b8de668241f275d048065f63d5b7203 (Drive, dos copias, descargado de vuelta)"
+  },
+  "changes": [
+    "Concentrado: ID 35 de alta (antes A1); ID 5 en pausa; cambios en los ID 2, 3, 7, 9, 13, 14, 16, 24, 25 y 33; altas A1 a A4 resueltas. 31 filas en la Bitácora.",
+    "Reporte nuevo «Asuntos del despacho · Estado al 14/12/2026» con el formato ordenado de Emi, en Google Docs y PDF (42 hojas); sin los ID 5, 19 y 20 por indicación de Emi.",
+    "Excel del Licenciado «CONCENTRADO DE EXPEDIENTES al 14-12-2026.xlsx»: filas del # 2 al # 20 actualizadas y # 24 a # 35 agregadas; hoja «Versión 29-09 (original)» sin cambios. Los # 5, 19 y 20 llevan la nota de que no le corresponden a Emi y no se actualizaron.",
+    "Drive: vigentes y copias en «00»; versiones anteriores a Anteriores; LÉEME nuevo."
+  ],
+  "dudas": [
+    "ID 11: fecha de entrega del memorándum y quién lo pidió, sin constancia.",
+    "ID 24 y 25: se propone unirlos; pendiente de Emi.",
+    "El JSON del Panel sigue generado de una versión anterior del libro."
+  ],
+  "sync": {
+    "github": "este commit (preparado; publicación pendiente de la decisión de Emi)",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Confirmar con Emi los ID 19 y 20 y la publicación de este commit; regenerar el JSON del Panel; copiar a Escritorio e iCloud cuando la Mac esté enlazada."
+}
