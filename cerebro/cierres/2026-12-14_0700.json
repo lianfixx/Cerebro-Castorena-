@@ -1,0 +1,73 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-14T07:00:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "96f434c",
+  "Agente": "Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)",
+  "motivo": "Emi, 10/12/2026 15:24: reescribir completo el reporte de asuntos sin INDEP con su documento como base, «Actualiza la tabla por favor» y «Dame la versión final de todo lo que no es INDEP».",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "Documento de Emi del 10/12/2026 (adjunto en la tarea)",
+      "Boletín Jurisdiccional del TFJA, 11752/26-17-07-9, consulta del 10/12/2026 (6 registros)",
+      "Libro único d1c5cb8e9e73 y reporte del 09/12/2026"
+    ],
+    "no_accesibles": [
+      "SISE (no se abrió en esta sesión)",
+      "Escritorio e iCloud (Mac no enlazada)",
+      "Dos carpetas y dos documentos de Drive citados en notas anteriores (no encontrados)"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-d1c5cb8e9e73",
+    "no_laborales_tfja": "no_laborales_tfja-d1c5cb8e9e73",
+    "cotejo_liverpool": "cotejo_liverpool-d1c5cb8e9e73",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-d1c5cb8e9e73",
+    "archivo_muerto": "archivo_muerto-d1c5cb8e9e73"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-33cfac730f4e",
+    "no_laborales_tfja": "no_laborales_tfja-33cfac730f4e",
+    "cotejo_liverpool": "cotejo_liverpool-33cfac730f4e",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-33cfac730f4e",
+    "archivo_muerto": "archivo_muerto-33cfac730f4e"
+  },
+  "hash_checks": {
+    "libro": "33cfac730f4ee2734c8d577eebf89b60d609bfa971ba09c646f114ae724e6ba6",
+    "drive_descargado": "33cfac730f4ee2734c8d577eebf89b60d609bfa971ba09c646f114ae724e6ba6",
+    "cotejo": "5,261 celdas; 212 diferencias registradas",
+    "recalc": "0 errores; 293 fórmulas"
+  },
+  "changes": [
+    "Concentrado ID 5, 6, 11, 12 y 33: 18 cambios con su fuente en la Bitácora; 3 filas nuevas en Concentrado · Fuentes.",
+    "Reporte nuevo en Google Docs «Asuntos del despacho · Estado al 10/12/2026», 52 hojas, cotejado contra el libro.",
+    "Drive: libro vigente 17X5Dsp…, anterior a Anteriores; reporte del 09/12 y primera entrega del 10/12 a Anteriores; LÉEME nuevo y el anterior a Anteriores."
+  ],
+  "dudas": [
+    "Las dudas sobre datos que solo constan en el documento de Emi se le enviaron en el hilo de la tarea; siguen abiertas.",
+    "El JSON del Panel sigue generado de una versión anterior del libro.",
+    "Auditoría de hashes: CORRECTO con 47 avisos. 39 C_huerfano en fuentes/tfca (archivos sin registro, anteriores a este cambio); 7 E_destinos (Escritorio e iCloud sin la versión vigente; en INDEP y TFCA, de fechas anteriores); 1 G_cierres (días sin cierre: 08/11, 29/11, 04/12, 05/12, 06/12, 11/12, 12/12 y 13/12)."
+  ],
+  "sync": {
+    "github": "este commit (preparado; publicación pendiente de la decisión de Emi)",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Resolver con Emi las dudas abiertas; regenerar el JSON del Panel; copiar a Escritorio e iCloud cuando la Mac esté enlazada.",
+  "nota_fecha": "El trabajo se hizo el 10/12/2026 (Drive verificado a las 18:15); este registro se preparó el 14/12/2026 a las 07:00 porque la sesión se detuvo por el límite de uso."
+}

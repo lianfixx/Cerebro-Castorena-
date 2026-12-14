@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-14 · Libro único 33cfac730f4e: reporte completo y novedades de los ID 5, 6, 11, 12 y 33
+
+- Agente: Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)
+- Solicitud: Emi, 10/12/2026: reporte completo con su documento como base, «Actualiza la tabla por favor» y versión final de todo lo que no es INDEP.
+- Cambios: Concentrado ID 5, 6, 11, 12 y 33; 18 filas en la Bitácora y 3 en Fuentes. Reporte nuevo en Google Docs (52 hojas). Libro vigente en Drive 17X5DspOmxMfu7NipnMS_4O6yLjzl_5g8; el anterior, el reporte del 09/12 y el LÉEME anterior a Anteriores.
+- Archivos: `cerebro/fuentes/asuntos_despacho/33cfac730f4e_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx`, `cerebro/evidencia/asuntos_despacho_2026-12-10_v10/`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/cierres/2026-12-14_0700.json` y este registro.
+- Verificación: cotejo 5,261 celdas (212 diferencias registradas); recalc sin errores; Drive con SHA-256 igual; validadores (ver commit).
+- Pendiente: publicar este commit (repositorio público, decisión de Emi); Panel; Escritorio e iCloud; dudas abiertas con Emi.
+
 ## 2026-12-10 · Libro único d1c5cb8e9e73: D.A. 229/2024 turnado para sentencia (ID 16)
 
 - Agente: Claude Code (sesión con Emi; claude-opus-5-5)
