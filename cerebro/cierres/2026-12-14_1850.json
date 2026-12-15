@@ -1,0 +1,47 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-14T18:50:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "6a4908f",
+  "Agente": "Claude Code (ejecución programada)",
+  "motivo": "Cierre diario programado de la matriz.",
+  "scope": {
+    "families_reviewed": 5,
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "lianfixx/INDEP main (entregas 80, 81 y 82)",
+      "Google Drive: libro único y Concentrado del 14/12/2026"
+    ],
+    "no_accesibles": [
+      "Escritorio e iCloud (Mac no enlazada)"
+    ]
+  },
+  "versions_before": {
+    "todas": "a01ef77ab5bf (libro único); INDEP v40 6562a9d5f2cc"
+  },
+  "versions_after": {
+    "todas": "sin cambio"
+  },
+  "hash_checks": {
+    "indep_manifiestos": "entregas 80, 81 y 82: 9 archivos cada una, 0 errores",
+    "indep_excel": "las tres entregas referencian el Excel de la entrega 79 (6562a9d5f2cc, ya copiado en fuentes/indep)",
+    "drive": "sin archivos nuevos o modificados después del libro a01ef77ab5bf (creados 14/12/2026 17:17-17:28 hora local)"
+  },
+  "changes": [
+    "Sin cambios: no hay tabla validada nueva. Las entregas 80 a 82 de INDEP son seguimientos de boletines JFCA (216, 217 y 218) sin cambio del Excel; no se reescribió ningún Excel."
+  ],
+  "dudas": [
+    "Heredadas del cierre del 14/12: ID 11 (fecha del memorándum), ID 24 y 25 (unirlos), JSON del Panel por regenerar."
+  ],
+  "sync": {
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Copiar a Escritorio e iCloud cuando la Mac esté enlazada; esperar instrucciones de Emi sobre las dudas heredadas."
+}

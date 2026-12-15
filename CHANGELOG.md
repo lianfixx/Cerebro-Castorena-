@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-14 · Cierre diario programado: sin cambios
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: cierre diario de la matriz.
+- Cambios: ninguno en las tablas. Las entregas 80 a 82 de INDEP (boletines 216, 217 y 218) no cambian el Excel; sus manifiestos verifican sin errores. Drive sin archivos nuevos.
+- Archivos: `cerebro/cierres/2026-12-14_1850.json`, `cerebro/ESTADO.json` y este registro.
+- Verificación: validar_matriz.py, 0 errores.
+- Pendiente: Escritorio e iCloud; dudas heredadas del 14/12.
+
 ## 2026-12-14 · Libro único a01ef77ab5bf: respuestas de Emi a las dudas del reporte (ID 35)
 
 - Agente: Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)
