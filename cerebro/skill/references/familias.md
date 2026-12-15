@@ -8,6 +8,8 @@ Inventario físico por caja y número, no universo de juicios únicos. Conservar
 
 Conservar IDs y las relaciones entre catálogo, vistas, bitácora, fuentes y validación. Recuperar estructura/formato antes de editar. No borrar una fila por ausencia en otra versión. Comparar altas/bajas como diferencias y confirmar motivo cuando afecte alcance. No aplicar una exclusión genérica de todas las “Salas”: el libro contiene órganos TFJA/TJACDMX. Diferenciar esos órganos del control laboral JFCA/TFCA. No reintroducir en automático asuntos históricos ausentes en el actual.
 
+El reporte impreso, el Excel del Licenciado y sus copias siguen [reporte del Concentrado](reporte-concentrado.md): redacción de Emi como base, un formato por asunto, ID 5, 19 y 20 fuera del reporte y el ID 25 unido al 24 desde el 15/12/2026.
+
 ## Asuntos INDEP (Juntas y Salas)
 
 Leer el procedimiento INDEP en `lianfixx/INDEP`, rama `main`: ACTUAL, OPERACION, continuidad y última entrega validada. El `main` de `lianfixx/Cerebro-Castorena-` contiene el catálogo y no sustituye esa fuente operativa. Un ACTUAL atrasado por fallo de Drive no obliga a ignorar entregas posteriores acreditadas. Conservar relación lógica-vs-proveedor: master v20 puede ser versión4 de Library; el número de entrega no es número de Excel.

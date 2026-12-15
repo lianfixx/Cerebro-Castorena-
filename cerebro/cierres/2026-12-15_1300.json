@@ -1,0 +1,92 @@
+{
+  "schema_version": "castorena-cierre-v1",
+  "fecha_hora_local": "2026-12-15T13:00:00-06:00",
+  "timezone": "America/Mexico_City",
+  "base_matrix_commit": "ad355a8",
+  "Agente": "Claude Code (hilo de la tarea «Cerrar el Concentrado: skill, Panel y auditoría final», con Emi)",
+  "motivo": "Emi, 15/12/2026 11:23: «dime que sigue de acuerdo a lo que te pedí, para que quedé todo listo, ordenado, centralizado, actualizado tanto en skill y Claude normal, auditado y finalizado, tienes mi sí a todo». 11:30: «2.- Sí» (unir ID 24 y 25), «3.- No me acuerdo del día y lo pidió el Licenciado Castorena» (memorándum ID 11), «4.- Jane es un abogado del equipo Leyva que lleva esos expedientes» (ID 7 y 8). 11:41: «audita a fondo por favor».",
+  "scope": {
+    "families_reviewed": 5,
+    "families": [
+      "concentrado",
+      "no_laborales_tfja",
+      "cotejo_liverpool",
+      "cotejo_acuses_indep",
+      "archivo_muerto"
+    ],
+    "indep_modified": false,
+    "tfca_modified": false,
+    "emails_sent": false,
+    "drafts_created": false,
+    "source_tables_modified": false
+  },
+  "coverage": {
+    "leidas": [
+      "Respuestas de Emi del 15/12/2026 en el hilo de la tarea",
+      "SISE del CJF (ID 2, 3, 9, 10, 12, 18, 24, 26, 29 y 30) y Boletín Jurisdiccional del TFJA, consultados el 15/12/2026",
+      "Libro único a01ef77ab5bf, reporte y Excel del Licenciado del 14-15/12/2026, carpetas «Castorena · Tablas vigentes», «00» y «Anteriores» de Drive"
+    ],
+    "no_accesibles": [
+      "Escritorio e iCloud (Mac no enlazada)",
+      "TJACDMX en línea (ID 11, origen de los ID 3 y 10, alta A2), toca 536/2026 del ID 8 y SCJN directa: sin consulta pública utilizable desde esta sesión",
+      "ID 17, 19, 20, 33 y 34 y alta A3: sin número de expediente para consultar",
+      "ID 33: páginas 4 y 5 del testimonio y anexos A3, D, F y G (no localizados en Drive)"
+    ]
+  },
+  "versions_before": {
+    "concentrado": "concentrado-a01ef77ab5bf",
+    "no_laborales_tfja": "no_laborales_tfja-a01ef77ab5bf",
+    "cotejo_liverpool": "cotejo_liverpool-a01ef77ab5bf",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-a01ef77ab5bf",
+    "archivo_muerto": "archivo_muerto-a01ef77ab5bf"
+  },
+  "versions_after": {
+    "concentrado": "concentrado-de049752341c",
+    "no_laborales_tfja": "no_laborales_tfja-de049752341c",
+    "cotejo_liverpool": "cotejo_liverpool-de049752341c",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-de049752341c",
+    "archivo_muerto": "archivo_muerto-de049752341c"
+  },
+  "versions_intermediate": {
+    "concentrado": "concentrado-03cb1c27c368",
+    "no_laborales_tfja": "no_laborales_tfja-03cb1c27c368",
+    "cotejo_liverpool": "cotejo_liverpool-03cb1c27c368",
+    "cotejo_acuses_indep": "cotejo_acuses_indep-03cb1c27c368",
+    "archivo_muerto": "archivo_muerto-03cb1c27c368"
+  },
+  "hash_checks": {
+    "libro_v12": "03cb1c27c368e40f7b0ea618d9ccfd10be4b7a3d99bcac8e4e60d2ad09e194a9 (133440 B; Drive 11:39-12:56, descargado de vuelta)",
+    "libro": "de049752341c90c96efb26bd2800ccdb15d60e8d429bf3cf9eadfec08a087319 (148131 B)",
+    "drive_descargado": "de049752341c (vigentes 1I8LwFzgGVYrQzVhgDu21jD1JAzB3jrNK y «00» 1iKQY-ynTaAC2Q2NSyor0IZHk7I2hU3YR)",
+    "cotejo_v12": "5,745 celdas; 170 diferencias registradas",
+    "cotejo_v13": "6,454 celdas; 782 diferencias registradas; 67 cambios de contenido en la Bitácora",
+    "recalc": "0 errores; 310 fórmulas",
+    "excel_licenciado": "2bbd84be9c5c36b9a1b434a9fecb83da724956a5a36ebc9c25ec84a202141e50 (vigentes 11bJNRCnkTdnx1l72MvJ7XDqaGvpYeDZP y «00» 1GvGSR3ibXW1Fok6vyy7AdxZuvgfR42e3, descargados de vuelta)",
+    "pdf_reporte": "079bf5ab5798e40a2836ae64ace5e8fd222344199c2e6b7501c306fb43fd1821 (45 hojas; vigentes 177lW7N2gLb2YoqFs5J_BwZX6WOSwOPTm y «00» 1Yoh31WNPK2b3SSsBDjVeuAd9jTNIqwqs, descargados de vuelta)",
+    "panel": "4a26005680e9acefffd8acb2738c5014b5f73b6859a3ee4d334ec0687a52b6e2 (10PxTzh3O5KLnAhUQ2XT1LaWhBiflamsr, descargado de vuelta; generado con cerebro/panel/salidas_panel.py desde de049752341c)",
+    "leeme": "cf82f5794718 (1EzIwLcygZnFj8eN0vlHtm7FW_ZTpgLiD)"
+  },
+  "changes": [
+    "Libro 03cb1c27c368: ID 25 unido al 24 (el 25 queda como referencia), memorándum del ID 11 pedido por el Lic. Castorena (fecha de entrega no consta), Jane (equipo Leyva) en los ID 7 y 8, C68 y Resumen corregidos.",
+    "Libro de049752341c (auditoría del 15/12): ID 10 resuelto el 14/12/2026 sin amparar; ID 18 y 26 concluidos; ID 24 con la R.F. 115/2026 turnada el 14/12/2026 a la Ponencia 2; ID 2 turnado el 30/10/2026 a la Ponencia 1; ID 3 archivado el 15/10/2026; ID 4 contra Sofimex; ID 7 en pruebas; ID 8 con sentencia del 30/01/2026 y apelación 536/2026; ID 9, 12, 29, 30 y 33 precisados.",
+    "Reporte «Asuntos del despacho · Estado al 15/12/2026» corregido en Google Docs con los mismos hechos y PDF nuevo de 45 hojas; encabezados y listas numeradas revisados hoja por hoja.",
+    "Excel del Licenciado al 15-12-2026: 55 celdas actualizadas contra el libro; # 5, 19 y 20 con la nota de que no le corresponden a Emi.",
+    "Panel regenerado desde el libro vigente; generador agregado en cerebro/panel/salidas_panel.py.",
+    "Drive: siete archivos nuevos (vigentes y «00»), versiones anteriores y LÉEME del 14/12 a «Anteriores» con fecha y hash en el nombre; LÉEME nuevo.",
+    "Skill matriz-castorena 1.7.0: referencia nueva references/reporte-concentrado.md con las reglas de Emi del 10 al 15/12/2026 para el reporte, el Excel del Licenciado y sus copias."
+  ],
+  "dudas": [
+    "ID 2: la nota del secretario no está en el SISE; la fecha del TFJA del 05/11/2026 no se volvió a comprobar.",
+    "No laborales 82701 y 82702 e ID 35, 5, 6, 13 y 15: datos tomados del libro sin consulta nueva en esta sesión.",
+    "Altas A2 y A3: quién las lleva sigue sin confirmar; A5 sin decisión.",
+    "ID 11: fecha de entrega del memorándum, no consta.",
+    "auditar_hashes.py: CORRECTO con 47 avisos que ya existían antes de este cambio: 39 archivos de fuentes/ que ningún registro menciona, 7 familias con Escritorio o iCloud sin la versión vigente (Mac no enlazada) y días sin cierre (08/11, 29/11, 04-06/12 y 11-13/12/2026)."
+  ],
+  "sync": {
+    "github": "este commit",
+    "drive": "sincronizado y verificado por SHA-256",
+    "mac_escritorio": "pendiente",
+    "icloud": "pendiente"
+  },
+  "proximo_paso": "Copiar libro, PDF, Excel del Licenciado y Panel al Escritorio e iCloud cuando la Mac esté enlazada; pedir a Emi las páginas 4 y 5 y los anexos A3, D, F y G del ID 33; avisar al Licenciado que el ID 10 se resolvió sin amparar."
+}

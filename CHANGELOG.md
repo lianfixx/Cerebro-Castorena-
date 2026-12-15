@@ -11,6 +11,15 @@ Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada e
 - Verificación: validar_matriz.py, 0 errores.
 - Pendiente: Escritorio e iCloud; dudas heredadas del 14/12.
 
+## 2026-12-15 · Libro único de049752341c, reporte auditado, Panel y skill 1.7.0 (ID 10)
+
+- Agente: Claude Code (hilo de la tarea «Cerrar el Concentrado: skill, Panel y auditoría final», con Emi)
+- Solicitud: Emi, 15/12/2026: dejar todo listo y auditado en la skill y en Claude («tienes mi sí a todo»); unir ID 24 y 25; quién pidió el memorándum del ID 11; quién es Jane; «audita a fondo por favor».
+- Cambios: libro 03cb1c27c368 (respuestas de Emi) y de049752341c (auditoría: ID 10 resuelto sin amparar, ID 18 y 26 concluidos, ID 24 con R.F. 115/2026; cambios en ID 2, 3, 4, 7, 8, 9, 12, 29, 30 y 33). Reporte del 15/12 en Google Docs y PDF (45 hojas), Excel del Licenciado al 15-12-2026, Panel regenerado y LÉEME nuevo en Drive. Skill 1.7.0 con `references/reporte-concentrado.md`.
+- Archivos: `cerebro/fuentes/asuntos_despacho/03cb1c27c368_…xlsx`, `cerebro/fuentes/asuntos_despacho/de049752341c_…xlsx`, `cerebro/evidencia/asuntos_despacho_2026-12-15_v12/`, `cerebro/evidencia/asuntos_despacho_2026-12-15_v13/`, `cerebro/panel/salidas_panel.py`, `cerebro/skill/SKILL.md`, `cerebro/skill/references/reporte-concentrado.md`, `cerebro/skill/references/familias.md`, `cerebro/HISTORIAL.json`, `cerebro/MATRIZ.json`, `cerebro/SINCRONIZACION.json`, `cerebro/ESTADO.json`, `cerebro/CONTINUIDAD.md`, `cerebro/cierres/2026-12-15_1300.json` y este registro.
+- Verificación: cotejo 6,454 celdas (782 diferencias registradas); recalc sin errores; siete archivos de Drive con SHA-256 igual al bajarlos; validadores (ver commit).
+- Pendiente: Escritorio e iCloud (Mac no enlazada); ID 33, páginas 4-5 y anexos A3, D, F y G.
+
 ## 2026-12-14 · Libro único a01ef77ab5bf: respuestas de Emi a las dudas del reporte (ID 35)
 
 - Agente: Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)

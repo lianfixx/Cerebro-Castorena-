@@ -3,8 +3,8 @@ name: matriz-castorena
 description: >-
   Mantener el cerebro y matriz documental de Castorena Abogados para Emi: Archivo muerto, Concentrado de Expedientes, control INDEP de Juntas y Salas, guía Expedientes TFCA, No laborales (TFJA), Cotejo Grupo Liverpool y Cotejo acuses INDEP, sincronizados en GitHub, Drive e iCloud. Usar al recuperar tablas vigentes, comparar versiones, auditar contexto, cerrar el día, incorporar novedades, crear otra tabla de asuntos del despacho o continuar con ChatGPT, Claude o Gemini. Consultar antes de incorporar cualquier nueva familia de tablas; coordinar el procedimiento INDEP sin reemplazarlo ni duplicar sus escrituras.
 metadata:
-  version: "1.6.2"
-  release_date: "2026-11-09"
+  version: "1.7.0"
+  release_date: "2026-12-15"
   language: "es-MX"
 ---
 
@@ -13,7 +13,7 @@ metadata:
 ## Recuperar la fuente común
 
 1. Leer el directorio `cerebro` de `lianfixx/Cerebro-Castorena-`, **rama `main`**: `MATRIZ.json`, `HISTORIAL.json`, `CONTINUIDAD.md` y `ESTADO.json`. URL: https://github.com/lianfixx/Cerebro-Castorena-/tree/main/cerebro . La ubicación anterior `lianfixx/INDEP`, rama `matriz-castorena`, es un antecedente histórico. Para INDEP operativo consultar siempre **`lianfixx/INDEP`, rama `main`**, su procedimiento y su continuidad más reciente.
-2. Recuperar fuentes por IDs/enlaces del catálogo y verificar bytes y SHA-256. La skill instalada contiene reglas, no una copia viva de todas las conversaciones. Leer [operación](references/operacion.md) y [familias](references/familias.md).
+2. Recuperar fuentes por IDs/enlaces del catálogo y verificar bytes y SHA-256. La skill instalada contiene reglas, no una copia viva de todas las conversaciones. Leer [operación](references/operacion.md) y [familias](references/familias.md). Para el reporte impreso de asuntos del despacho (sin INDEP), el Excel del Licenciado y sus copias, leer [reporte del Concentrado](references/reporte-concentrado.md).
 3. Registrar en la continuidad las decisiones directas visibles de Emi y las decisiones de implementación del agente por separado, con su procedencia; no presentarlas como conversaciones históricas recuperadas.
 4. Verificar capacidades reales de cada entorno: lectura del cerebro público en GitHub, acceso autorizado a `lianfixx/INDEP` y proveedores externos, Drive, archivos, historial, conversaciones, edición, ejecución y programación. La lectura pública del cerebro no concede acceso a otras fuentes ni permisos de escritura. No atribuir acceso por estar instalada la skill. Consultar [portabilidad](references/portabilidad.md).
 5. Indicar qué fuentes se recuperaron realmente. Si la búsqueda de conversaciones falla, conservar ese hueco y trabajar con evidencia accesible. No afirmar lectura masiva, exhaustividad, trazabilidad perfecta ni equivalencia entre una etiqueta de versión y bytes históricos.

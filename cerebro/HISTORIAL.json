@@ -7224,8 +7224,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -7242,6 +7242,108 @@
       "scope_note": "Decimotercera versión del libro único (14/12/2026 17:20). Respuestas de Emi del 14/12/2026 a las 18 dudas del 10/12: alta del ID 35 (juicio en línea 0134-2024-02-C-09-12-01-02-L, Décimo Segunda Sala Regional Metropolitana; actor persona física, nombre solo en el reporte de Drive), ID 5 en pausa por indicación de Emi, y cambios en los ID 2, 3, 7, 9, 13, 14, 16, 24, 25 y 33; altas A1 a A4 resueltas. 31 filas en la Bitácora. Cotejo contra 33cfac730f4e: 5,598 celdas, 502 diferencias registradas (evidencia/asuntos_despacho_2026-12-14_v11/). Reporte «Asuntos del despacho · Estado al 14/12/2026» en Google Docs y PDF, y Excel del Licenciado «CONCENTRADO DE EXPEDIENTES al 14-12-2026.xlsx» (27 asuntos).",
       "legal_validation_implied": false,
       "derived_from": "concentrado-33cfac730f4e",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "concentrado-03cb1c27c368",
+      "family_id": "concentrado",
+      "sha256": "03cb1c27c368e40f7b0ea618d9ccfd10be4b7a3d99bcac8e4e60d2ad09e194a9",
+      "size_bytes": 133440,
+      "snapshot_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T11:39:00-06:00",
+            "derived_from": "concentrado-a01ef77ab5bf"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1HxFewOmZagQvMA85SXdP_AxOX--ivjwh",
+            "title": "Castorena · Asuntos del despacho (sin INDEP) (15-12-2026 11-39, 03cb1c27c368).xlsx",
+            "parent_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimocuarta versión del libro único (15/12/2026 11:39). Respuestas de Emi del 15/12/2026: el ID 25 se unió al 24 (el 25 queda como referencia); el memorándum del ID 11 lo pidió el Lic. Castorena, sin fecha de entrega; Jane, abogado del equipo Leyva, lleva los ID 7 y 8. Corrección de C68 y del Resumen («Con novedades» ya no cuenta filas generales). Cotejo contra a01ef77ab5bf: 5,745 celdas, 170 diferencias registradas (evidencia/asuntos_despacho_2026-12-15_v12/). Vigente en Drive de 11:39 a 12:56; sustituida el mismo día.",
+      "legal_validation_implied": false,
+      "derived_from": "concentrado-a01ef77ab5bf",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "concentrado-de049752341c",
+      "family_id": "concentrado",
+      "sha256": "de049752341c90c96efb26bd2800ccdb15d60e8d429bf3cf9eadfec08a087319",
+      "size_bytes": 148131,
+      "snapshot_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T12:56:00-06:00",
+            "derived_from": "concentrado-03cb1c27c368"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1I8LwFzgGVYrQzVhgDu21jD1JAzB3jrNK",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimoquinta versión del libro único (15/12/2026 12:56). Auditoría pedida por Emi el 15/12/2026 («audita a fondo»): consulta del SISE y del Boletín del TFJA del mismo día. ID 10 resuelto el 14/12/2026 sin amparar; ID 18 y 26 concluidos; ID 24 con la R.F. 115/2026 turnada el 14/12/2026; ID 29 y 30 del mismo juicio; cambios también en los ID 2, 3, 4, 7, 8, 9, 12 y 33. Cotejo contra 03cb1c27c368: 6,454 celdas, 782 diferencias registradas; 67 cambios de contenido en la Bitácora (evidencia/asuntos_despacho_2026-12-15_v13/). Reporte «Asuntos del despacho · Estado al 15/12/2026» en Google Docs y PDF (45 hojas, 079bf5ab5798) y Excel del Licenciado al 15-12-2026 (2bbd84be9c5c).",
+      "legal_validation_implied": false,
+      "derived_from": "concentrado-03cb1c27c368",
       "sources_of_version": [
         "concentrado-19013131d8dd",
         "no_laborales_tfja-a52c4946e09d",
@@ -7377,8 +7479,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -7395,6 +7497,108 @@
       "scope_note": "Decimotercera versión del libro único (14/12/2026 17:20). Respuestas de Emi del 14/12/2026 a las 18 dudas del 10/12: alta del ID 35 (juicio en línea 0134-2024-02-C-09-12-01-02-L, Décimo Segunda Sala Regional Metropolitana; actor persona física, nombre solo en el reporte de Drive), ID 5 en pausa por indicación de Emi, y cambios en los ID 2, 3, 7, 9, 13, 14, 16, 24, 25 y 33; altas A1 a A4 resueltas. 31 filas en la Bitácora. Cotejo contra 33cfac730f4e: 5,598 celdas, 502 diferencias registradas (evidencia/asuntos_despacho_2026-12-14_v11/). Reporte «Asuntos del despacho · Estado al 14/12/2026» en Google Docs y PDF, y Excel del Licenciado «CONCENTRADO DE EXPEDIENTES al 14-12-2026.xlsx» (27 asuntos).",
       "legal_validation_implied": false,
       "derived_from": "no_laborales_tfja-33cfac730f4e",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "no_laborales_tfja-03cb1c27c368",
+      "family_id": "no_laborales_tfja",
+      "sha256": "03cb1c27c368e40f7b0ea618d9ccfd10be4b7a3d99bcac8e4e60d2ad09e194a9",
+      "size_bytes": 133440,
+      "snapshot_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T11:39:00-06:00",
+            "derived_from": "no_laborales_tfja-a01ef77ab5bf"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1HxFewOmZagQvMA85SXdP_AxOX--ivjwh",
+            "title": "Castorena · Asuntos del despacho (sin INDEP) (15-12-2026 11-39, 03cb1c27c368).xlsx",
+            "parent_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimocuarta versión del libro único (15/12/2026 11:39). Respuestas de Emi del 15/12/2026: el ID 25 se unió al 24 (el 25 queda como referencia); el memorándum del ID 11 lo pidió el Lic. Castorena, sin fecha de entrega; Jane, abogado del equipo Leyva, lleva los ID 7 y 8. Corrección de C68 y del Resumen («Con novedades» ya no cuenta filas generales). Cotejo contra a01ef77ab5bf: 5,745 celdas, 170 diferencias registradas (evidencia/asuntos_despacho_2026-12-15_v12/). Vigente en Drive de 11:39 a 12:56; sustituida el mismo día.",
+      "legal_validation_implied": false,
+      "derived_from": "no_laborales_tfja-a01ef77ab5bf",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "no_laborales_tfja-de049752341c",
+      "family_id": "no_laborales_tfja",
+      "sha256": "de049752341c90c96efb26bd2800ccdb15d60e8d429bf3cf9eadfec08a087319",
+      "size_bytes": 148131,
+      "snapshot_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T12:56:00-06:00",
+            "derived_from": "no_laborales_tfja-03cb1c27c368"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1I8LwFzgGVYrQzVhgDu21jD1JAzB3jrNK",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimoquinta versión del libro único (15/12/2026 12:56). Auditoría pedida por Emi el 15/12/2026 («audita a fondo»): consulta del SISE y del Boletín del TFJA del mismo día. ID 10 resuelto el 14/12/2026 sin amparar; ID 18 y 26 concluidos; ID 24 con la R.F. 115/2026 turnada el 14/12/2026; ID 29 y 30 del mismo juicio; cambios también en los ID 2, 3, 4, 7, 8, 9, 12 y 33. Cotejo contra 03cb1c27c368: 6,454 celdas, 782 diferencias registradas; 67 cambios de contenido en la Bitácora (evidencia/asuntos_despacho_2026-12-15_v13/). Reporte «Asuntos del despacho · Estado al 15/12/2026» en Google Docs y PDF (45 hojas, 079bf5ab5798) y Excel del Licenciado al 15-12-2026 (2bbd84be9c5c).",
+      "legal_validation_implied": false,
+      "derived_from": "no_laborales_tfja-03cb1c27c368",
       "sources_of_version": [
         "concentrado-19013131d8dd",
         "no_laborales_tfja-a52c4946e09d",
@@ -7530,8 +7734,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -7548,6 +7752,108 @@
       "scope_note": "Decimotercera versión del libro único (14/12/2026 17:20). Respuestas de Emi del 14/12/2026 a las 18 dudas del 10/12: alta del ID 35 (juicio en línea 0134-2024-02-C-09-12-01-02-L, Décimo Segunda Sala Regional Metropolitana; actor persona física, nombre solo en el reporte de Drive), ID 5 en pausa por indicación de Emi, y cambios en los ID 2, 3, 7, 9, 13, 14, 16, 24, 25 y 33; altas A1 a A4 resueltas. 31 filas en la Bitácora. Cotejo contra 33cfac730f4e: 5,598 celdas, 502 diferencias registradas (evidencia/asuntos_despacho_2026-12-14_v11/). Reporte «Asuntos del despacho · Estado al 14/12/2026» en Google Docs y PDF, y Excel del Licenciado «CONCENTRADO DE EXPEDIENTES al 14-12-2026.xlsx» (27 asuntos).",
       "legal_validation_implied": false,
       "derived_from": "cotejo_liverpool-33cfac730f4e",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_liverpool-03cb1c27c368",
+      "family_id": "cotejo_liverpool",
+      "sha256": "03cb1c27c368e40f7b0ea618d9ccfd10be4b7a3d99bcac8e4e60d2ad09e194a9",
+      "size_bytes": 133440,
+      "snapshot_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T11:39:00-06:00",
+            "derived_from": "cotejo_liverpool-a01ef77ab5bf"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1HxFewOmZagQvMA85SXdP_AxOX--ivjwh",
+            "title": "Castorena · Asuntos del despacho (sin INDEP) (15-12-2026 11-39, 03cb1c27c368).xlsx",
+            "parent_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimocuarta versión del libro único (15/12/2026 11:39). Respuestas de Emi del 15/12/2026: el ID 25 se unió al 24 (el 25 queda como referencia); el memorándum del ID 11 lo pidió el Lic. Castorena, sin fecha de entrega; Jane, abogado del equipo Leyva, lleva los ID 7 y 8. Corrección de C68 y del Resumen («Con novedades» ya no cuenta filas generales). Cotejo contra a01ef77ab5bf: 5,745 celdas, 170 diferencias registradas (evidencia/asuntos_despacho_2026-12-15_v12/). Vigente en Drive de 11:39 a 12:56; sustituida el mismo día.",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_liverpool-a01ef77ab5bf",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_liverpool-de049752341c",
+      "family_id": "cotejo_liverpool",
+      "sha256": "de049752341c90c96efb26bd2800ccdb15d60e8d429bf3cf9eadfec08a087319",
+      "size_bytes": 148131,
+      "snapshot_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T12:56:00-06:00",
+            "derived_from": "cotejo_liverpool-03cb1c27c368"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1I8LwFzgGVYrQzVhgDu21jD1JAzB3jrNK",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimoquinta versión del libro único (15/12/2026 12:56). Auditoría pedida por Emi el 15/12/2026 («audita a fondo»): consulta del SISE y del Boletín del TFJA del mismo día. ID 10 resuelto el 14/12/2026 sin amparar; ID 18 y 26 concluidos; ID 24 con la R.F. 115/2026 turnada el 14/12/2026; ID 29 y 30 del mismo juicio; cambios también en los ID 2, 3, 4, 7, 8, 9, 12 y 33. Cotejo contra 03cb1c27c368: 6,454 celdas, 782 diferencias registradas; 67 cambios de contenido en la Bitácora (evidencia/asuntos_despacho_2026-12-15_v13/). Reporte «Asuntos del despacho · Estado al 15/12/2026» en Google Docs y PDF (45 hojas, 079bf5ab5798) y Excel del Licenciado al 15-12-2026 (2bbd84be9c5c).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_liverpool-03cb1c27c368",
       "sources_of_version": [
         "concentrado-19013131d8dd",
         "no_laborales_tfja-a52c4946e09d",
@@ -7683,8 +7989,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -7701,6 +8007,108 @@
       "scope_note": "Decimotercera versión del libro único (14/12/2026 17:20). Respuestas de Emi del 14/12/2026 a las 18 dudas del 10/12: alta del ID 35 (juicio en línea 0134-2024-02-C-09-12-01-02-L, Décimo Segunda Sala Regional Metropolitana; actor persona física, nombre solo en el reporte de Drive), ID 5 en pausa por indicación de Emi, y cambios en los ID 2, 3, 7, 9, 13, 14, 16, 24, 25 y 33; altas A1 a A4 resueltas. 31 filas en la Bitácora. Cotejo contra 33cfac730f4e: 5,598 celdas, 502 diferencias registradas (evidencia/asuntos_despacho_2026-12-14_v11/). Reporte «Asuntos del despacho · Estado al 14/12/2026» en Google Docs y PDF, y Excel del Licenciado «CONCENTRADO DE EXPEDIENTES al 14-12-2026.xlsx» (27 asuntos).",
       "legal_validation_implied": false,
       "derived_from": "cotejo_acuses_indep-33cfac730f4e",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_acuses_indep-03cb1c27c368",
+      "family_id": "cotejo_acuses_indep",
+      "sha256": "03cb1c27c368e40f7b0ea618d9ccfd10be4b7a3d99bcac8e4e60d2ad09e194a9",
+      "size_bytes": 133440,
+      "snapshot_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T11:39:00-06:00",
+            "derived_from": "cotejo_acuses_indep-a01ef77ab5bf"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1HxFewOmZagQvMA85SXdP_AxOX--ivjwh",
+            "title": "Castorena · Asuntos del despacho (sin INDEP) (15-12-2026 11-39, 03cb1c27c368).xlsx",
+            "parent_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimocuarta versión del libro único (15/12/2026 11:39). Respuestas de Emi del 15/12/2026: el ID 25 se unió al 24 (el 25 queda como referencia); el memorándum del ID 11 lo pidió el Lic. Castorena, sin fecha de entrega; Jane, abogado del equipo Leyva, lleva los ID 7 y 8. Corrección de C68 y del Resumen («Con novedades» ya no cuenta filas generales). Cotejo contra a01ef77ab5bf: 5,745 celdas, 170 diferencias registradas (evidencia/asuntos_despacho_2026-12-15_v12/). Vigente en Drive de 11:39 a 12:56; sustituida el mismo día.",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_acuses_indep-a01ef77ab5bf",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "cotejo_acuses_indep-de049752341c",
+      "family_id": "cotejo_acuses_indep",
+      "sha256": "de049752341c90c96efb26bd2800ccdb15d60e8d429bf3cf9eadfec08a087319",
+      "size_bytes": 148131,
+      "snapshot_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T12:56:00-06:00",
+            "derived_from": "cotejo_acuses_indep-03cb1c27c368"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1I8LwFzgGVYrQzVhgDu21jD1JAzB3jrNK",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimoquinta versión del libro único (15/12/2026 12:56). Auditoría pedida por Emi el 15/12/2026 («audita a fondo»): consulta del SISE y del Boletín del TFJA del mismo día. ID 10 resuelto el 14/12/2026 sin amparar; ID 18 y 26 concluidos; ID 24 con la R.F. 115/2026 turnada el 14/12/2026; ID 29 y 30 del mismo juicio; cambios también en los ID 2, 3, 4, 7, 8, 9, 12 y 33. Cotejo contra 03cb1c27c368: 6,454 celdas, 782 diferencias registradas; 67 cambios de contenido en la Bitácora (evidencia/asuntos_despacho_2026-12-15_v13/). Reporte «Asuntos del despacho · Estado al 15/12/2026» en Google Docs y PDF (45 hojas, 079bf5ab5798) y Excel del Licenciado al 15-12-2026 (2bbd84be9c5c).",
+      "legal_validation_implied": false,
+      "derived_from": "cotejo_acuses_indep-03cb1c27c368",
       "sources_of_version": [
         "concentrado-19013131d8dd",
         "no_laborales_tfja-a52c4946e09d",
@@ -7836,8 +8244,8 @@
         ]
       },
       "evidence_state": "recuperado_verificado_bytes",
-      "role": "current_snapshot",
-      "current_for_family": true,
+      "role": "previous_snapshot",
+      "current_for_family": false,
       "sheets": [
         "Resumen",
         "Concentrado",
@@ -7854,6 +8262,108 @@
       "scope_note": "Decimotercera versión del libro único (14/12/2026 17:20). Respuestas de Emi del 14/12/2026 a las 18 dudas del 10/12: alta del ID 35 (juicio en línea 0134-2024-02-C-09-12-01-02-L, Décimo Segunda Sala Regional Metropolitana; actor persona física, nombre solo en el reporte de Drive), ID 5 en pausa por indicación de Emi, y cambios en los ID 2, 3, 7, 9, 13, 14, 16, 24, 25 y 33; altas A1 a A4 resueltas. 31 filas en la Bitácora. Cotejo contra 33cfac730f4e: 5,598 celdas, 502 diferencias registradas (evidencia/asuntos_despacho_2026-12-14_v11/). Reporte «Asuntos del despacho · Estado al 14/12/2026» en Google Docs y PDF, y Excel del Licenciado «CONCENTRADO DE EXPEDIENTES al 14-12-2026.xlsx» (27 asuntos).",
       "legal_validation_implied": false,
       "derived_from": "archivo_muerto-33cfac730f4e",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "archivo_muerto-03cb1c27c368",
+      "family_id": "archivo_muerto",
+      "sha256": "03cb1c27c368e40f7b0ea618d9ccfd10be4b7a3d99bcac8e4e60d2ad09e194a9",
+      "size_bytes": 133440,
+      "snapshot_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/03cb1c27c368_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T11:39:00-06:00",
+            "derived_from": "archivo_muerto-a01ef77ab5bf"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1HxFewOmZagQvMA85SXdP_AxOX--ivjwh",
+            "title": "Castorena · Asuntos del despacho (sin INDEP) (15-12-2026 11-39, 03cb1c27c368).xlsx",
+            "parent_folder_id": "10xwjo_qHeZDufF37M_shNjZzbtClEMNs",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "previous_snapshot",
+      "current_for_family": false,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimocuarta versión del libro único (15/12/2026 11:39). Respuestas de Emi del 15/12/2026: el ID 25 se unió al 24 (el 25 queda como referencia); el memorándum del ID 11 lo pidió el Lic. Castorena, sin fecha de entrega; Jane, abogado del equipo Leyva, lleva los ID 7 y 8. Corrección de C68 y del Resumen («Con novedades» ya no cuenta filas generales). Cotejo contra a01ef77ab5bf: 5,745 celdas, 170 diferencias registradas (evidencia/asuntos_despacho_2026-12-15_v12/). Vigente en Drive de 11:39 a 12:56; sustituida el mismo día.",
+      "legal_validation_implied": false,
+      "derived_from": "archivo_muerto-a01ef77ab5bf",
+      "sources_of_version": [
+        "concentrado-19013131d8dd",
+        "no_laborales_tfja-a52c4946e09d",
+        "cotejo_liverpool-531091b888bb",
+        "cotejo_acuses_indep-d1c7da599e51",
+        "archivo_muerto-8305a4b41f43"
+      ]
+    },
+    {
+      "id": "archivo_muerto-de049752341c",
+      "family_id": "archivo_muerto",
+      "sha256": "de049752341c90c96efb26bd2800ccdb15d60e8d429bf3cf9eadfec08a087319",
+      "size_bytes": 148131,
+      "snapshot_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+      "source_locator": {
+        "aliases": [
+          {
+            "provider": "claude_session",
+            "name": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "execution_path": "fuentes/asuntos_despacho/de049752341c_Castorena_Asuntos_del_despacho_sin_INDEP.xlsx",
+            "created_at": "2026-12-15T12:56:00-06:00",
+            "derived_from": "archivo_muerto-03cb1c27c368"
+          },
+          {
+            "provider": "google_drive",
+            "id": "1I8LwFzgGVYrQzVhgDu21jD1JAzB3jrNK",
+            "title": "Castorena · Asuntos del despacho (sin INDEP).xlsx",
+            "parent_folder_id": "1UE-tJN2QV1X3eRGokx1pB0PMOW9YKn_z",
+            "sha256_verified_after_download": true
+          }
+        ]
+      },
+      "evidence_state": "recuperado_verificado_bytes",
+      "role": "current_snapshot",
+      "current_for_family": true,
+      "sheets": [
+        "Resumen",
+        "Concentrado",
+        "Concentrado · Visitas",
+        "Concentrado · Fuentes",
+        "No laborales (TFJA)",
+        "Cotejo Liverpool",
+        "Cotejo acuses INDEP",
+        "Archivo muerto",
+        "Altas por confirmar",
+        "Bitácora"
+      ],
+      "historical_only": false,
+      "scope_note": "Decimoquinta versión del libro único (15/12/2026 12:56). Auditoría pedida por Emi el 15/12/2026 («audita a fondo»): consulta del SISE y del Boletín del TFJA del mismo día. ID 10 resuelto el 14/12/2026 sin amparar; ID 18 y 26 concluidos; ID 24 con la R.F. 115/2026 turnada el 14/12/2026; ID 29 y 30 del mismo juicio; cambios también en los ID 2, 3, 4, 7, 8, 9, 12 y 33. Cotejo contra 03cb1c27c368: 6,454 celdas, 782 diferencias registradas; 67 cambios de contenido en la Bitácora (evidencia/asuntos_despacho_2026-12-15_v13/). Reporte «Asuntos del despacho · Estado al 15/12/2026» en Google Docs y PDF (45 hojas, 079bf5ab5798) y Excel del Licenciado al 15-12-2026 (2bbd84be9c5c).",
+      "legal_validation_implied": false,
+      "derived_from": "archivo_muerto-03cb1c27c368",
       "sources_of_version": [
         "concentrado-19013131d8dd",
         "no_laborales_tfja-a52c4946e09d",
