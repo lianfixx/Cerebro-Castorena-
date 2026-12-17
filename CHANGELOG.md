@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-16 · Fecha de auditoría en ESTADO.json tras el cierre del día
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: relevo del vigilante (tarea programada de Emi del 10/12 y 14/12/2026): reparar lo que falle.
+- Cambios: el cierre del 16/12 no actualizó `last_audit_date` (seguía en 2026-12-15) y la auditoría de hashes quedó en rojo (control F_estado). Se corrió `auditar_hashes.py` sobre el cerebro y se anotaron `last_audit_date` y `last_audit_at` de esa corrida. Sin cambios en tablas ni fuentes.
+- Archivos: `cerebro/ESTADO.json` y este registro.
+- Verificación: auditar_hashes.py, CORRECTO (47 avisos, los mismos de antes).
+- Pendiente: el cierre diario debe actualizar `last_audit_date` cada día (TAREA_PROGRAMADA.txt, paso 5); si no, la auditoría vuelve a fallar.
+
 ## 2026-12-15 · Cierre diario programado: sin cambios
 
 - Agente: Claude Code (ejecución programada)
