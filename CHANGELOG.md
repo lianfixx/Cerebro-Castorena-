@@ -804,3 +804,12 @@ Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada e
 - Verificación: `python3 ia/test_guard.py` → aprobado; `python3 ia/verificar.py inicio` → aprobado.
 - Pendiente: ninguno.
 
+
+## 2026-12-16 · Cierre diario programado: sin cambios
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: cierre diario de la matriz.
+- Cambios: ninguno. INDEP sigue en la entrega 83 (manifiesto verificado); Drive sin archivos nuevos.
+- Archivos: `cerebro/cierres/2026-12-16_1845.json`, `cerebro/ESTADO.json` y este registro.
+- Verificación: validar_matriz.py, 0 errores.
+- Pendiente: Escritorio e iCloud.
