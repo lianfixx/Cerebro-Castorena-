@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-19 · Cierre diario programado: sin cambios
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: cierre diario de la matriz (tarea programada).
+- Cambios: sin cambios en tablas ni fuentes (entrega INDEP 83 vigente; libro único de Drive sin modificar). Cierre `2026-12-19_1845.json` y fecha de auditoría en ESTADO.json.
+- Archivos: `cerebro/cierres/2026-12-19_1845.json`, `cerebro/ESTADO.json` y este registro.
+- Verificación: validar_matriz.py, 0 errores.
+- Pendiente: Escritorio e iCloud (Mac no enlazada).
+
 ## 2026-12-18 · Cierre diario programado: sin cambios
 
 - Agente: Claude Code (ejecución programada)
