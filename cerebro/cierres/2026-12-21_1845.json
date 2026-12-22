@@ -1,0 +1,46 @@
+{
+ "schema_version": "castorena-cierre-v1",
+ "fecha_hora_local": "2026-12-21T18:45:00-06:00",
+ "timezone": "America/Mexico_City",
+ "base_matrix_commit": "e846222",
+ "Agente": "Claude Code (ejecución programada)",
+ "motivo": "Cierre diario programado de la matriz.",
+ "scope": {
+  "families_reviewed": 5,
+  "indep_modified": false,
+  "tfca_modified": false,
+  "emails_sent": false,
+  "drafts_created": false,
+  "source_tables_modified": false
+ },
+ "coverage": {
+  "leidas": [
+   "lianfixx/INDEP main b0b35d7 (entrega vigente 83; sin entregas nuevas)",
+   "Google Drive: libro único 1iKQY-yn… (metadatos, sin modificar desde 15/12/2026 18:56 UTC, 148131 B)"
+  ],
+  "no_accesibles": [
+   "Escritorio e iCloud (Mac no enlazada)"
+  ]
+ },
+ "versions_before": {
+  "todas": "de049752341c (libro único); INDEP v40 6562a9d5f2cc"
+ },
+ "versions_after": {
+  "todas": "sin cambio"
+ },
+ "hash_checks": {
+  "indep_manifiestos": "entrega 83 sin cambio; sin entregas nuevas",
+  "drive": "libro único sin modificar desde el 15/12/2026 18:56 UTC (148131 B)"
+ },
+ "changes": [
+  "Sin cambios: no hay entrega ni tabla validada nueva. No se reescribió ningún Excel."
+ ],
+ "dudas": [
+  "Heredadas del cierre del 15/12 (ID 2, No laborales 82701/82702, ID 33 anexos)."
+ ],
+ "sync": {
+  "mac_escritorio": "pendiente",
+  "icloud": "pendiente"
+ },
+ "proximo_paso": "Copiar a Escritorio e iCloud cuando la Mac esté enlazada; esperar instrucciones de Emi sobre las dudas heredadas."
+}
