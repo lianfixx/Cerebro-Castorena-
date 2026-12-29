@@ -4,8 +4,8 @@
   "timezone": "America/Mexico_City",
   "write_scope": "cerebro/ en lianfixx/Cerebro-Castorena-, rama main",
   "indep_operational_branch": "main",
-  "executor_current": "claude",
-  "executor_note": "Un solo ejecutor del cierre diario. Cambiarlo con cerebro/CAMBIAR_DE_IA.md; la tarea común TAREA_PROGRAMADA.txt no publica si este campo no es su id. Claude designada por Emi el 04/11/2026; su rutina con repositorios y Drive está pendiente de crear desde claude.ai/code.",
+  "executor_current": null,
+  "executor_note": "En pausa desde el 28/12/2026 por decisión de Emi: nadie ejecuta el cierre diario. Para reactivar, poner aquí el id de la IA (antes: claude) y encender su tarea; guía en docs/continuidad/PAUSAR_UN_TRABAJO.md de lianfixx/MATRIZ. Un solo ejecutor del cierre diario. Cambiarlo con cerebro/CAMBIAR_DE_IA.md; la tarea común TAREA_PROGRAMADA.txt no publica si este campo no es su id. Claude designada por Emi el 04/11/2026; su rutina con repositorios y Drive está pendiente de crear desde claude.ai/code.",
   "automation": {
     "status": "pausada_y_verificada_2026-11-04",
     "id": "6aea5a544e288191994d562d5d075090",
@@ -118,5 +118,13 @@
     "remedy": "Emi crea la rutina con lianfixx/Cerebro-Castorena- e lianfixx/INDEP como repositorios y Google Drive como conector; después se borra trig_01NQu55pefnWfvMFiCWs6Cvc.",
     "instructions": "cerebro/TAREA_PROGRAMADA.txt"
   },
-  "sync_targets_path": "SINCRONIZACION.json"
+  "sync_targets_path": "SINCRONIZACION.json",
+  "pausa": {
+    "desde": "2026-12-28",
+    "ejecutor_anterior": "claude",
+    "ultimo_cierre": "cierres/2026-12-28_1845.json",
+    "flujos_desactivados": [
+      "auditoria-hashes.yml"
+    ]
+  }
 }

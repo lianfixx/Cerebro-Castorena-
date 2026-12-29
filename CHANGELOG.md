@@ -2,6 +2,16 @@
 
 Lo más reciente arriba. Formato y reglas: `ia/PROTOCOLO.md`, sección 3. Cada entrada lleva la línea `Agente:`.
 
+## 2026-12-28 · Matriz en pausa
+
+- Agente: Claude Code (sesión en la nube con Emi, claude-opus-5-6)
+- Solicitud: Emi, 28/12/2026, en chat: pausar, no eliminar, dentro de la misma skill, para adaptarla después a otro trabajo.
+- Cambios: `cerebro/ESTADO.json` con `executor_current` en null y un bloque `pausa`; bloque «Estado» en la skill (1.7.1). Fuera del repositorio: apagada la tarea «Cierre diario matriz Castorena (Claude)» y desactivado el flujo auditoria-hashes.yml sin tocar su archivo.
+- No cambia: fuentes, tablas, historial, cierres ni la visibilidad del repositorio.
+- Archivos: `cerebro/ESTADO.json`, `cerebro/skill/SKILL.md`, `CHANGELOG.md`.
+- Verificación: validar_matriz.py, check_skill.py y test_guard.py.
+- Pendiente: Escritorio e iCloud, sin sincronizar (Mac no enlazada).
+
 ## 2026-12-28 · Cierre diario programado: sin cambios
 
 - Agente: Claude Code (ejecución programada)

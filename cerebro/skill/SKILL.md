@@ -1,14 +1,22 @@
 ---
 name: matriz-castorena
 description: >-
-  Mantener el cerebro y matriz documental de Castorena Abogados para Emi: Archivo muerto, Concentrado de Expedientes, control INDEP de Juntas y Salas, guía Expedientes TFCA, No laborales (TFJA), Cotejo Grupo Liverpool y Cotejo acuses INDEP, sincronizados en GitHub, Drive e iCloud. Usar al recuperar tablas vigentes, comparar versiones, auditar contexto, cerrar el día, incorporar novedades, crear otra tabla de asuntos del despacho o continuar con ChatGPT, Claude o Gemini. Consultar antes de incorporar cualquier nueva familia de tablas; coordinar el procedimiento INDEP sin reemplazarlo ni duplicar sus escrituras.
+  EN PAUSA desde el 28/12/2026. Mantener el cerebro y matriz documental de Castorena Abogados para Emi: Archivo muerto, Concentrado de Expedientes, control INDEP de Juntas y Salas, guía Expedientes TFCA, No laborales (TFJA), Cotejo Grupo Liverpool y Cotejo acuses INDEP, sincronizados en GitHub, Drive e iCloud. Usar al recuperar tablas vigentes, comparar versiones, auditar contexto, cerrar el día, incorporar novedades, crear otra tabla de asuntos del despacho o continuar con ChatGPT, Claude o Gemini. Consultar antes de incorporar cualquier nueva familia de tablas; coordinar el procedimiento INDEP sin reemplazarlo ni duplicar sus escrituras.
 metadata:
-  version: "1.7.0"
-  release_date: "2026-12-15"
+  version: "1.7.1"
+  release_date: "2026-12-28"
   language: "es-MX"
 ---
 
 # Matriz Castorena
+
+## Estado: en pausa desde el 28/12/2026
+
+Por decisión de Emi: pausar, no eliminar. Último cierre, 28/12/2026 18:45, sin cambios en las tablas y con 0 errores.
+
+- No cotejar, publicar, enviar ni sincronizar nada por iniciativa propia, y no encender tareas ni flujos. Si Emi pide consultar algo ya guardado, se lee y se le dice la fecha del último dato, sin presentarlo como vigente.
+- Nada se borra. Reactivar o pasar esta skill a otro trabajo con su nombre nuevo: `docs/continuidad/PAUSAR_UN_TRABAJO.md` de `lianfixx/MATRIZ`. Los datos de este trabajo no pasan al siguiente.
+- Al reactivar, quitar este bloque y revisar primero lo que se publicó durante la pausa.
 
 ## Recuperar la fuente común
 
